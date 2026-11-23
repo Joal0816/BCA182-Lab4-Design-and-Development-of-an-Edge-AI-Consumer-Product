@@ -11,7 +11,7 @@ For Cloudflare Pages, use `frontend` as the project root, `npm ci && npm run bui
 
 ## Deployment path
 
-This checkout has no Git remote configured, so the Pages project was created as Cloudflare Direct Upload with Wrangler. Direct Upload projects cannot later be converted to Git integration. The project is named `parcelsense-ai`; a Git remote was not added.
+At creation this checkout had no Git remote configured, so the Pages project was created as Cloudflare Direct Upload with Wrangler. Direct Upload projects cannot later be converted to Git integration. The Pages project remains named `parcelsense-ai`, independent of the GitHub repository name.
 
 From the repository root, run:
 
@@ -35,9 +35,9 @@ The custom domain is associated with the Pages project. The confirmed CNAME targ
 
 `.github/workflows/ci.yml` runs on pull requests to `master`, pushes to `master`, and manual dispatches. The workflow checks the PWA, runs its browser integration and Chromium/Firefox readiness suites, tests the local API and ML pipeline, runs firmware host tests, and compiles the STM32 firmware without requiring a board. The production deployment waits for every check, deploys the exact PWA bundle produced by the passing web job, and verifies the custom domain serves that bundle, install manifest, service worker, and security headers.
 
-The repository is private at <https://github.com/Joal0816/parcelsense-ai>, with `master` as its pushed branch. Both Cloudflare secrets are configured in the `production` Actions environment. Branch protection requires all four CI checks and prevents force-pushes and deletion.
+The repository is public at <https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product>, with `master` as its pushed branch. Both Cloudflare secrets are configured in the `production` Actions environment. Branch protection requires all four CI checks and prevents force-pushes and deletion.
 
-The latest full CI/CD run ([#40575072220](https://github.com/Joal0816/parcelsense-ai/actions/runs/40575072220)) passed all four CI jobs, deployed the verified bundle, and passed the production-domain smoke check. Never put either Cloudflare value in the repository or commit it to source control.
+The latest full CI/CD run ([#41008312778](https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/actions/runs/41008312778)) passed all five CI jobs and the production deployment, including the production-domain smoke check. Never put either Cloudflare value in the repository or commit it to source control.
 
 ## Name.com DNS record
 
@@ -75,7 +75,8 @@ References: [Name.com: Adding a CNAME Record](https://www.name.com/support/artic
 - Hosted preview and production checks: **PASS** at `https://preview.parcelsense-ai.pages.dev` and `https://parcelsense-ai.pages.dev`; HTTPS, security headers, manifest, worker, 8 cached assets, and offline navigation were verified.
 - Previous Pages production deployment: **LIVE** at `https://parcelsense-ai.pages.dev` and `https://parcelsense.joalvergs.tech` (deployment `f9cddb6d-22d9-40d9-8108-195c14240d1a`, production branch `master`, source commit `8f4a0ee5e782ce8674bd8d77c71109ba0ef84138`). It was superseded by the GitHub Actions release below.
 - The corresponding preview release is live at `https://preview.parcelsense-ai.pages.dev` (deployment URL `https://3a7db280.parcelsense-ai.pages.dev`). Both production hosts and the immutable deployment URL returned HTTP 200 and served the new JavaScript/CSS bundle. The manifest, service worker, `_headers`, and new bundle assets all returned HTTP 200.
-- Latest PWA release: the exact `frontend-dist` artifact from Actions run #40575072220 was deployed to the Pages `master` production branch at `https://fe6c710a.parcelsense-ai.pages.dev`, from commit `1c1810f473e31278e91ebecfe619e39d7cf18097`.
+- Latest PWA release: the exact `frontend-dist` artifact from Actions run #41008312778 was deployed to the Pages `master` production branch at `https://a29397ae.parcelsense-ai.pages.dev`, from commit `a8a1c70733675a1a8d3f872cfda15863e22745b1` (2026-10-30).
+- Previous PWA release: the exact `frontend-dist` artifact from Actions run #40575072220 was deployed at `https://fe6c710a.parcelsense-ai.pages.dev`, from commit `1c1810f473e31278e91ebecfe619e39d7cf18097`.
 - Post-deploy check (2026-10-28): both the hosted workflow and a separate local run of `npm run verify:production` passed against `https://parcelsense.joalvergs.tech`. The custom domain served `index-Y6spORdI.js`, `index-7YNUYjZC.css`, the manifest, service worker, and required security headers.
 - Post-deploy Chromium verification on the custom domain confirmed the service worker controlled the app, cached all 8 app-shell files, and served the app after a network-disabled reload. This verifies the browser shell only; embedded inference remains independent and hardware testing is still pending.
 - Custom-domain association: **ACTIVE** in Cloudflare Pages; DNS verification and HTTP certificate validation are active.

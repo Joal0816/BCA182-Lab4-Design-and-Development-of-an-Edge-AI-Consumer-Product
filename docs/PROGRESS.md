@@ -59,12 +59,19 @@
 
 ## Pending
 
-- RT-Spark revision, crystal/clock expectations, installed components, UART/pins, debugger, and runtime startup behavior remain unverified.
+**Hardware-gated — requires the RT-Spark, matching schematic/pinout, and instructor-approved capture:**
+
+- RT-Spark revision, crystal/clock expectations, installed components, UART/pins, debugger, and runtime startup behavior remain unverified. Exact board revision, module population, bus/pin mapping, and physical diagnostic results are required to finish the Phase 3 hardware gate.
 - FreeRTOS runtime heap/stack diagnostics, scheduler behavior, and actual timing have not been observed on target.
-- Board-generated dataset, real-data trained/selected model, sensor diagnostics, classifier performance, embedded inference, and hardware tests are pending.
-- Full GitHub release CI and production smoke verification remain to be completed after publishing the Phase 5 host code and documentation updates.
-- Exact RT-Spark board revision, module population, bus and pin mapping, and physical diagnostic results are required to finish the Phase 3 hardware gate.
-- Use the [board-arrival checklist](BOARD_ARRIVAL_CHECKLIST.md) to collect the missing hardware, real capture, target timing/memory, and submission evidence. The host feature extractor and window-inference composition validate software interfaces; neither supplies a trained model or changes the target Phase 5 gate.
+- Board-generated dataset, real-data trained/selected model, sensor diagnostics, classifier performance, task-connected embedded inference, and hardware tests are pending.
+- Phase 6 independent trials, 15-minute continuous and 5-minute offline runs, controlled fault recovery, and submission evidence remain pending.
+
+**Software-only:**
+
+- GitHub Actions CI/CD on `master` passed all five CI jobs and the production deployment; run `#41008312778` passed on commit `a8a1c70`, including the production-domain smoke check. No git tag or GitHub Release has been published; publishing one remains a submission decision.
+- Mobile screen-reader, Safari/iOS, storage-pressure, and browser-eviction validation remain unverified.
+
+Use the [board-arrival checklist](BOARD_ARRIVAL_CHECKLIST.md) to collect the missing hardware, real capture, target timing/memory, and submission evidence. The host feature extractor and window-inference composition validate software interfaces; neither supplies a trained model or changes the target Phase 5 gate.
 
 ## Next step
 
@@ -77,3 +84,8 @@ When the board is available, finish the Phase 3 hardware gate by identifying the
 - Exported a synthetic-tagged `model.json` and `model.c` under `ml/models/synthetic/`; these files are not included in the PlatformIO firmware target.
 - Added a one-action Overview entry for the bundled synthetic evaluation report. The frontend build/dev hooks copy only a report explicitly tagged `data_origin: synthetic`, and the PWA app shell caches it for offline viewing.
 - Added a clearly scoped synthetic-only report and a copy-ready instructor disclaimer. Board diagnostics, real data, RT-Spark inference, and the live demonstration remain pending.
+
+## Repository rename (2026-11-24)
+
+- The local checkout and GitHub repository were renamed to `BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product`; `origin` points at the new URL and old `parcelsense-ai` links redirect.
+- `master` and the source tree are unchanged. The Cloudflare Pages project remains `parcelsense-ai` because its name is independent of the repository and is used by the deployment workflow and custom-domain CNAME.
