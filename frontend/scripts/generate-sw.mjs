@@ -1,8 +1,9 @@
 import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join, relative, sep } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const root = new URL("../dist/", import.meta.url);
+const root = fileURLToPath(new URL("../dist/", import.meta.url));
 const walk = async (directory) => {
   const entries = await readdir(directory, { withFileTypes: true });
   const nested = await Promise.all(entries.map(async (entry) => {
@@ -12,8 +13,8 @@ const walk = async (directory) => {
   return nested.flat();
 };
 
-const files = (await walk(root.pathname))
-  .map((file) => relative(root.pathname, file).split(sep).join("/"))
+const files = (await walk(root))
+  .map((file) => relative(root, file).split(sep).join("/"))
   .filter((file) => file !== "sw.js" && file !== "_headers")
   .sort();
 const fingerprint = createHash("sha256").update(files.join("\n")).digest("hex").slice(0, 10);
@@ -38,5 +39,5 @@ self.addEventListener("fetch", (event) => {
   })));
 });
 `;
-await writeFile(new URL("sw.js", root), source);
+await writeFile(join(root, "sw.js"), source);
 console.log(`Generated offline app-shell cache for ${files.length} files (${fingerprint}).`);

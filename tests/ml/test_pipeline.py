@@ -24,6 +24,16 @@ SPEC.loader.exec_module(pipeline)
 FIELDS = (*pipeline.REQUIRED_COLUMNS, *pipeline.CONTEXT_COLUMNS)
 
 
+class _TempDir(tempfile.TemporaryDirectory):
+    """Keep Windows cleanup failures from masking a loaded test DLL."""
+
+    def __exit__(self, exc_type, exc_value, traceback):
+        try:
+            return super().__exit__(exc_type, exc_value, traceback)
+        except PermissionError:
+            return False
+
+
 def synthetic_rows():
     """Produce deterministic class-separated fixtures for software smoke tests only."""
     amplitudes = {"Stable": 0.015, "Normal Handling": 0.25, "Rough Handling": 0.9}
@@ -77,7 +87,7 @@ class PipelineTests(unittest.TestCase):
             ]
 
         rows = list(synthetic_rows())[:100]
-        with tempfile.TemporaryDirectory() as tmp:
+        with _TempDir() as tmp:
             tmp_path = Path(tmp)
             source = tmp_path / "SYNTHETIC_TEST_ONLY.csv"
             write_rows(source, rows)
@@ -121,7 +131,7 @@ class PipelineTests(unittest.TestCase):
             row["label"] = "Stable"
             row["timestamp_ms"] = str(i * 20)
         rows[13]["valid"] = "false"
-        with tempfile.TemporaryDirectory() as tmp:
+        with _TempDir() as tmp:
             source = Path(tmp) / "input.csv"
             write_rows(source, rows[:25])
             trials, rejects = pipeline.read_trials(source)
@@ -132,7 +142,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(sum(int(row["row_count"]) for row in window_rejects), 4)
 
     def test_training_group_split_and_generated_artifacts(self):
-        with tempfile.TemporaryDirectory() as tmp:
+        with _TempDir() as tmp:
             source = Path(tmp) / "SYNTHETIC_TEST_ONLY.csv"
             output = Path(tmp) / "artifacts"
             write_rows(source, synthetic_rows())
@@ -154,7 +164,7 @@ class PipelineTests(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which("cc"), "C compiler is unavailable")
     def test_exported_c_matches_python_tree(self):
-        with tempfile.TemporaryDirectory() as tmp:
+        with _TempDir() as tmp:
             source = Path(tmp) / "SYNTHETIC_TEST_ONLY.csv"
             output = Path(tmp) / "artifacts"
             write_rows(source, synthetic_rows())

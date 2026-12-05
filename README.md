@@ -1,6 +1,6 @@
 # ParcelSense AI
 
-ParcelSense AI is an offline, on-device package-handling classifier project for BCA182 Embedded Systems Programming, Laboratory Activity No. 4. Its intended target is the RT-Thread RT-Spark with STM32F407ZGT6. The firmware foundation, host-side 24-feature/inference boundary, and Phase 4 processing/export pipeline are available, but none has been run on an RT-Spark board. Physical sensor drivers, a real-data model, task-connected inference, and serial output are not implemented.
+ParcelSense AI is an offline, on-device package-handling classifier project for BCA182 Embedded Systems Programming, Laboratory Activity No. 4. The software report is [docs/BCA182_Lab4_Report.pdf](docs/BCA182_Lab4_Report.pdf). Its intended target is the RT-Thread RT-Spark with STM32F407ZGT6. The firmware foundation, host-side 24-feature/inference boundary, and Phase 4 processing/export pipeline are available, but none has been run on an RT-Spark board. Physical sensor drivers, a real-data model, task-connected inference, and serial output are not implemented.
 
 ## Objective
 
