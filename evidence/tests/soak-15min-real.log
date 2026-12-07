@@ -1,0 +1,1986 @@
+# ParcelSense real-model 15-minute continuous offline soak
+# Board: RT-Spark STM32F407ZGT6; COM7 115200; model: ml/models/real
+# Firmware: final working tree; no network interface is used by inference
+106758 state=1 valid=1
+board: tinfer: seq=60 us=7334 status=0 class=1 t=122752 last=122740
+feedback: seq=60 tick=122758 state=1 valid=1
+board: t=122737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=14 accel_mg=-257/104/10602 gyro_mrad=-3/-7/-3
+board: t=123737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-269/79/10601 gyro_mrad=-3/-9/-4
+infer: seq=61 us=7342 status=0 class=1 t=124752 last=124740
+feedback: seq=61 tick=124758 state=1 valid=1
+board: t=124737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=2 accel_mg=-262/95/10614 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=62 reads=124 faults=0 infer_n=62 infer_max_us=7363
+board: t=125737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-266/101/10542 gyro_mrad=-3/-9/-3
+infer: seq=62 us=7327 status=0 class=1 t=126752 last=126740
+feedback: seq=62 tick=126758 state=1 valid=1
+board: t=126737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=5 accel_mg=-260/110/10565 gyro_mrad=-2/-7/-4
+board: t=127737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=10 accel_mg=-246/88/10551 gyro_mrad=-2/-8/-4
+infer: seq=63 us=7318 status=0 class=1 t=128752 last=128740
+feedback: seq=63 tick=128758 state=1 valid=1
+board: t=128737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=1 accel_mg=-247/99/10548 gyro_mrad=-3/-7/-4
+board: t=129737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=5 accel_mg=-256/86/10595 gyro_mrad=-3/-8/-3
+infer: seq=64 us=7339 status=0 class=1 t=130752 last=130740
+feedback: seq=64 tick=130758 state=1 valid=1
+board: t=130737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=1 accel_mg=-262/89/10563 gyro_mrad=-2/-9/-4
+diag: heap_min=12280 stacks=268/127/584/632/245 results=65 reads=130 faults=0 infer_n=65 infer_max_us=7363
+board: t=131737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=1 accel_mg=-227/92/10556 gyro_mrad=-2/-8/-3
+infer: seq=65 us=7346 status=0 class=1 t=132752 last=132740
+feedback: seq=65 tick=132758 state=1 valid=1
+board: t=132737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=10 accel_mg=-258/75/10584 gyro_mrad=-3/-9/-3
+board: t=133737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=4 accel_mg=-248/73/10584 gyro_mrad=-2/-8/-3
+infer: seq=66 us=7317 status=0 class=1 t=134752 last=134740
+feedback: seq=66 tick=134758 state=1 valid=1
+board: t=134737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-239/52/10565 gyro_mrad=-3/-9/-3
+board: t=135737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=18 accel_mg=-259/65/10546 gyro_mrad=-2/-9/-4
+infer: seq=67 us=7319 status=0 class=1 t=136752 last=136740
+feedback: seq=67 tick=136758 state=1 valid=1
+board: t=136737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=1 accel_mg=-243/87/10520 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=68 reads=136 faults=0 infer_n=68 infer_max_us=7363
+board: t=137737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-271/92/10562 gyro_mrad=-2/-7/-3
+infer: seq=68 us=7337 status=0 class=1 t=138752 last=138740
+feedback: seq=68 tick=138758 state=1 valid=1
+board: t=138737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=2 accel_mg=-258/83/10564 gyro_mrad=-2/-9/-3
+board: t=139737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=6 accel_mg=-260/79/10566 gyro_mrad=-3/-8/-3
+infer: seq=69 us=7332 status=0 class=1 t=140752 last=140740
+feedback: seq=69 tick=140758 state=1 valid=1
+board: t=140737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=7 accel_mg=-240/68/10563 gyro_mrad=-2/-7/-3
+board: t=141737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=6 accel_mg=-250/61/10579 gyro_mrad=-3/-9/-3
+infer: seq=70 us=7366 status=0 class=1 t=142752 last=142740
+feedback: seq=70 tick=142758 state=1 valid=1
+board: t=142737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-266/79/10571 gyro_mrad=-2/-7/-4
+diag: heap_min=12280 stacks=268/127/584/632/245 results=71 reads=142 faults=0 infer_n=71 infer_max_us=7366
+board: t=143737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=7 accel_mg=-252/58/10562 gyro_mrad=-3/-8/-3
+infer: seq=71 us=7325 status=0 class=1 t=144752 last=144740
+feedback: seq=71 tick=144758 state=1 valid=1
+board: t=144737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-257/74/10547 gyro_mrad=-2/-7/-4
+board: t=145737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=8 accel_mg=-264/74/10582 gyro_mrad=-3/-9/-3
+infer: seq=72 us=7321 status=0 class=1 t=146752 last=146740
+feedback: seq=72 tick=146758 state=1 valid=1
+board: t=146737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=11 accel_mg=-266/64/10563 gyro_mrad=-2/-8/-4
+board: t=147737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-264/70/10535 gyro_mrad=-3/-9/-3
+infer: seq=73 us=7328 status=0 class=1 t=148752 last=148740
+feedback: seq=73 tick=148758 state=1 valid=1
+board: t=148737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-253/92/10582 gyro_mrad=-2/-7/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=74 reads=148 faults=0 infer_n=74 infer_max_us=7366
+board: t=149737 valid=0x1F temp=28.5C hum=87.5% light=0.0lux ps=0 accel_mg=-264/99/10527 gyro_mrad=-2/-8/-3
+infer: seq=74 us=7331 status=0 class=1 t=150752 last=150740
+feedback: seq=74 tick=150758 state=1 valid=1
+board: t=150737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=0 accel_mg=-259/112/10541 gyro_mrad=-3/-8/-4
+board: t=151737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=2 accel_mg=-247/93/10576 gyro_mrad=-2/-8/-4
+infer: seq=75 us=7345 status=0 class=1 t=152752 last=152740
+feedback: seq=75 tick=152758 state=1 valid=1
+board: t=152737 valid=0x1F temp=28.5C hum=87.4% light=0.0lux ps=1 accel_mg=-252/96/10552 gyro_mrad=-2/-8/-4
+board: t=153737 valid=0x1F temp=28.5C hum=87.5% light=0.0lux ps=10 accel_mg=-252/82/10527 gyro_mrad=-3/-7/-4
+infer: seq=76 us=7353 status=0 class=1 t=154752 last=154740
+feedback: seq=76 tick=154758 state=1 valid=1
+board: t=154737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=6 accel_mg=-250/77/10535 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=77 reads=154 faults=0 infer_n=77 infer_max_us=7366
+board: t=155737 valid=0x1F temp=28.4C hum=87.4% light=0.0lux ps=1 accel_mg=-229/76/10583 gyro_mrad=-2/-8/-3
+infer: seq=77 us=7345 status=0 class=1 t=156752 last=156740
+feedback: seq=77 tick=156758 state=1 valid=1
+board: t=156737 valid=0x1F temp=28.4C hum=87.4% light=0.0lux ps=0 accel_mg=-228/89/10550 gyro_mrad=-3/-7/-4
+board: t=157737 valid=0x1F temp=28.5C hum=87.5% light=0.0lux ps=5 accel_mg=-256/92/10546 gyro_mrad=-3/-8/-4
+infer: seq=78 us=7321 status=0 class=1 t=158752 last=158740
+feedback: seq=78 tick=158758 state=1 valid=1
+board: t=158737 valid=0x1F temp=28.4C hum=87.4% light=0.0lux ps=1 accel_mg=-234/70/10558 gyro_mrad=-3/-8/-4
+board: t=159737 valid=0x1F temp=28.4C hum=87.4% light=0.0lux ps=5 accel_mg=-243/70/10571 gyro_mrad=-2/-7/-3
+infer: seq=79 us=7356 status=0 class=1 t=160752 last=160740
+feedback: seq=79 tick=160758 state=1 valid=1
+board: t=160737 valid=0x1F temp=28.4C hum=87.4% light=0.0lux ps=13 accel_mg=-215/56/10569 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=80 reads=160 faults=0 infer_n=80 infer_max_us=7366
+board: t=161737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=0 accel_mg=-264/86/10564 gyro_mrad=-2/-8/-3
+infer: seq=80 us=7331 status=0 class=1 t=162752 last=162740
+feedback: seq=80 tick=162758 state=1 valid=1
+board: t=162737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=8 accel_mg=-243/75/10539 gyro_mrad=-2/-7/-3
+board: t=163737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=0 accel_mg=-271/69/10575 gyro_mrad=-3/-8/-2
+infer: seq=81 us=7342 status=0 class=1 t=164752 last=164740
+feedback: seq=81 tick=164758 state=1 valid=1
+board: t=164737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=13 accel_mg=-248/100/10575 gyro_mrad=-3/-9/-4
+board: t=165737 valid=0x1F temp=28.5C hum=87.5% light=0.0lux ps=7 accel_mg=-271/73/10572 gyro_mrad=-3/-9/-3
+infer: seq=82 us=7354 status=0 class=1 t=166752 last=166740
+feedback: seq=82 tick=166758 state=1 valid=1
+board: t=166737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=8 accel_mg=-254/69/10570 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=83 reads=166 faults=0 infer_n=83 infer_max_us=7366
+board: t=167737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=10 accel_mg=-259/77/10551 gyro_mrad=-3/-7/-4
+infer: seq=83 us=7335 status=0 class=1 t=168752 last=168740
+feedback: seq=83 tick=168758 state=1 valid=1
+board: t=168737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=0 accel_mg=-258/79/10578 gyro_mrad=-2/-8/-4
+board: t=169737 valid=0x1F temp=28.4C hum=87.4% light=0.0lux ps=0 accel_mg=-258/74/10540 gyro_mrad=-3/-8/-3
+infer: seq=84 us=7308 status=0 class=1 t=170752 last=170740
+feedback: seq=84 tick=170758 state=1 valid=1
+board: t=170737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=4 accel_mg=-256/76/10596 gyro_mrad=-3/-8/-4
+board: t=171737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=0 accel_mg=-262/84/10571 gyro_mrad=-3/-8/-3
+infer: seq=85 us=7344 status=0 class=1 t=172752 last=172740
+feedback: seq=85 tick=172758 state=1 valid=1
+board: t=172737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=0 accel_mg=-280/105/10558 gyro_mrad=-3/-8/-4
+diag: heap_min=12280 stacks=268/127/584/632/245 results=86 reads=172 faults=0 infer_n=86 infer_max_us=7366
+board: t=173737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=0 accel_mg=-252/89/10596 gyro_mrad=-3/-8/-3
+infer: seq=86 us=7351 status=0 class=1 t=174752 last=174740
+feedback: seq=86 tick=174758 state=1 valid=1
+board: t=174737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=2 accel_mg=-258/82/10557 gyro_mrad=-3/-9/-4
+board: t=175737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=1 accel_mg=-262/88/10565 gyro_mrad=-2/-8/-2
+infer: seq=87 us=7339 status=0 class=1 t=176752 last=176740
+feedback: seq=87 tick=176758 state=1 valid=1
+board: t=176737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=8 accel_mg=-251/87/10535 gyro_mrad=-2/-8/-3
+board: t=177737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=5 accel_mg=-252/89/10536 gyro_mrad=-2/-9/-3
+infer: seq=88 us=7343 status=0 class=1 t=178752 last=178740
+feedback: seq=88 tick=178758 state=1 valid=1
+board: t=178737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=5 accel_mg=-264/75/10564 gyro_mrad=-2/-9/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=89 reads=178 faults=0 infer_n=89 infer_max_us=7366
+board: t=179737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=6 accel_mg=-271/87/10563 gyro_mrad=-3/-7/-3
+infer: seq=89 us=7329 status=0 class=1 t=180752 last=180740
+feedback: seq=89 tick=180758 state=1 valid=1
+board: t=180737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=0 accel_mg=-234/68/10540 gyro_mrad=-3/-8/-4
+board: t=181737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=4 accel_mg=-258/70/10591 gyro_mrad=-2/-9/-3
+infer: seq=90 us=7317 status=0 class=1 t=182752 last=182740
+feedback: seq=90 tick=182758 state=1 valid=1
+board: t=182737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-262/84/10589 gyro_mrad=-2/-7/-3
+board: t=183737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=0 accel_mg=-244/68/10585 gyro_mrad=-3/-8/-4
+infer: seq=91 us=7326 status=0 class=1 t=184752 last=184740
+feedback: seq=91 tick=184758 state=1 valid=1
+board: t=184737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-223/67/10572 gyro_mrad=-2/-7/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=92 reads=184 faults=0 infer_n=92 infer_max_us=7366
+board: t=185737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-257/81/10572 gyro_mrad=-2/-8/-3
+infer: seq=92 us=7331 status=0 class=1 t=186752 last=186740
+feedback: seq=92 tick=186758 state=1 valid=1
+board: t=186737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-257/61/10550 gyro_mrad=-2/-9/-3
+board: t=187737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-277/77/10552 gyro_mrad=-3/-9/-3
+infer: seq=93 us=7346 status=0 class=1 t=188752 last=188740
+feedback: seq=93 tick=188758 state=1 valid=1
+board: t=188737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=11 accel_mg=-240/73/10548 gyro_mrad=-3/-9/-3
+board: t=189737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=10 accel_mg=-228/83/10536 gyro_mrad=-2/-9/-4
+infer: seq=94 us=7340 status=0 class=1 t=190752 last=190740
+feedback: seq=94 tick=190758 state=1 valid=1
+board: t=190737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=5 accel_mg=-233/75/10538 gyro_mrad=-2/-7/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=95 reads=190 faults=0 infer_n=95 infer_max_us=7366
+board: t=191737 valid=0x1F temp=28.4C hum=87.5% light=0.0lux ps=2 accel_mg=-257/77/10578 gyro_mrad=-2/-7/-3
+infer: seq=95 us=7338 status=0 class=1 t=192752 last=192740
+feedback: seq=95 tick=192758 state=1 valid=1
+board: t=192737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=1 accel_mg=-248/77/10565 gyro_mrad=-2/-7/-4
+board: t=193737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=2 accel_mg=-257/80/10533 gyro_mrad=-3/-7/-3
+infer: seq=96 us=7338 status=0 class=1 t=194752 last=194740
+feedback: seq=96 tick=194758 state=1 valid=1
+board: t=194737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=6 accel_mg=-259/89/10564 gyro_mrad=-2/-8/-3
+board: t=195737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=8 accel_mg=-280/70/10589 gyro_mrad=-3/-8/-3
+infer: seq=97 us=7337 status=0 class=1 t=196752 last=196740
+feedback: seq=97 tick=196758 state=1 valid=1
+board: t=196737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=4 accel_mg=-256/83/10554 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=98 reads=196 faults=0 infer_n=98 infer_max_us=7366
+board: t=197737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-268/88/10514 gyro_mrad=-2/-9/-3
+infer: seq=98 us=7324 status=0 class=1 t=198752 last=198740
+feedback: seq=98 tick=198758 state=1 valid=1
+board: t=198737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=6 accel_mg=-275/83/10571 gyro_mrad=-2/-9/-4
+board: t=199737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=14 accel_mg=-259/102/10548 gyro_mrad=-3/-8/-4
+infer: seq=99 us=7321 status=0 class=1 t=200752 last=200740
+feedback: seq=99 tick=200758 state=1 valid=1
+board: t=200737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=10 accel_mg=-268/82/10545 gyro_mrad=-3/-8/-4
+board: t=201737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=5 accel_mg=-260/87/10557 gyro_mrad=-2/-9/-4
+infer: seq=100 us=7349 status=0 class=1 t=202752 last=202740
+feedback: seq=100 tick=202758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=101 reads=201 faults=0 infer_n=101 infer_max_us=7366
+board: t=202737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=10 accel_mg=-271/68/10548 gyro_mrad=-2/-9/-3
+board: t=203737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=1 accel_mg=-234/63/10562 gyro_mrad=-2/-8/-3
+infer: seq=101 us=7316 status=0 class=1 t=204752 last=204740
+feedback: seq=101 tick=204758 state=1 valid=1
+board: t=204737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-260/76/10553 gyro_mrad=-3/-7/-3
+board: t=205737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=1 accel_mg=-241/75/10530 gyro_mrad=-2/-8/-3
+infer: seq=102 us=7345 status=0 class=1 t=206752 last=206740
+feedback: seq=102 tick=206758 state=1 valid=1
+board: t=206737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=6 accel_mg=-251/74/10578 gyro_mrad=-2/-7/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=103 reads=206 faults=0 infer_n=103 infer_max_us=7366
+board: t=207737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=2 accel_mg=-244/76/10548 gyro_mrad=-3/-9/-4
+infer: seq=103 us=7333 status=0 class=1 t=208752 last=208740
+feedback: seq=103 tick=208758 state=1 valid=1
+board: t=208737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-252/68/10541 gyro_mrad=-2/-8/-3
+board: t=209737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=12 accel_mg=-237/62/10546 gyro_mrad=-2/-8/-3
+infer: seq=104 us=7328 status=0 class=1 t=210752 last=210740
+feedback: seq=104 tick=210758 state=1 valid=1
+board: t=210737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=8 accel_mg=-238/65/10593 gyro_mrad=-3/-8/-4
+board: t=211737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=7 accel_mg=-248/82/10593 gyro_mrad=-3/-8/-3
+infer: seq=105 us=7333 status=0 class=1 t=212752 last=212740
+feedback: seq=105 tick=212758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=106 reads=211 faults=0 infer_n=106 infer_max_us=7366
+board: t=212737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=8 accel_mg=-262/63/10572 gyro_mrad=-3/-8/-3
+board: t=213737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-275/88/10583 gyro_mrad=-3/-7/-4
+infer: seq=106 us=7327 status=0 class=1 t=214752 last=214740
+feedback: seq=106 tick=214758 state=1 valid=1
+board: t=214737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=12 accel_mg=-244/70/10573 gyro_mrad=-2/-9/-3
+board: t=215737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=2 accel_mg=-256/73/10546 gyro_mrad=-2/-7/-3
+infer: seq=107 us=7325 status=0 class=1 t=216752 last=216740
+feedback: seq=107 tick=216758 state=1 valid=1
+board: t=216737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=4 accel_mg=-239/83/10600 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=108 reads=216 faults=0 infer_n=108 infer_max_us=7366
+board: t=217737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=0 accel_mg=-246/82/10546 gyro_mrad=-2/-9/-4
+infer: seq=108 us=7317 status=0 class=1 t=218752 last=218740
+feedback: seq=108 tick=218758 state=1 valid=1
+board: t=218737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=2 accel_mg=-260/81/10546 gyro_mrad=-3/-8/-3
+board: t=219737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=0 accel_mg=-262/111/10535 gyro_mrad=-2/-9/-3
+infer: seq=109 us=7332 status=0 class=1 t=220752 last=220740
+feedback: seq=109 tick=220758 state=1 valid=1
+board: t=220737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=1 accel_mg=-257/86/10578 gyro_mrad=-2/-9/-4
+board: t=221737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-274/101/10536 gyro_mrad=-2/-7/-3
+infer: seq=110 us=7340 status=0 class=1 t=222752 last=222740
+feedback: seq=110 tick=222758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=111 reads=221 faults=0 infer_n=111 infer_max_us=7366
+board: t=222737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=7 accel_mg=-252/94/10560 gyro_mrad=-3/-9/-3
+board: t=223737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=0 accel_mg=-253/84/10568 gyro_mrad=-2/-8/-3
+infer: seq=111 us=7317 status=0 class=1 t=224752 last=224740
+feedback: seq=111 tick=224758 state=1 valid=1
+board: t=224737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=1 accel_mg=-254/70/10563 gyro_mrad=-3/-7/-4
+board: t=225737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=12 accel_mg=-254/99/10547 gyro_mrad=-2/-9/-3
+infer: seq=112 us=7329 status=0 class=1 t=226752 last=226740
+feedback: seq=112 tick=226758 state=1 valid=1
+board: t=226737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=0 accel_mg=-256/104/10553 gyro_mrad=-3/-9/-4
+diag: heap_min=12280 stacks=268/127/584/632/245 results=113 reads=226 faults=0 infer_n=113 infer_max_us=7366
+board: t=227737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=1 accel_mg=-244/75/10547 gyro_mrad=-2/-8/-4
+infer: seq=113 us=7312 status=0 class=1 t=228752 last=228740
+feedback: seq=113 tick=228758 state=1 valid=1
+board: t=228737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=8 accel_mg=-246/98/10573 gyro_mrad=-3/-9/-2
+board: t=229737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=2 accel_mg=-250/81/10566 gyro_mrad=-3/-8/-3
+infer: seq=114 us=7350 status=0 class=1 t=230752 last=230740
+feedback: seq=114 tick=230758 state=1 valid=1
+board: t=230737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=0 accel_mg=-241/76/10562 gyro_mrad=-3/-7/-4
+board: t=231737 valid=0x1F temp=28.4C hum=87.6% light=0.0lux ps=12 accel_mg=-246/70/10551 gyro_mrad=-2/-7/-4
+infer: seq=115 us=7327 status=0 class=1 t=232752 last=232740
+feedback: seq=115 tick=232758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=116 reads=231 faults=0 infer_n=116 infer_max_us=7366
+board: t=232737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=0 accel_mg=-247/74/10570 gyro_mrad=-2/-8/-3
+board: t=233737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=6 accel_mg=-244/95/10557 gyro_mrad=-2/-9/-3
+infer: seq=116 us=7348 status=0 class=1 t=234752 last=234740
+feedback: seq=116 tick=234758 state=1 valid=1
+board: t=234737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=0 accel_mg=-238/57/10582 gyro_mrad=-2/-9/-4
+board: t=235737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=1 accel_mg=-254/80/10556 gyro_mrad=-3/-8/-3
+infer: seq=117 us=7315 status=0 class=1 t=236752 last=236740
+feedback: seq=117 tick=236758 state=1 valid=1
+board: t=236737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=0 accel_mg=-233/69/10564 gyro_mrad=-3/-9/-4
+diag: heap_min=12280 stacks=268/127/584/632/245 results=118 reads=236 faults=0 infer_n=118 infer_max_us=7366
+board: t=237737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=1 accel_mg=-245/76/10539 gyro_mrad=-2/-9/-3
+infer: seq=118 us=7352 status=0 class=1 t=238752 last=238740
+feedback: seq=118 tick=238758 state=1 valid=1
+board: t=238737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=2 accel_mg=-266/73/10566 gyro_mrad=-2/-8/-3
+board: t=239737 valid=0x1F temp=28.3C hum=87.7% light=0.0lux ps=0 accel_mg=-265/82/10600 gyro_mrad=-3/-8/-3
+infer: seq=119 us=7361 status=0 class=1 t=240752 last=240740
+feedback: seq=119 tick=240758 state=1 valid=1
+board: t=240737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=4 accel_mg=-278/68/10563 gyro_mrad=-2/-8/-4
+board: t=241737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=5 accel_mg=-256/64/10589 gyro_mrad=-3/-8/-3
+infer: seq=120 us=7315 status=0 class=1 t=242752 last=242740
+feedback: seq=120 tick=242758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=121 reads=241 faults=0 infer_n=121 infer_max_us=7366
+board: t=242737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=15 accel_mg=-257/75/10569 gyro_mrad=-3/-8/-3
+board: t=243737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=1 accel_mg=-247/65/10552 gyro_mrad=-3/-8/-3
+infer: seq=121 us=7346 status=0 class=1 t=244752 last=244740
+feedback: seq=121 tick=244758 state=1 valid=1
+board: t=244737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=7 accel_mg=-244/87/10548 gyro_mrad=-3/-8/-3
+board: t=245737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=2 accel_mg=-264/83/10541 gyro_mrad=-3/-8/-4
+infer: seq=122 us=7320 status=0 class=1 t=246752 last=246740
+feedback: seq=122 tick=246758 state=1 valid=1
+board: t=246737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=1 accel_mg=-281/99/10546 gyro_mrad=-2/-9/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=123 reads=246 faults=0 infer_n=123 infer_max_us=7366
+board: t=247737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=6 accel_mg=-257/92/10550 gyro_mrad=-3/-9/-3
+infer: seq=123 us=7331 status=0 class=1 t=248752 last=248740
+feedback: seq=123 tick=248758 state=1 valid=1
+board: t=248737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=2 accel_mg=-269/76/10547 gyro_mrad=-3/-8/-3
+board: t=249737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-262/100/10575 gyro_mrad=-3/-9/-3
+infer: seq=124 us=7323 status=0 class=1 t=250752 last=250740
+feedback: seq=124 tick=250758 state=1 valid=1
+board: t=250737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=0 accel_mg=-259/100/10550 gyro_mrad=-2/-7/-4
+board: t=251737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=11 accel_mg=-247/94/10535 gyro_mrad=-2/-9/-4
+infer: seq=125 us=7323 status=0 class=1 t=252752 last=252740
+feedback: seq=125 tick=252758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=126 reads=251 faults=0 infer_n=126 infer_max_us=7366
+board: t=252737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=6 accel_mg=-277/93/10522 gyro_mrad=-2/-9/-3
+board: t=253737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=4 accel_mg=-241/74/10569 gyro_mrad=-3/-9/-4
+infer: seq=126 us=7341 status=0 class=1 t=254752 last=254740
+feedback: seq=126 tick=254758 state=1 valid=1
+board: t=254737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=4 accel_mg=-232/71/10562 gyro_mrad=-2/-9/-3
+board: t=255737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=7 accel_mg=-259/74/10548 gyro_mrad=-3/-7/-3
+infer: seq=127 us=7355 status=0 class=1 t=256752 last=256740
+feedback: seq=127 tick=256758 state=1 valid=1
+board: t=256737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=8 accel_mg=-256/89/10541 gyro_mrad=-2/-8/-4
+diag: heap_min=12280 stacks=268/127/584/632/245 results=128 reads=256 faults=0 infer_n=128 infer_max_us=7366
+board: t=257737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=1 accel_mg=-260/61/10556 gyro_mrad=-2/-7/-3
+infer: seq=128 us=7292 status=0 class=1 t=258752 last=258740
+feedback: seq=128 tick=258758 state=1 valid=1
+board: t=258737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=1 accel_mg=-244/71/10559 gyro_mrad=-3/-9/-4
+board: t=259737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=7 accel_mg=-252/71/10548 gyro_mrad=-3/-7/-3
+infer: seq=129 us=7333 status=0 class=1 t=260752 last=260740
+feedback: seq=129 tick=260758 state=1 valid=1
+board: t=260737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-253/74/10529 gyro_mrad=-3/-8/-3
+board: t=261737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=4 accel_mg=-251/61/10535 gyro_mrad=-2/-9/-3
+infer: seq=130 us=7306 status=0 class=1 t=262752 last=262740
+feedback: seq=130 tick=262758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=131 reads=261 faults=0 infer_n=131 infer_max_us=7366
+board: t=262737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=8 accel_mg=-235/71/10553 gyro_mrad=-3/-9/-4
+board: t=263737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=2 accel_mg=-269/81/10545 gyro_mrad=-2/-8/-4
+infer: seq=131 us=7337 status=0 class=1 t=264752 last=264740
+feedback: seq=131 tick=264758 state=1 valid=1
+board: t=264737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=4 accel_mg=-260/93/10518 gyro_mrad=-2/-7/-3
+board: t=265737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-240/76/10590 gyro_mrad=-3/-9/-3
+infer: seq=132 us=7347 status=0 class=1 t=266752 last=266740
+feedback: seq=132 tick=266758 state=1 valid=1
+board: t=266737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=11 accel_mg=-264/92/10554 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=133 reads=266 faults=0 infer_n=133 infer_max_us=7366
+board: t=267737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-247/88/10557 gyro_mrad=-2/-8/-4
+infer: seq=133 us=7350 status=0 class=1 t=268752 last=268740
+feedback: seq=133 tick=268758 state=1 valid=1
+board: t=268737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-250/86/10575 gyro_mrad=-3/-7/-3
+board: t=269737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=6 accel_mg=-258/84/10565 gyro_mrad=-2/-8/-4
+infer: seq=134 us=7337 status=0 class=1 t=270752 last=270740
+feedback: seq=134 tick=270758 state=1 valid=1
+board: t=270737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-275/95/10565 gyro_mrad=-2/-8/-3
+board: t=271737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=7 accel_mg=-257/88/10577 gyro_mrad=-2/-7/-4
+infer: seq=135 us=7326 status=0 class=1 t=272752 last=272740
+feedback: seq=135 tick=272758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=136 reads=271 faults=0 infer_n=136 infer_max_us=7366
+board: t=272737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-276/86/10545 gyro_mrad=-2/-9/-3
+board: t=273737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-250/83/10563 gyro_mrad=-3/-9/-3
+infer: seq=136 us=7322 status=0 class=1 t=274752 last=274740
+feedback: seq=136 tick=274758 state=1 valid=1
+board: t=274737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-259/88/10538 gyro_mrad=-3/-9/-3
+board: t=275737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=5 accel_mg=-271/111/10563 gyro_mrad=-3/-9/-4
+infer: seq=137 us=7344 status=0 class=1 t=276752 last=276740
+feedback: seq=137 tick=276758 state=1 valid=1
+board: t=276737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=4 accel_mg=-241/93/10566 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=138 reads=276 faults=0 infer_n=138 infer_max_us=7366
+board: t=277737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=4 accel_mg=-244/102/10529 gyro_mrad=-3/-7/-3
+infer: seq=138 us=7343 status=0 class=1 t=278752 last=278740
+feedback: seq=138 tick=278758 state=1 valid=1
+board: t=278737 valid=0x1F temp=28.3C hum=87.9% light=0.0lux ps=1 accel_mg=-250/67/10564 gyro_mrad=-1/-9/-3
+board: t=279737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=2 accel_mg=-226/81/10575 gyro_mrad=-3/-7/-3
+infer: seq=139 us=7332 status=0 class=1 t=280752 last=280740
+feedback: seq=139 tick=280758 state=1 valid=1
+board: t=280737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=7 accel_mg=-264/75/10573 gyro_mrad=-3/-9/-3
+board: t=281737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-256/89/10573 gyro_mrad=-3/-7/-4
+infer: seq=140 us=7360 status=0 class=1 t=282752 last=282740
+feedback: seq=140 tick=282758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=141 reads=281 faults=0 infer_n=141 infer_max_us=7366
+board: t=282737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=7 accel_mg=-234/61/10556 gyro_mrad=-3/-7/-3
+board: t=283737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=6 accel_mg=-235/87/10518 gyro_mrad=-3/-7/-3
+infer: seq=141 us=7321 status=0 class=1 t=284752 last=284740
+feedback: seq=141 tick=284758 state=1 valid=1
+board: t=284737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=1 accel_mg=-253/65/10538 gyro_mrad=-2/-8/-3
+board: t=285737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=7 accel_mg=-250/88/10550 gyro_mrad=-2/-8/-3
+infer: seq=142 us=7323 status=0 class=1 t=286752 last=286740
+feedback: seq=142 tick=286758 state=1 valid=1
+board: t=286737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=8 accel_mg=-231/74/10540 gyro_mrad=-2/-9/-4
+diag: heap_min=12280 stacks=268/127/584/632/245 results=143 reads=286 faults=0 infer_n=143 infer_max_us=7366
+board: t=287737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-246/92/10560 gyro_mrad=-2/-7/-4
+infer: seq=143 us=7303 status=0 class=1 t=288752 last=288740
+feedback: seq=143 tick=288758 state=1 valid=1
+board: t=288737 valid=0x1F temp=28.3C hum=87.9% light=0.0lux ps=0 accel_mg=-260/58/10565 gyro_mrad=-3/-7/-3
+board: t=289737 valid=0x1F temp=28.3C hum=87.9% light=0.0lux ps=6 accel_mg=-274/64/10542 gyro_mrad=-2/-8/-3
+infer: seq=144 us=7338 status=0 class=1 t=290752 last=290740
+feedback: seq=144 tick=290758 state=1 valid=1
+board: t=290737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=1 accel_mg=-257/67/10548 gyro_mrad=-3/-8/-4
+board: t=291737 valid=0x1F temp=28.3C hum=87.9% light=0.0lux ps=14 accel_mg=-256/71/10542 gyro_mrad=-2/-9/-3
+infer: seq=145 us=7328 status=0 class=1 t=292752 last=292740
+feedback: seq=145 tick=292758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=146 reads=291 faults=0 infer_n=146 infer_max_us=7366
+board: t=292737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=2 accel_mg=-250/80/10528 gyro_mrad=-3/-8/-4
+board: t=293737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=10 accel_mg=-247/90/10528 gyro_mrad=-3/-8/-3
+infer: seq=146 us=7330 status=0 class=1 t=294752 last=294740
+feedback: seq=146 tick=294758 state=1 valid=1
+board: t=294737 valid=0x1F temp=28.3C hum=87.9% light=0.0lux ps=7 accel_mg=-233/67/10576 gyro_mrad=-2/-8/-3
+board: t=295737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=8 accel_mg=-264/86/10564 gyro_mrad=-3/-8/-4
+infer: seq=147 us=7346 status=0 class=1 t=296752 last=296740
+feedback: seq=147 tick=296758 state=1 valid=1
+board: t=296737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-248/96/10551 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=148 reads=296 faults=0 infer_n=148 infer_max_us=7366
+board: t=297737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=5 accel_mg=-266/88/10560 gyro_mrad=-2/-7/-3
+infer: seq=148 us=7316 status=0 class=1 t=298752 last=298740
+feedback: seq=148 tick=298758 state=1 valid=1
+board: t=298737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=6 accel_mg=-251/106/10565 gyro_mrad=-2/-8/-3
+board: t=299737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=10 accel_mg=-274/90/10589 gyro_mrad=-3/-7/-4
+infer: seq=149 us=7298 status=0 class=1 t=300752 last=300740
+feedback: seq=149 tick=300758 state=1 valid=1
+board: t=300737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=6 accel_mg=-263/84/10565 gyro_mrad=-2/-8/-3
+board: t=301737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=4 accel_mg=-260/77/10564 gyro_mrad=-3/-7/-3
+infer: seq=150 us=7321 status=0 class=1 t=302752 last=302740
+feedback: seq=150 tick=302758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=151 reads=301 faults=0 infer_n=151 infer_max_us=7366
+board: t=302737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=6 accel_mg=-251/94/10562 gyro_mrad=-3/-9/-3
+board: t=303737 valid=0x1F temp=28.3C hum=87.9% light=0.0lux ps=6 accel_mg=-269/95/10526 gyro_mrad=-3/-9/-3
+infer: seq=151 us=7324 status=0 class=1 t=304752 last=304740
+feedback: seq=151 tick=304758 state=1 valid=1
+board: t=304737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=2 accel_mg=-256/92/10566 gyro_mrad=-2/-8/-3
+board: t=305737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=1 accel_mg=-250/76/10565 gyro_mrad=-2/-8/-4
+infer: seq=152 us=7321 status=0 class=1 t=306752 last=306740
+feedback: seq=152 tick=306758 state=1 valid=1
+board: t=306737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-243/70/10550 gyro_mrad=-2/-9/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=153 reads=306 faults=0 infer_n=153 infer_max_us=7366
+board: t=307737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=17 accel_mg=-256/64/10587 gyro_mrad=-2/-9/-3
+infer: seq=153 us=7352 status=0 class=1 t=308752 last=308740
+feedback: seq=153 tick=308758 state=1 valid=1
+board: t=308737 valid=0x1F temp=28.3C hum=87.9% light=0.0lux ps=1 accel_mg=-265/74/10554 gyro_mrad=-3/-9/-3
+board: t=309737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-241/57/10512 gyro_mrad=-2/-9/-3
+infer: seq=154 us=7333 status=0 class=1 t=310752 last=310740
+feedback: seq=154 tick=310758 state=1 valid=1
+board: t=310737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=7 accel_mg=-259/82/10517 gyro_mrad=-4/-8/-3
+board: t=311737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-237/71/10557 gyro_mrad=-3/-8/-3
+infer: seq=155 us=7316 status=0 class=1 t=312752 last=312740
+feedback: seq=155 tick=312758 state=1 valid=1
+diag: heap_min=12280 stacks=268/127/584/632/245 results=156 reads=311 faults=0 infer_n=156 infer_max_us=7366
+board: t=312737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-254/83/10575 gyro_mrad=-3/-8/-4
+board: t=313737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-263/70/10579 gyro_mrad=-3/-7/-4
+infer: seq=156 us=7317 status=0 class=1 t=314752 last=314740
+feedback: seq=156 tick=314758 state=1 valid=1
+board: t=314737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-275/84/10539 gyro_mrad=-2/-7/-3
+board: t=315737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=1 accel_mg=-276/79/10558 gyro_mrad=-2/-8/-3
+infer: seq=157 us=7335 status=0 class=1 t=316752 last=316740
+feedback: seq=157 tick=316758 state=1 valid=1
+board: t=316737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-245/80/10527 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=268/127/584/632/245 results=158 reads=316 faults=0 infer_n=158 infer_max_us=7366
+board: t=317737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=7 accel_mg=-266/98/10553 gyro_mrad=-2/-9/-3
+infer: seq=158 us=7356 status=0 class=1 t=318752 last=318740
+feedback: seq=158 tick=318758 state=1 valid=1
+board: t=318737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-266/87/10603 gyro_mrad=-2/-9/-3
+board: t=319737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-275/76/10581 gyro_mrad=-2/-9/-3
+infer: seq=159 us=7334 status=0 class=1 t=320752 last=320740
+feedback: seq=159 tick=320758 state=1 valid=1
+board: t=320737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-270/75/10547 gyro_mrad=-3/-8/-3
+board: t=321737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=2 accel_mg=-257/87/10538 gyro_mrad=-2/-9/-3
+infer: seq=160 us=7345 status=0 class=1 t=322752 last=322740
+feedback: seq=160 tick=322758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=161 reads=321 faults=0 infer_n=161 infer_max_us=7366
+board: t=322737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=13 accel_mg=-266/104/10559 gyro_mrad=-2/-8/-3
+board: t=323737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=5 accel_mg=-245/88/10558 gyro_mrad=-2/-9/-3
+infer: seq=161 us=7335 status=0 class=1 t=324752 last=324740
+feedback: seq=161 tick=324758 state=1 valid=1
+board: t=324737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=5 accel_mg=-270/92/10547 gyro_mrad=-2/-7/-4
+board: t=325737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=1 accel_mg=-272/74/10521 gyro_mrad=-2/-8/-3
+infer: seq=162 us=7336 status=0 class=1 t=326752 last=326740
+feedback: seq=162 tick=326758 state=1 valid=1
+board: t=326737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=1 accel_mg=-258/93/10544 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=163 reads=326 faults=0 infer_n=163 infer_max_us=7366
+board: t=327737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-251/71/10557 gyro_mrad=-3/-8/-3
+infer: seq=163 us=7347 status=0 class=1 t=328752 last=328740
+feedback: seq=163 tick=328758 state=1 valid=1
+board: t=328737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=5 accel_mg=-248/68/10566 gyro_mrad=-2/-8/-4
+board: t=329737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=1 accel_mg=-243/81/10552 gyro_mrad=-3/-8/-3
+infer: seq=164 us=7340 status=0 class=1 t=330752 last=330740
+feedback: seq=164 tick=330758 state=1 valid=1
+board: t=330737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-237/86/10520 gyro_mrad=-2/-8/-4
+board: t=331737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=7 accel_mg=-251/81/10558 gyro_mrad=-3/-7/-3
+infer: seq=165 us=7339 status=0 class=1 t=332752 last=332740
+feedback: seq=165 tick=332758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=166 reads=331 faults=0 infer_n=166 infer_max_us=7366
+board: t=332737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=1 accel_mg=-253/70/10547 gyro_mrad=-3/-8/-3
+board: t=333737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-248/76/10571 gyro_mrad=-3/-9/-3
+infer: seq=166 us=7340 status=0 class=1 t=334752 last=334740
+feedback: seq=166 tick=334758 state=1 valid=1
+board: t=334737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-250/56/10540 gyro_mrad=-3/-8/-3
+board: t=335737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=8 accel_mg=-248/81/10569 gyro_mrad=-3/-8/-4
+infer: seq=167 us=7345 status=0 class=1 t=336752 last=336740
+feedback: seq=167 tick=336758 state=1 valid=1
+board: t=336737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=0 accel_mg=-268/63/10573 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=168 reads=336 faults=0 infer_n=168 infer_max_us=7366
+board: t=337737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=6 accel_mg=-254/84/10582 gyro_mrad=-2/-8/-4
+infer: seq=168 us=7339 status=0 class=1 t=338752 last=338740
+feedback: seq=168 tick=338758 state=1 valid=1
+board: t=338737 valid=0x1F temp=28.3C hum=87.8% light=0.0lux ps=14 accel_mg=-244/69/10557 gyro_mrad=-2/-7/-3
+board: t=339737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=6 accel_mg=-247/70/10575 gyro_mrad=-3/-7/-3
+infer: seq=169 us=7338 status=0 class=1 t=340752 last=340740
+feedback: seq=169 tick=340758 state=1 valid=1
+board: t=340737 valid=0x1F temp=28.4C hum=87.7% light=0.0lux ps=2 accel_mg=-269/74/10563 gyro_mrad=-3/-7/-3
+board: t=341737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=5 accel_mg=-252/94/10573 gyro_mrad=-3/-8/-3
+infer: seq=170 us=7300 status=0 class=1 t=342752 last=342740
+feedback: seq=170 tick=342758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=171 reads=341 faults=0 infer_n=171 infer_max_us=7366
+board: t=342737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=2 accel_mg=-281/80/10542 gyro_mrad=-3/-7/-4
+board: t=343737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-251/87/10562 gyro_mrad=-3/-9/-4
+infer: seq=171 us=7326 status=0 class=1 t=344752 last=344740
+feedback: seq=171 tick=344758 state=1 valid=1
+board: t=344737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=2 accel_mg=-277/86/10579 gyro_mrad=-2/-7/-4
+board: t=345737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-266/86/10528 gyro_mrad=-3/-8/-4
+infer: seq=172 us=7323 status=0 class=1 t=346752 last=346740
+feedback: seq=172 tick=346758 state=1 valid=1
+board: t=346737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-277/105/10590 gyro_mrad=-3/0/-9
+diag: heap_min=12280 stacks=266/127/584/632/245 results=173 reads=346 faults=0 infer_n=173 infer_max_us=7366
+board: t=347737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=7 accel_mg=-245/153/10569 gyro_mrad=-9/-2/-5
+infer: seq=173 us=7294 status=0 class=1 t=348752 last=348740
+feedback: seq=173 tick=348758 state=1 valid=1
+board: t=348737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-304/110/10523 gyro_mrad=-6/-10/-4
+board: t=349737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=8 accel_mg=-192/44/10552 gyro_mrad=0/-5/0
+infer: seq=174 us=7334 status=0 class=1 t=350752 last=350740
+feedback: seq=174 tick=350758 state=1 valid=1
+board: t=350737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=10 accel_mg=-243/117/10533 gyro_mrad=-2/-9/-1
+board: t=351737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=6 accel_mg=-238/116/10551 gyro_mrad=-1/-4/-9
+infer: seq=175 us=7309 status=0 class=1 t=352752 last=352740
+feedback: seq=175 tick=352758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=176 reads=351 faults=0 infer_n=176 infer_max_us=7366
+board: t=352737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=8 accel_mg=-209/146/10541 gyro_mrad=-4/-9/-1
+board: t=353737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-141/19/10544 gyro_mrad=-1/0/-7
+infer: seq=176 us=7304 status=0 class=1 t=354752 last=354740
+feedback: seq=176 tick=354758 state=1 valid=1
+board: t=354737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=4 accel_mg=-254/89/10558 gyro_mrad=-3/-9/-4
+board: t=355737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=10 accel_mg=-245/67/10562 gyro_mrad=-3/-8/-3
+infer: seq=177 us=7332 status=0 class=1 t=356752 last=356740
+feedback: seq=177 tick=356758 state=1 valid=1
+board: t=356737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-246/83/10530 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=178 reads=356 faults=0 infer_n=178 infer_max_us=7366
+board: t=357737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-243/68/10554 gyro_mrad=-2/-8/-3
+infer: seq=178 us=7354 status=0 class=1 t=358752 last=358740
+feedback: seq=178 tick=358758 state=1 valid=1
+board: t=358737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=2 accel_mg=-246/75/10544 gyro_mrad=-2/-7/-4
+board: t=359737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-239/73/10545 gyro_mrad=-2/-8/-3
+infer: seq=179 us=7328 status=0 class=1 t=360752 last=360740
+feedback: seq=179 tick=360758 state=1 valid=1
+board: t=360737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=10 accel_mg=-256/76/10550 gyro_mrad=-2/-8/-3
+board: t=361737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-271/64/10579 gyro_mrad=-3/-9/-4
+infer: seq=180 us=7329 status=0 class=1 t=362752 last=362740
+feedback: seq=180 tick=362758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=181 reads=361 faults=0 infer_n=181 infer_max_us=7366
+board: t=362737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-250/113/10581 gyro_mrad=-3/-9/-3
+board: t=363737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=6 accel_mg=-293/73/10539 gyro_mrad=1/-7/-2
+infer: seq=181 us=7330 status=0 class=1 t=364752 last=364740
+feedback: seq=181 tick=364758 state=1 valid=1
+board: t=364737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-232/80/10565 gyro_mrad=-3/-7/-5
+board: t=365737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=7 accel_mg=-216/84/10538 gyro_mrad=-5/-5/-5
+infer: seq=182 us=7354 status=0 class=1 t=366752 last=366740
+feedback: seq=182 tick=366758 state=1 valid=1
+board: t=366737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-269/86/10539 gyro_mrad=-3/-7/-2
+diag: heap_min=12280 stacks=266/127/584/632/245 results=183 reads=366 faults=0 infer_n=183 infer_max_us=7366
+board: t=367737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=5 accel_mg=-248/68/10573 gyro_mrad=0/-12/1
+infer: seq=183 us=7323 status=0 class=1 t=368752 last=368740
+feedback: seq=183 tick=368758 state=1 valid=1
+board: t=368737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=5 accel_mg=-235/79/10565 gyro_mrad=0/-10/5
+board: t=369737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-232/86/10545 gyro_mrad=1/-3/-6
+infer: seq=184 us=7316 status=0 class=1 t=370752 last=370740
+feedback: seq=184 tick=370758 state=1 valid=1
+board: t=370737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-148/144/10619 gyro_mrad=-2/-20/7
+board: t=371737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=8 accel_mg=-214/101/10557 gyro_mrad=-2/-9/-3
+infer: seq=185 us=7339 status=0 class=1 t=372752 last=372740
+feedback: seq=185 tick=372758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=186 reads=371 faults=0 infer_n=186 infer_max_us=7366
+board: t=372737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-228/65/10563 gyro_mrad=0/-9/-1
+board: t=373737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=11 accel_mg=-235/112/10596 gyro_mrad=-4/-9/-4
+infer: seq=186 us=7331 status=0 class=1 t=374752 last=374740
+feedback: seq=186 tick=374758 state=1 valid=1
+board: t=374737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=7 accel_mg=-265/86/10559 gyro_mrad=-3/-7/-4
+board: t=375737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=2 accel_mg=-244/82/10564 gyro_mrad=-3/-7/-3
+infer: seq=187 us=7347 status=0 class=1 t=376752 last=376740
+feedback: seq=187 tick=376758 state=1 valid=1
+board: t=376737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=1 accel_mg=-235/100/10603 gyro_mrad=-3/-9/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=188 reads=376 faults=0 infer_n=188 infer_max_us=7366
+board: t=377737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=1 accel_mg=-245/81/10559 gyro_mrad=-3/-9/-3
+infer: seq=188 us=7355 status=0 class=1 t=378752 last=378740
+feedback: seq=188 tick=378758 state=1 valid=1
+board: t=378737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-264/64/10534 gyro_mrad=-2/-8/-3
+board: t=379737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-235/65/10601 gyro_mrad=-3/-8/-3
+infer: seq=189 us=7358 status=0 class=1 t=380752 last=380740
+feedback: seq=189 tick=380758 state=1 valid=1
+board: t=380737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=6 accel_mg=-250/65/10548 gyro_mrad=-2/-7/-3
+board: t=381737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=6 accel_mg=-259/53/10568 gyro_mrad=-2/-9/-3
+infer: seq=190 us=7337 status=0 class=1 t=382752 last=382740
+feedback: seq=190 tick=382758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=191 reads=381 faults=0 infer_n=191 infer_max_us=7366
+board: t=382737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=6 accel_mg=-246/69/10571 gyro_mrad=-2/-9/-3
+board: t=383737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=10 accel_mg=-237/90/10579 gyro_mrad=-2/-8/-3
+infer: seq=191 us=7343 status=0 class=1 t=384752 last=384740
+feedback: seq=191 tick=384758 state=1 valid=1
+board: t=384737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-260/79/10536 gyro_mrad=-3/-8/-4
+board: t=385737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=2 accel_mg=-244/76/10577 gyro_mrad=-3/-7/-4
+infer: seq=192 us=7339 status=0 class=1 t=386752 last=386740
+feedback: seq=192 tick=386758 state=1 valid=1
+board: t=386737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=14 accel_mg=-237/75/10545 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=193 reads=386 faults=0 infer_n=193 infer_max_us=7366
+board: t=387737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=5 accel_mg=-258/71/10536 gyro_mrad=-3/-8/-3
+infer: seq=193 us=7333 status=0 class=1 t=388752 last=388740
+feedback: seq=193 tick=388758 state=1 valid=1
+board: t=388737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-256/71/10588 gyro_mrad=-3/-8/-3
+board: t=389737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=6 accel_mg=-248/81/10557 gyro_mrad=-2/-8/-4
+infer: seq=194 us=7349 status=0 class=1 t=390752 last=390740
+feedback: seq=194 tick=390758 state=1 valid=1
+board: t=390737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=8 accel_mg=-258/75/10547 gyro_mrad=-2/-8/-4
+board: t=391737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=6 accel_mg=-248/93/10546 gyro_mrad=-3/-8/-4
+infer: seq=195 us=7321 status=0 class=1 t=392752 last=392740
+feedback: seq=195 tick=392758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=196 reads=391 faults=0 infer_n=196 infer_max_us=7366
+board: t=392737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=1 accel_mg=-253/82/10527 gyro_mrad=-3/-7/-3
+board: t=393737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=13 accel_mg=-258/94/10571 gyro_mrad=-2/-8/-3
+infer: seq=196 us=7327 status=0 class=2 t=394752 last=394740
+feedback: seq=196 tick=394758 state=2 valid=1
+board: t=394737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-312/100/10511 gyro_mrad=0/-8/-10
+board: t=395737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-283/102/10600 gyro_mrad=-2/-7/-4
+infer: seq=197 us=7344 status=0 class=1 t=396752 last=396740
+feedback: seq=197 tick=396758 state=1 valid=1
+board: t=396737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=8 accel_mg=-265/93/10571 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=198 reads=396 faults=0 infer_n=198 infer_max_us=7366
+board: t=397737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=6 accel_mg=-250/94/10545 gyro_mrad=-2/-8/-4
+infer: seq=198 us=7342 status=0 class=1 t=398752 last=398740
+feedback: seq=198 tick=398758 state=1 valid=1
+board: t=398737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-247/86/10545 gyro_mrad=-3/-8/-3
+board: t=399737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-266/87/10576 gyro_mrad=-2/-8/-3
+infer: seq=199 us=7326 status=0 class=1 t=400752 last=400740
+feedback: seq=199 tick=400758 state=1 valid=1
+board: t=400737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=4 accel_mg=-275/100/10562 gyro_mrad=-3/-9/-3
+board: t=401737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=12 accel_mg=-247/87/10578 gyro_mrad=-3/-8/-3
+infer: seq=200 us=7337 status=0 class=1 t=402752 last=402740
+feedback: seq=200 tick=402758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=201 reads=401 faults=0 infer_n=201 infer_max_us=7366
+board: t=402737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=15 accel_mg=-272/88/10619 gyro_mrad=-2/-8/-4
+board: t=403737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-246/75/10533 gyro_mrad=-2/-8/-3
+infer: seq=201 us=7324 status=0 class=1 t=404752 last=404740
+feedback: seq=201 tick=404758 state=1 valid=1
+board: t=404737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-245/80/10557 gyro_mrad=-2/-9/-4
+board: t=405737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=6 accel_mg=-259/79/10529 gyro_mrad=-2/-8/-3
+infer: seq=202 us=7296 status=0 class=1 t=406752 last=406740
+feedback: seq=202 tick=406758 state=1 valid=1
+board: t=406737 valid=0x1F temp=28.4C hum=88.2% light=0.0lux ps=0 accel_mg=-246/70/10536 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=203 reads=406 faults=0 infer_n=203 infer_max_us=7366
+board: t=407737 valid=0x1F temp=28.4C hum=88.2% light=0.0lux ps=12 accel_mg=-262/81/10553 gyro_mrad=-2/-9/-4
+infer: seq=203 us=7329 status=0 class=1 t=408752 last=408740
+feedback: seq=203 tick=408758 state=1 valid=1
+board: t=408737 valid=0x1F temp=28.4C hum=88.2% light=0.0lux ps=26 accel_mg=-240/69/10587 gyro_mrad=-2/-7/-3
+ui: state=STABLE pkg=1 t=408737
+board: t=409737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=6 accel_mg=-239/79/10566 gyro_mrad=-2/-9/-3
+ui: state=NO PACKAGE pkg=0 t=409737
+infer: seq=204 us=7319 status=0 class=1 t=410752 last=410740
+feedback: seq=204 tick=410758 state=1 valid=1
+board: t=410737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=5 accel_mg=-270/83/10568 gyro_mrad=-3/-7/-3
+board: t=411737 valid=0x1F temp=28.4C hum=88.4% light=0.0lux ps=0 accel_mg=-278/81/10589 gyro_mrad=-2/-7/-3
+infer: seq=205 us=7338 status=0 class=1 t=412752 last=412740
+feedback: seq=205 tick=412758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=206 reads=411 faults=0 infer_n=206 infer_max_us=7366
+board: t=412737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=0 accel_mg=-243/84/10535 gyro_mrad=-3/-8/-3
+board: t=413737 valid=0x1F temp=28.4C hum=88.4% light=0.0lux ps=11 accel_mg=-259/104/10569 gyro_mrad=-3/-8/-3
+infer: seq=206 us=7333 status=0 class=1 t=414752 last=414740
+feedback: seq=206 tick=414758 state=1 valid=1
+board: t=414737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=0 accel_mg=-246/88/10573 gyro_mrad=-2/-9/-3
+board: t=415737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=7 accel_mg=-244/82/10572 gyro_mrad=-3/-7/-2
+infer: seq=207 us=7329 status=0 class=1 t=416752 last=416740
+feedback: seq=207 tick=416758 state=1 valid=1
+board: t=416737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=7 accel_mg=-284/80/10575 gyro_mrad=-2/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=208 reads=416 faults=0 infer_n=208 infer_max_us=7366
+board: t=417737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=1 accel_mg=-343/-52/10469 gyro_mrad=0/-9/57
+infer: seq=208 us=7316 status=0 class=3 t=418752 last=418740
+feedback: seq=208 tick=418758 state=3 valid=1
+board: t=418737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=11 accel_mg=-231/65/10551 gyro_mrad=-2/-8/-4
+board: t=419737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=12 accel_mg=-232/82/10557 gyro_mrad=-2/-8/-3
+infer: seq=209 us=7338 status=0 class=1 t=420752 last=420740
+feedback: seq=209 tick=420758 state=1 valid=1
+board: t=420737 valid=0x1F temp=28.4C hum=88.2% light=0.0lux ps=0 accel_mg=-248/100/10562 gyro_mrad=-3/-9/-4
+board: t=421737 valid=0x1F temp=28.4C hum=88.2% light=0.0lux ps=2 accel_mg=-248/101/10553 gyro_mrad=-2/-8/-4
+infer: seq=210 us=7313 status=0 class=1 t=422752 last=422740
+feedback: seq=210 tick=422758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=211 reads=421 faults=0 infer_n=211 infer_max_us=7366
+board: t=422737 valid=0x1F temp=28.4C hum=88.3% light=0.0lux ps=12 accel_mg=-250/89/10534 gyro_mrad=-2/-7/-3
+board: t=423737 valid=0x1F temp=28.4C hum=88.2% light=0.0lux ps=0 accel_mg=-220/86/10556 gyro_mrad=-3/-8/-3
+infer: seq=211 us=7336 status=0 class=1 t=424752 last=424740
+feedback: seq=211 tick=424758 state=1 valid=1
+board: t=424737 valid=0x1F temp=28.4C hum=88.2% light=0.0lux ps=4 accel_mg=-232/64/10570 gyro_mrad=-3/-8/-4
+board: t=425737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=12 accel_mg=-207/82/10546 gyro_mrad=-3/-8/-3
+infer: seq=212 us=7328 status=0 class=1 t=426752 last=426740
+feedback: seq=212 tick=426758 state=1 valid=1
+board: t=426737 valid=0x1F temp=28.4C hum=88.2% light=0.0lux ps=0 accel_mg=-210/75/10578 gyro_mrad=-2/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=213 reads=426 faults=0 infer_n=213 infer_max_us=7366
+board: t=427737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=12 accel_mg=-215/80/10566 gyro_mrad=-2/-9/-3
+infer: seq=213 us=7332 status=0 class=1 t=428752 last=428740
+feedback: seq=213 tick=428758 state=1 valid=1
+board: t=428737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=7 accel_mg=-197/71/10520 gyro_mrad=-3/-9/-3
+board: t=429737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-207/68/10557 gyro_mrad=-2/-7/-4
+infer: seq=214 us=7322 status=0 class=1 t=430752 last=430740
+feedback: seq=214 tick=430758 state=1 valid=1
+board: t=430737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-208/59/10546 gyro_mrad=-3/-9/-3
+board: t=431737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=5 accel_mg=-195/59/10568 gyro_mrad=-3/-8/-4
+infer: seq=215 us=7339 status=0 class=1 t=432752 last=432740
+feedback: seq=215 tick=432758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=216 reads=431 faults=0 infer_n=216 infer_max_us=7366
+board: t=432737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=0 accel_mg=-276/-38/10577 gyro_mrad=2/-8/-11
+board: t=433737 valid=0x1F temp=28.4C hum=88.1% light=0.0lux ps=6 accel_mg=-180/82/10545 gyro_mrad=-5/-6/-7
+infer: seq=216 us=7305 status=0 class=1 t=434752 last=434740
+feedback: seq=216 tick=434758 state=1 valid=1
+board: t=434737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-159/-16/10595 gyro_mrad=2/-11/-13
+board: t=435737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-92/-2/10560 gyro_mrad=-2/-3/1
+infer: seq=217 us=7307 status=0 class=1 t=436752 last=436740
+feedback: seq=217 tick=436758 state=1 valid=1
+board: t=436737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-193/76/10575 gyro_mrad=-3/-7/-6
+diag: heap_min=12280 stacks=266/127/584/632/245 results=218 reads=436 faults=0 infer_n=218 infer_max_us=7366
+board: t=437737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=8 accel_mg=-201/82/10542 gyro_mrad=-1/-9/1
+infer: seq=218 us=7303 status=0 class=1 t=438752 last=438740
+feedback: seq=218 tick=438758 state=1 valid=1
+board: t=438737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=7 accel_mg=-232/79/10565 gyro_mrad=-3/-7/-7
+board: t=439737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=6 accel_mg=-225/69/10544 gyro_mrad=-2/-8/-3
+infer: seq=219 us=7336 status=0 class=1 t=440752 last=440740
+feedback: seq=219 tick=440758 state=1 valid=1
+board: t=440737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=5 accel_mg=-226/77/10593 gyro_mrad=-3/-8/-3
+board: t=441737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=0 accel_mg=-219/96/10577 gyro_mrad=-2/-9/-4
+infer: seq=220 us=7333 status=0 class=1 t=442752 last=442740
+feedback: seq=220 tick=442758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=221 reads=441 faults=0 infer_n=221 infer_max_us=7366
+board: t=442737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=8 accel_mg=-233/83/10557 gyro_mrad=-3/-9/-3
+board: t=443737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=1 accel_mg=-227/101/10534 gyro_mrad=-2/-8/-3
+infer: seq=221 us=7333 status=0 class=1 t=444752 last=444740
+feedback: seq=221 tick=444758 state=1 valid=1
+board: t=444737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=19 accel_mg=-243/92/10560 gyro_mrad=-3/-8/-4
+board: t=445737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=6 accel_mg=-235/114/10569 gyro_mrad=-3/-7/-4
+infer: seq=222 us=7322 status=0 class=1 t=446752 last=446740
+feedback: seq=222 tick=446758 state=1 valid=1
+board: t=446737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=11 accel_mg=-239/88/10560 gyro_mrad=-3/-8/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=223 reads=446 faults=0 infer_n=223 infer_max_us=7366
+board: t=447737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=10 accel_mg=-231/79/10556 gyro_mrad=-3/-9/-3
+infer: seq=223 us=7323 status=0 class=1 t=448752 last=448740
+feedback: seq=223 tick=448758 state=1 valid=1
+board: t=448737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=2 accel_mg=-239/95/10566 gyro_mrad=-2/-8/-4
+board: t=449737 valid=0x1F temp=28.4C hum=88.0% light=0.0lux ps=8 accel_mg=-227/82/10579 gyro_mrad=-3/-8/-4
+infer: seq=224 us=7321 status=0 class=1 t=450752 last=450740
+feedback: seq=224 tick=450758 state=1 valid=1
+board: t=450737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=2 accel_mg=-232/89/10547 gyro_mrad=-2/-8/-3
+board: t=451737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=2 accel_mg=-211/79/10545 gyro_mrad=-2/-8/-3
+infer: seq=225 us=7330 status=0 class=1 t=452752 last=452740
+feedback: seq=225 tick=452758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=226 reads=451 faults=0 infer_n=226 infer_max_us=7366
+board: t=452737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-275/96/10528 gyro_mrad=-1/-7/-3
+board: t=453737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-171/102/10576 gyro_mrad=-2/-7/-13
+infer: seq=226 us=7326 status=0 class=1 t=454752 last=454740
+feedback: seq=226 tick=454758 state=1 valid=1
+board: t=454737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=6 accel_mg=-233/69/10573 gyro_mrad=-3/-7/-3
+board: t=455737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=5 accel_mg=-211/68/10542 gyro_mrad=-2/-8/-3
+infer: seq=227 us=7348 status=0 class=1 t=456752 last=456740
+feedback: seq=227 tick=456758 state=1 valid=1
+board: t=456737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=10 accel_mg=-221/57/10520 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=228 reads=456 faults=0 infer_n=228 infer_max_us=7366
+board: t=457737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=4 accel_mg=-219/47/10552 gyro_mrad=-3/-8/-3
+infer: seq=228 us=7290 status=0 class=1 t=458752 last=458740
+feedback: seq=228 tick=458758 state=1 valid=1
+board: t=458737 valid=0x1F temp=28.5C hum=87.9% light=0.0lux ps=4 accel_mg=-244/59/10554 gyro_mrad=-4/-7/-9
+board: t=459737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=7 accel_mg=-284/76/10534 gyro_mrad=-2/-10/-5
+infer: seq=229 us=7321 status=0 class=1 t=460752 last=460740
+feedback: seq=229 tick=460758 state=1 valid=1
+board: t=460737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-208/69/10565 gyro_mrad=-1/-9/-2
+board: t=461737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-191/177/10572 gyro_mrad=-2/-10/-3
+infer: seq=230 us=7329 status=0 class=1 t=462752 last=462740
+feedback: seq=230 tick=462758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=231 reads=461 faults=0 infer_n=231 infer_max_us=7366
+board: t=462737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-222/81/10551 gyro_mrad=-4/-5/-8
+board: t=463737 valid=0x1F temp=28.4C hum=87.9% light=0.0lux ps=0 accel_mg=-256/70/10547 gyro_mrad=-2/-9/-4
+infer: seq=231 us=7328 status=0 class=1 t=464752 last=464740
+feedback: seq=231 tick=464758 state=1 valid=1
+board: t=464737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-223/92/10550 gyro_mrad=-3/-9/-4
+board: t=465737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=11 accel_mg=-237/83/10593 gyro_mrad=-3/-8/-4
+infer: seq=232 us=7336 status=0 class=1 t=466752 last=466740
+feedback: seq=232 tick=466758 state=1 valid=1
+board: t=466737 valid=0x1F temp=28.5C hum=87.9% light=0.0lux ps=6 accel_mg=-240/89/10565 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=233 reads=466 faults=0 infer_n=233 infer_max_us=7366
+board: t=467737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-244/81/10570 gyro_mrad=-2/-8/-4
+infer: seq=233 us=7326 status=0 class=1 t=468752 last=468740
+feedback: seq=233 tick=468758 state=1 valid=1
+board: t=468737 valid=0x1F temp=28.5C hum=87.9% light=0.0lux ps=0 accel_mg=-219/90/10562 gyro_mrad=-3/-8/-4
+board: t=469737 valid=0x1F temp=28.5C hum=87.9% light=0.0lux ps=4 accel_mg=-223/86/10564 gyro_mrad=-2/-7/-3
+infer: seq=234 us=7324 status=0 class=1 t=470752 last=470740
+feedback: seq=234 tick=470758 state=1 valid=1
+board: t=470737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=6 accel_mg=-228/79/10571 gyro_mrad=-2/-8/-3
+board: t=471737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=7 accel_mg=-222/70/10545 gyro_mrad=-3/-7/-3
+infer: seq=235 us=7337 status=0 class=1 t=472752 last=472740
+feedback: seq=235 tick=472758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=236 reads=471 faults=0 infer_n=236 infer_max_us=7366
+board: t=472737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=2 accel_mg=-246/102/10597 gyro_mrad=-3/-9/-3
+board: t=473737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-229/75/10569 gyro_mrad=-2/-7/-3
+infer: seq=236 us=7324 status=0 class=1 t=474752 last=474740
+feedback: seq=236 tick=474758 state=1 valid=1
+board: t=474737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-228/90/10569 gyro_mrad=-3/-9/-3
+board: t=475737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=7 accel_mg=-211/81/10554 gyro_mrad=-2/-9/-3
+infer: seq=237 us=7331 status=0 class=1 t=476752 last=476740
+feedback: seq=237 tick=476758 state=1 valid=1
+board: t=476737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=1 accel_mg=-221/81/10559 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=238 reads=476 faults=0 infer_n=238 infer_max_us=7366
+board: t=477737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=1 accel_mg=-215/76/10562 gyro_mrad=-2/-9/-4
+infer: seq=238 us=7330 status=0 class=1 t=478752 last=478740
+feedback: seq=238 tick=478758 state=1 valid=1
+board: t=478737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=5 accel_mg=-209/77/10541 gyro_mrad=-3/-7/-3
+board: t=479737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-211/61/10523 gyro_mrad=-2/-7/-2
+infer: seq=239 us=7360 status=0 class=1 t=480752 last=480740
+feedback: seq=239 tick=480758 state=1 valid=1
+board: t=480737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-208/65/10582 gyro_mrad=-3/-8/-4
+board: t=481737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=5 accel_mg=-209/57/10550 gyro_mrad=-3/-9/-3
+infer: seq=240 us=7340 status=0 class=1 t=482752 last=482740
+feedback: seq=240 tick=482758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=241 reads=481 faults=0 infer_n=241 infer_max_us=7366
+board: t=482737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-204/53/10562 gyro_mrad=-2/-7/-4
+board: t=483737 valid=0x1F temp=28.5C hum=87.9% light=0.0lux ps=0 accel_mg=-209/67/10548 gyro_mrad=-2/-9/-3
+infer: seq=241 us=7329 status=0 class=1 t=484752 last=484740
+feedback: seq=241 tick=484758 state=1 valid=1
+board: t=484737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-214/63/10570 gyro_mrad=-2/-7/-3
+board: t=485737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=12 accel_mg=-199/132/10563 gyro_mrad=0/-11/1
+infer: seq=242 us=7309 status=0 class=1 t=486752 last=486740
+feedback: seq=242 tick=486758 state=1 valid=1
+board: t=486737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=1 accel_mg=-90/129/10540 gyro_mrad=-5/-5/1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=243 reads=486 faults=0 infer_n=243 infer_max_us=7366
+board: t=487737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=0 accel_mg=-199/64/10536 gyro_mrad=-2/-11/-1
+infer: seq=243 us=7328 status=0 class=1 t=488752 last=488740
+feedback: seq=243 tick=488758 state=1 valid=1
+board: t=488737 valid=0x1F temp=28.4C hum=87.8% light=0.0lux ps=8 accel_mg=-184/104/10534 gyro_mrad=-2/-7/-4
+board: t=489737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-217/58/10583 gyro_mrad=-2/-9/-2
+infer: seq=244 us=7345 status=0 class=1 t=490752 last=490740
+feedback: seq=244 tick=490758 state=1 valid=1
+board: t=490737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-191/63/10562 gyro_mrad=0/-11/2
+board: t=491737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=5 accel_mg=-305/52/10552 gyro_mrad=0/-4/-6
+infer: seq=245 us=7309 status=0 class=1 t=492752 last=492740
+feedback: seq=245 tick=492758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=246 reads=491 faults=0 infer_n=246 infer_max_us=7366
+board: t=492737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=8 accel_mg=-186/118/10542 gyro_mrad=-2/-7/-4
+board: t=493737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-262/106/10516 gyro_mrad=-3/-9/4
+infer: seq=246 us=7301 status=0 class=1 t=494752 last=494740
+feedback: seq=246 tick=494758 state=1 valid=1
+board: t=494737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-195/105/10524 gyro_mrad=-3/-8/-1
+board: t=495737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-159/137/10558 gyro_mrad=-3/-4/-9
+infer: seq=247 us=7339 status=0 class=1 t=496752 last=496740
+feedback: seq=247 tick=496758 state=1 valid=1
+board: t=496737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-130/80/10552 gyro_mrad=-10/-6/21
+diag: heap_min=12280 stacks=266/127/584/632/245 results=248 reads=496 faults=0 infer_n=248 infer_max_us=7366
+board: t=497737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=15 accel_mg=-197/83/10588 gyro_mrad=-3/-7/-3
+infer: seq=248 us=7312 status=0 class=1 t=498752 last=498740
+feedback: seq=248 tick=498758 state=1 valid=1
+board: t=498737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=1 accel_mg=-237/96/10539 gyro_mrad=-2/-8/-4
+board: t=499737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=7 accel_mg=-237/96/10544 gyro_mrad=-4/-9/-3
+infer: seq=249 us=7326 status=0 class=1 t=500752 last=500740
+feedback: seq=249 tick=500758 state=1 valid=1
+board: t=500737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-193/86/10576 gyro_mrad=-2/0/-6
+board: t=501737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=0 accel_mg=-252/82/10536 gyro_mrad=-2/-10/-5
+infer: seq=250 us=7328 status=0 class=1 t=502752 last=502740
+feedback: seq=250 tick=502758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=251 reads=501 faults=0 infer_n=251 infer_max_us=7366
+board: t=502737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=5 accel_mg=-215/75/10559 gyro_mrad=-2/-9/-3
+board: t=503737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=1 accel_mg=-193/80/10569 gyro_mrad=-1/-7/-3
+infer: seq=251 us=7330 status=0 class=1 t=504752 last=504740
+feedback: seq=251 tick=504758 state=1 valid=1
+board: t=504737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=12 accel_mg=-201/67/10554 gyro_mrad=-3/-9/-4
+board: t=505737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=0 accel_mg=-197/64/10558 gyro_mrad=-2/-8/-4
+infer: seq=252 us=7326 status=0 class=1 t=506752 last=506740
+feedback: seq=252 tick=506758 state=1 valid=1
+board: t=506737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=10 accel_mg=-219/57/10548 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=253 reads=506 faults=0 infer_n=253 infer_max_us=7366
+board: t=507737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=8 accel_mg=-215/65/10532 gyro_mrad=-3/-9/-4
+infer: seq=253 us=7326 status=0 class=1 t=508752 last=508740
+feedback: seq=253 tick=508758 state=1 valid=1
+board: t=508737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=1 accel_mg=-219/55/10526 gyro_mrad=-2/-7/-3
+board: t=509737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=0 accel_mg=-220/82/10579 gyro_mrad=-2/-8/-3
+infer: seq=254 us=7329 status=0 class=1 t=510752 last=510740
+feedback: seq=254 tick=510758 state=1 valid=1
+board: t=510737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=2 accel_mg=-191/82/10582 gyro_mrad=-3/-9/-3
+board: t=511737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=14 accel_mg=-210/83/10571 gyro_mrad=-2/-9/-4
+infer: seq=255 us=7342 status=0 class=1 t=512752 last=512740
+feedback: seq=255 tick=512758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=256 reads=511 faults=0 infer_n=256 infer_max_us=7366
+board: t=512737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=1 accel_mg=-209/64/10565 gyro_mrad=-3/-9/-3
+board: t=513737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=4 accel_mg=-216/93/10539 gyro_mrad=-2/-9/-4
+infer: seq=256 us=7316 status=0 class=1 t=514752 last=514740
+feedback: seq=256 tick=514758 state=1 valid=1
+board: t=514737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=4 accel_mg=-223/113/10583 gyro_mrad=-2/-8/-3
+board: t=515737 valid=0x1F temp=28.5C hum=87.8% light=0.0lux ps=4 accel_mg=-258/104/10540 gyro_mrad=-3/-9/-3
+infer: seq=257 us=7334 status=0 class=1 t=516752 last=516740
+feedback: seq=257 tick=516758 state=1 valid=1
+board: t=516737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=10 accel_mg=-248/93/10520 gyro_mrad=-2/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=258 reads=516 faults=0 infer_n=258 infer_max_us=7366
+board: t=517737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=14 accel_mg=-233/89/10594 gyro_mrad=-2/-8/-3
+infer: seq=258 us=7353 status=0 class=1 t=518752 last=518740
+feedback: seq=258 tick=518758 state=1 valid=1
+board: t=518737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=4 accel_mg=-222/87/10566 gyro_mrad=-3/-8/-4
+board: t=519737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=10 accel_mg=-221/95/10541 gyro_mrad=-2/-9/-3
+infer: seq=259 us=7346 status=0 class=1 t=520752 last=520740
+feedback: seq=259 tick=520758 state=1 valid=1
+board: t=520737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=5 accel_mg=-203/92/10550 gyro_mrad=-3/-7/-4
+board: t=521737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=7 accel_mg=-215/88/10575 gyro_mrad=-2/-7/-3
+infer: seq=260 us=7338 status=0 class=1 t=522752 last=522740
+feedback: seq=260 tick=522758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=261 reads=521 faults=0 infer_n=261 infer_max_us=7366
+board: t=522737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=8 accel_mg=-213/64/10547 gyro_mrad=-2/-9/-3
+board: t=523737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=0 accel_mg=-209/64/10541 gyro_mrad=-2/-8/-4
+infer: seq=261 us=7343 status=0 class=1 t=524752 last=524740
+feedback: seq=261 tick=524758 state=1 valid=1
+board: t=524737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=0 accel_mg=-215/79/10556 gyro_mrad=-3/-9/-3
+board: t=525737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=4 accel_mg=-204/69/10533 gyro_mrad=-2/-8/-4
+infer: seq=262 us=7325 status=0 class=1 t=526752 last=526740
+feedback: seq=262 tick=526758 state=1 valid=1
+board: t=526737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=4 accel_mg=-198/74/10583 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=263 reads=526 faults=0 infer_n=263 infer_max_us=7366
+board: t=527737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=0 accel_mg=-209/76/10534 gyro_mrad=-2/-8/-3
+infer: seq=263 us=7348 status=0 class=1 t=528752 last=528740
+feedback: seq=263 tick=528758 state=1 valid=1
+board: t=528737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=12 accel_mg=-181/74/10532 gyro_mrad=-3/-8/-3
+board: t=529737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=0 accel_mg=-213/55/10594 gyro_mrad=-3/-9/-3
+infer: seq=264 us=7333 status=0 class=1 t=530752 last=530740
+feedback: seq=264 tick=530758 state=1 valid=1
+board: t=530737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=13 accel_mg=-271/79/10544 gyro_mrad=-9/0/5
+board: t=531737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=0 accel_mg=-178/35/10544 gyro_mrad=-3/-5/-4
+infer: seq=265 us=7321 status=0 class=1 t=532752 last=532740
+feedback: seq=265 tick=532758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=266 reads=531 faults=0 infer_n=266 infer_max_us=7366
+board: t=532737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=0 accel_mg=-225/80/10545 gyro_mrad=-3/-7/-6
+board: t=533737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=1 accel_mg=-201/83/10575 gyro_mrad=-3/-8/-3
+infer: seq=266 us=7340 status=0 class=1 t=534752 last=534740
+feedback: seq=266 tick=534758 state=1 valid=1
+board: t=534737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=5 accel_mg=-225/76/10563 gyro_mrad=-3/-7/-3
+board: t=535737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=5 accel_mg=-202/75/10527 gyro_mrad=-3/-9/-3
+infer: seq=267 us=7332 status=0 class=1 t=536752 last=536740
+feedback: seq=267 tick=536758 state=1 valid=1
+board: t=536737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=0 accel_mg=-233/84/10565 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=268 reads=536 faults=0 infer_n=268 infer_max_us=7366
+board: t=537737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=0 accel_mg=-204/50/10577 gyro_mrad=-2/-9/-4
+infer: seq=268 us=7341 status=0 class=1 t=538752 last=538740
+feedback: seq=268 tick=538758 state=1 valid=1
+board: t=538737 valid=0x1F temp=28.5C hum=87.7% light=0.0lux ps=0 accel_mg=-231/59/10582 gyro_mrad=-3/-7/-3
+board: t=539737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=8 accel_mg=-191/84/10607 gyro_mrad=-2/-9/-3
+infer: seq=269 us=7329 status=0 class=1 t=540752 last=540740
+feedback: seq=269 tick=540758 state=1 valid=1
+board: t=540737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=5 accel_mg=-213/100/10554 gyro_mrad=-2/-8/-3
+board: t=541737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=1 accel_mg=-248/90/10572 gyro_mrad=-3/-8/-3
+infer: seq=270 us=7353 status=0 class=1 t=542752 last=542740
+feedback: seq=270 tick=542758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=271 reads=541 faults=0 infer_n=271 infer_max_us=7366
+board: t=542737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=14 accel_mg=-247/100/10571 gyro_mrad=-2/-8/-3
+board: t=543737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=2 accel_mg=-232/82/10560 gyro_mrad=-3/-9/-4
+infer: seq=271 us=7334 status=0 class=1 t=544752 last=544740
+feedback: seq=271 tick=544758 state=1 valid=1
+board: t=544737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=2 accel_mg=-238/88/10587 gyro_mrad=-3/-7/-3
+board: t=545737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=0 accel_mg=-241/86/10593 gyro_mrad=-3/-9/-3
+infer: seq=272 us=7330 status=0 class=1 t=546752 last=546740
+feedback: seq=272 tick=546758 state=1 valid=1
+board: t=546737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=11 accel_mg=-210/98/10583 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=273 reads=546 faults=0 infer_n=273 infer_max_us=7366
+board: t=547737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=13 accel_mg=-219/86/10568 gyro_mrad=-2/-9/-3
+infer: seq=273 us=7331 status=0 class=1 t=548752 last=548740
+feedback: seq=273 tick=548758 state=1 valid=1
+board: t=548737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=2 accel_mg=-190/175/10589 gyro_mrad=0/-7/-9
+board: t=549737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=5 accel_mg=-246/79/10538 gyro_mrad=-2/-9/-7
+infer: seq=274 us=7313 status=0 class=1 t=550752 last=550740
+feedback: seq=274 tick=550758 state=1 valid=1
+board: t=550737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=12 accel_mg=-149/128/10576 gyro_mrad=-4/-7/-4
+board: t=551737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=5 accel_mg=-191/167/10563 gyro_mrad=-6/-10/0
+infer: seq=275 us=7344 status=0 class=1 t=552752 last=552740
+feedback: seq=275 tick=552758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=276 reads=551 faults=0 infer_n=276 infer_max_us=7366
+board: t=552737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=19 accel_mg=-181/53/10541 gyro_mrad=-4/-1/-31
+board: t=553737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=12 accel_mg=-209/118/10550 gyro_mrad=-6/-6/-3
+infer: seq=276 us=7322 status=0 class=1 t=554752 last=554740
+feedback: seq=276 tick=554758 state=1 valid=1
+board: t=554737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=4 accel_mg=-199/59/10506 gyro_mrad=0/-11/-4
+board: t=555737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=0 accel_mg=-209/113/10553 gyro_mrad=-3/-9/-1
+infer: seq=277 us=7314 status=0 class=1 t=556752 last=556740
+feedback: seq=277 tick=556758 state=1 valid=1
+board: t=556737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=1 accel_mg=-207/86/10527 gyro_mrad=-3/-7/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=278 reads=556 faults=0 infer_n=278 infer_max_us=7366
+board: t=557737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=4 accel_mg=-192/112/10571 gyro_mrad=-3/-7/-5
+infer: seq=278 us=7342 status=0 class=1 t=558752 last=558740
+feedback: seq=278 tick=558758 state=1 valid=1
+board: t=558737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=8 accel_mg=-225/89/10542 gyro_mrad=-4/-10/-7
+board: t=559737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=1 accel_mg=-164/93/10562 gyro_mrad=-3/-6/-4
+infer: seq=279 us=7323 status=0 class=1 t=560752 last=560740
+feedback: seq=279 tick=560758 state=1 valid=1
+board: t=560737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=1 accel_mg=-229/120/10556 gyro_mrad=4/-12/10
+board: t=561737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=0 accel_mg=-192/100/10528 gyro_mrad=-3/-7/-2
+infer: seq=280 us=7300 status=0 class=1 t=562752 last=562740
+feedback: seq=280 tick=562758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=281 reads=561 faults=0 infer_n=281 infer_max_us=7366
+board: t=562737 valid=0x1F temp=28.6C hum=87.6% light=0.0lux ps=1 accel_mg=-223/67/10539 gyro_mrad=-3/-7/-3
+board: t=563737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=0 accel_mg=-226/74/10542 gyro_mrad=-3/-7/-3
+infer: seq=281 us=7304 status=0 class=1 t=564752 last=564740
+feedback: seq=281 tick=564758 state=1 valid=1
+board: t=564737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=6 accel_mg=-226/75/10547 gyro_mrad=-3/-7/-3
+board: t=565737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=10 accel_mg=-245/84/10581 gyro_mrad=-2/-8/-3
+infer: seq=282 us=7331 status=0 class=1 t=566752 last=566740
+feedback: seq=282 tick=566758 state=1 valid=1
+board: t=566737 valid=0x1F temp=28.5C hum=87.6% light=0.0lux ps=1 accel_mg=-241/84/10559 gyro_mrad=-2/-9/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=283 reads=566 faults=0 infer_n=283 infer_max_us=7366
+board: t=567737 valid=0x1F temp=28.6C hum=87.6% light=0.0lux ps=0 accel_mg=-225/89/10602 gyro_mrad=-2/-8/-3
+infer: seq=283 us=7330 status=0 class=1 t=568752 last=568740
+feedback: seq=283 tick=568758 state=1 valid=1
+board: t=568737 valid=0x1F temp=28.5C hum=87.5% light=0.0lux ps=0 accel_mg=-221/106/10556 gyro_mrad=-2/-7/-3
+board: t=569737 valid=0x1F temp=28.5C hum=87.5% light=0.0lux ps=0 accel_mg=-225/79/10564 gyro_mrad=-2/-9/-3
+infer: seq=284 us=7332 status=0 class=1 t=570752 last=570740
+feedback: seq=284 tick=570758 state=1 valid=1
+board: t=570737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=2 accel_mg=-217/87/10596 gyro_mrad=-3/-8/-2
+board: t=571737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=13 accel_mg=-229/79/10553 gyro_mrad=-2/-8/-3
+infer: seq=285 us=7311 status=0 class=1 t=572752 last=572740
+feedback: seq=285 tick=572758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=286 reads=571 faults=0 infer_n=286 infer_max_us=7366
+board: t=572737 valid=0x1F temp=28.5C hum=87.5% light=0.0lux ps=6 accel_mg=-229/69/10621 gyro_mrad=-3/-7/-3
+board: t=573737 valid=0x1F temp=28.6C hum=87.6% light=0.0lux ps=0 accel_mg=-231/88/10533 gyro_mrad=0/-11/-4
+infer: seq=286 us=7302 status=0 class=1 t=574752 last=574740
+feedback: seq=286 tick=574758 state=1 valid=1
+board: t=574737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=13 accel_mg=-209/104/10590 gyro_mrad=0/-6/2
+board: t=575737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-225/118/10541 gyro_mrad=-2/-9/-5
+infer: seq=287 us=7331 status=0 class=1 t=576752 last=576740
+feedback: seq=287 tick=576758 state=1 valid=1
+board: t=576737 valid=0x1F temp=28.5C hum=87.5% light=0.0lux ps=6 accel_mg=-197/126/10609 gyro_mrad=3/4/-22
+diag: heap_min=12280 stacks=266/127/584/632/245 results=288 reads=576 faults=0 infer_n=288 infer_max_us=7366
+board: t=577737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-252/50/10539 gyro_mrad=-3/-8/-4
+infer: seq=288 us=7341 status=0 class=1 t=578752 last=578740
+feedback: seq=288 tick=578758 state=1 valid=1
+board: t=578737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-210/59/10565 gyro_mrad=-2/-10/-4
+board: t=579737 valid=0x1F temp=28.6C hum=87.6% light=0.0lux ps=0 accel_mg=-205/56/10538 gyro_mrad=-2/-8/-3
+infer: seq=289 us=7348 status=0 class=1 t=580752 last=580740
+feedback: seq=289 tick=580758 state=1 valid=1
+board: t=580737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-203/61/10553 gyro_mrad=0/-9/-3
+board: t=581737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=4 accel_mg=-229/61/10559 gyro_mrad=-2/-9/-1
+infer: seq=290 us=7321 status=0 class=1 t=582752 last=582740
+feedback: seq=290 tick=582758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=291 reads=581 faults=0 infer_n=291 infer_max_us=7366
+board: t=582737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=7 accel_mg=-204/79/10548 gyro_mrad=-2/-9/-2
+board: t=583737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-231/75/10582 gyro_mrad=-3/-8/-3
+infer: seq=291 us=7299 status=0 class=1 t=584752 last=584740
+feedback: seq=291 tick=584758 state=1 valid=1
+board: t=584737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=1 accel_mg=-215/69/10520 gyro_mrad=0/-10/-1
+board: t=585737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=2 accel_mg=-226/74/10548 gyro_mrad=-3/-9/-3
+infer: seq=292 us=7333 status=0 class=1 t=586752 last=586740
+feedback: seq=292 tick=586758 state=1 valid=1
+board: t=586737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-165/98/10584 gyro_mrad=-1/-9/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=293 reads=586 faults=0 infer_n=293 infer_max_us=7366
+board: t=587737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-196/65/10545 gyro_mrad=-2/-8/-4
+infer: seq=293 us=7341 status=0 class=1 t=588752 last=588740
+feedback: seq=293 tick=588758 state=1 valid=1
+board: t=588737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=10 accel_mg=-177/43/10545 gyro_mrad=1/-6/-8
+board: t=589737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=8 accel_mg=-216/98/10551 gyro_mrad=-3/-9/-5
+infer: seq=294 us=7340 status=0 class=1 t=590752 last=590740
+feedback: seq=294 tick=590758 state=1 valid=1
+board: t=590737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-204/124/10545 gyro_mrad=-6/-12/31
+board: t=591737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=2 accel_mg=-229/93/10547 gyro_mrad=-3/-9/-5
+infer: seq=295 us=7311 status=0 class=1 t=592752 last=592740
+feedback: seq=295 tick=592758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=296 reads=591 faults=0 infer_n=296 infer_max_us=7366
+board: t=592737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-232/87/10564 gyro_mrad=-2/-8/-3
+board: t=593737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=5 accel_mg=-229/75/10548 gyro_mrad=-2/-9/-4
+infer: seq=296 us=7328 status=0 class=1 t=594752 last=594740
+feedback: seq=296 tick=594758 state=1 valid=1
+board: t=594737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=5 accel_mg=-231/96/10587 gyro_mrad=-2/-8/-4
+board: t=595737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=5 accel_mg=-220/108/10533 gyro_mrad=-3/-9/-3
+infer: seq=297 us=7331 status=0 class=1 t=596752 last=596740
+feedback: seq=297 tick=596758 state=1 valid=1
+board: t=596737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=6 accel_mg=-247/70/10552 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=298 reads=596 faults=0 infer_n=298 infer_max_us=7366
+board: t=597737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=8 accel_mg=-223/93/10564 gyro_mrad=-2/-9/-3
+infer: seq=298 us=7323 status=0 class=1 t=598752 last=598740
+feedback: seq=298 tick=598758 state=1 valid=1
+board: t=598737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-228/94/10564 gyro_mrad=-3/-8/-4
+board: t=599737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-231/88/10579 gyro_mrad=-3/-7/-3
+infer: seq=299 us=7338 status=0 class=1 t=600752 last=600740
+feedback: seq=299 tick=600758 state=1 valid=1
+board: t=600737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-226/100/10600 gyro_mrad=-3/-8/-3
+board: t=601737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=10 accel_mg=-209/77/10545 gyro_mrad=-2/-8/-3
+infer: seq=300 us=7332 status=0 class=1 t=602752 last=602740
+feedback: seq=300 tick=602758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=301 reads=601 faults=0 infer_n=301 infer_max_us=7366
+board: t=602737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-239/67/10554 gyro_mrad=-2/-8/-3
+board: t=603737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=6 accel_mg=-222/77/10560 gyro_mrad=-3/-7/-4
+infer: seq=301 us=7364 status=0 class=1 t=604752 last=604740
+feedback: seq=301 tick=604758 state=1 valid=1
+board: t=604737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-209/76/10600 gyro_mrad=-3/-9/-4
+board: t=605737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-209/75/10563 gyro_mrad=-2/-9/-3
+infer: seq=302 us=7318 status=0 class=1 t=606752 last=606740
+feedback: seq=302 tick=606758 state=1 valid=1
+board: t=606737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=6 accel_mg=-201/55/10556 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=303 reads=606 faults=0 infer_n=303 infer_max_us=7366
+board: t=607737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-202/69/10556 gyro_mrad=-3/-9/-3
+infer: seq=303 us=7340 status=0 class=1 t=608752 last=608740
+feedback: seq=303 tick=608758 state=1 valid=1
+board: t=608737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=4 accel_mg=-203/81/10544 gyro_mrad=-2/-8/-3
+board: t=609737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=6 accel_mg=-208/83/10578 gyro_mrad=-3/-9/-3
+infer: seq=304 us=7327 status=0 class=1 t=610752 last=610740
+feedback: seq=304 tick=610758 state=1 valid=1
+board: t=610737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=8 accel_mg=-213/73/10556 gyro_mrad=-2/-9/-4
+board: t=611737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-233/79/10551 gyro_mrad=-2/-8/-3
+infer: seq=305 us=7320 status=0 class=1 t=612752 last=612740
+feedback: seq=305 tick=612758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=306 reads=611 faults=0 infer_n=306 infer_max_us=7366
+board: t=612737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=5 accel_mg=-217/75/10565 gyro_mrad=-3/-8/-3
+board: t=613737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=7 accel_mg=-232/71/10548 gyro_mrad=-3/-9/-3
+infer: seq=306 us=7305 status=0 class=1 t=614752 last=614740
+feedback: seq=306 tick=614758 state=1 valid=1
+board: t=614737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=5 accel_mg=-228/93/10551 gyro_mrad=-2/-7/-3
+board: t=615737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=2 accel_mg=-245/76/10558 gyro_mrad=-3/-7/-4
+infer: seq=307 us=7317 status=0 class=1 t=616752 last=616740
+feedback: seq=307 tick=616758 state=1 valid=1
+board: t=616737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-226/65/10578 gyro_mrad=-2/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=308 reads=616 faults=0 infer_n=308 infer_max_us=7366
+board: t=617737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-219/92/10541 gyro_mrad=-3/-7/-4
+infer: seq=308 us=7318 status=0 class=1 t=618752 last=618740
+feedback: seq=308 tick=618758 state=1 valid=1
+board: t=618737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=1 accel_mg=-210/84/10538 gyro_mrad=-2/-8/-3
+board: t=619737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=21 accel_mg=-221/106/10570 gyro_mrad=-2/-8/-3
+ui: state=STABLE pkg=1 t=619737
+infer: seq=309 us=7351 status=0 class=1 t=620752 last=620740
+feedback: seq=309 tick=620758 state=1 valid=1
+board: t=620737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=12 accel_mg=-213/71/10566 gyro_mrad=-3/-7/-3
+board: t=621737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=6 accel_mg=-237/87/10562 gyro_mrad=-3/-8/-3
+ui: state=NO PACKAGE pkg=0 t=621737
+infer: seq=310 us=7333 status=0 class=1 t=622752 last=622740
+feedback: seq=310 tick=622758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=311 reads=621 faults=0 infer_n=311 infer_max_us=7366
+board: t=622737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=1 accel_mg=-223/83/10570 gyro_mrad=-2/-8/-3
+board: t=623737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-225/104/10545 gyro_mrad=-3/-6/-3
+infer: seq=311 us=7333 status=0 class=1 t=624752 last=624740
+feedback: seq=311 tick=624758 state=1 valid=1
+board: t=624737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-226/80/10523 gyro_mrad=-2/-8/-3
+board: t=625737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=6 accel_mg=-220/81/10593 gyro_mrad=-2/-8/-3
+infer: seq=312 us=7344 status=0 class=1 t=626752 last=626740
+feedback: seq=312 tick=626758 state=1 valid=1
+board: t=626737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-209/65/10558 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=313 reads=626 faults=0 infer_n=313 infer_max_us=7366
+board: t=627737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=8 accel_mg=-207/88/10583 gyro_mrad=-3/-8/-4
+infer: seq=313 us=7326 status=0 class=1 t=628752 last=628740
+feedback: seq=313 tick=628758 state=1 valid=1
+board: t=628737 valid=0x1F temp=28.6C hum=87.3% light=0.0lux ps=5 accel_mg=-205/82/10581 gyro_mrad=-2/-8/-3
+board: t=629737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=4 accel_mg=-198/73/10558 gyro_mrad=-3/-9/-4
+infer: seq=314 us=7312 status=0 class=1 t=630752 last=630740
+feedback: seq=314 tick=630758 state=1 valid=1
+board: t=630737 valid=0x1F temp=28.6C hum=87.3% light=0.0lux ps=2 accel_mg=-196/74/10544 gyro_mrad=-2/-9/-3
+board: t=631737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-207/67/10517 gyro_mrad=-2/-8/-3
+infer: seq=315 us=7334 status=0 class=1 t=632752 last=632740
+feedback: seq=315 tick=632758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=316 reads=631 faults=0 infer_n=316 infer_max_us=7366
+board: t=632737 valid=0x1F temp=28.6C hum=87.3% light=0.0lux ps=11 accel_mg=-208/61/10532 gyro_mrad=-3/-9/-3
+board: t=633737 valid=0x1F temp=28.6C hum=87.3% light=0.0lux ps=4 accel_mg=-222/86/10504 gyro_mrad=-2/-8/-3
+infer: seq=316 us=7334 status=0 class=1 t=634752 last=634740
+feedback: seq=316 tick=634758 state=1 valid=1
+board: t=634737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=8 accel_mg=-221/70/10556 gyro_mrad=-2/-8/-3
+board: t=635737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-227/68/10556 gyro_mrad=-3/-8/-4
+infer: seq=317 us=7320 status=0 class=1 t=636752 last=636740
+feedback: seq=317 tick=636758 state=1 valid=1
+board: t=636737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-237/62/10551 gyro_mrad=-2/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=318 reads=636 faults=0 infer_n=318 infer_max_us=7366
+board: t=637737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=6 accel_mg=-229/73/10562 gyro_mrad=-2/-8/-3
+infer: seq=318 us=7348 status=0 class=1 t=638752 last=638740
+feedback: seq=318 tick=638758 state=1 valid=1
+board: t=638737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=1 accel_mg=-248/71/10536 gyro_mrad=-3/-7/-3
+board: t=639737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=5 accel_mg=-233/100/10559 gyro_mrad=-3/-7/-3
+infer: seq=319 us=7332 status=0 class=1 t=640752 last=640740
+feedback: seq=319 tick=640758 state=1 valid=1
+board: t=640737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=4 accel_mg=-234/81/10556 gyro_mrad=-3/-7/-4
+board: t=641737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-233/73/10576 gyro_mrad=-2/-9/-3
+infer: seq=320 us=7339 status=0 class=1 t=642752 last=642740
+feedback: seq=320 tick=642758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=321 reads=641 faults=0 infer_n=321 infer_max_us=7366
+board: t=642737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-240/92/10557 gyro_mrad=-2/-8/-3
+board: t=643737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-219/80/10540 gyro_mrad=-2/-8/-4
+infer: seq=321 us=7325 status=0 class=1 t=644752 last=644740
+feedback: seq=321 tick=644758 state=1 valid=1
+board: t=644737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-244/87/10582 gyro_mrad=-2/-8/-3
+board: t=645737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=10 accel_mg=-241/75/10539 gyro_mrad=-2/-7/-3
+infer: seq=322 us=7330 status=0 class=1 t=646752 last=646740
+feedback: seq=322 tick=646758 state=1 valid=1
+board: t=646737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=4 accel_mg=-220/90/10542 gyro_mrad=-2/-7/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=323 reads=646 faults=0 infer_n=323 infer_max_us=7366
+board: t=647737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=6 accel_mg=-225/98/10566 gyro_mrad=-3/-8/-3
+infer: seq=323 us=7332 status=0 class=1 t=648752 last=648740
+feedback: seq=323 tick=648758 state=1 valid=1
+board: t=648737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=6 accel_mg=-241/81/10577 gyro_mrad=-3/-9/-3
+board: t=649737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=1 accel_mg=-226/90/10539 gyro_mrad=-3/-9/-3
+infer: seq=324 us=7333 status=0 class=1 t=650752 last=650740
+feedback: seq=324 tick=650758 state=1 valid=1
+board: t=650737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=2 accel_mg=-215/83/10560 gyro_mrad=-2/-9/-4
+board: t=651737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=4 accel_mg=-225/76/10545 gyro_mrad=-3/-7/-3
+infer: seq=325 us=7326 status=0 class=1 t=652752 last=652740
+feedback: seq=325 tick=652758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=326 reads=651 faults=0 infer_n=326 infer_max_us=7366
+board: t=652737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=12 accel_mg=-215/77/10569 gyro_mrad=-3/-7/-3
+board: t=653737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-219/75/10562 gyro_mrad=-2/-7/-4
+infer: seq=326 us=7335 status=0 class=1 t=654752 last=654740
+feedback: seq=326 tick=654758 state=1 valid=1
+board: t=654737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=5 accel_mg=-210/65/10568 gyro_mrad=-2/-8/-3
+board: t=655737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=1 accel_mg=-205/63/10540 gyro_mrad=-2/-8/-4
+infer: seq=327 us=7358 status=0 class=1 t=656752 last=656740
+feedback: seq=327 tick=656758 state=1 valid=1
+board: t=656737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-208/73/10566 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=328 reads=656 faults=0 infer_n=328 infer_max_us=7366
+board: t=657737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=5 accel_mg=-215/86/10562 gyro_mrad=-2/-8/-3
+infer: seq=328 us=7329 status=0 class=1 t=658752 last=658740
+feedback: seq=328 tick=658758 state=1 valid=1
+board: t=658737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-202/65/10515 gyro_mrad=-2/-9/-3
+board: t=659737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-203/62/10546 gyro_mrad=-3/-8/-4
+infer: seq=329 us=7335 status=0 class=1 t=660752 last=660740
+feedback: seq=329 tick=660758 state=1 valid=1
+board: t=660737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=7 accel_mg=-214/62/10547 gyro_mrad=-3/-8/-4
+board: t=661737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=4 accel_mg=-196/82/10562 gyro_mrad=-2/-9/-3
+infer: seq=330 us=7339 status=0 class=1 t=662752 last=662740
+feedback: seq=330 tick=662758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=331 reads=661 faults=0 infer_n=331 infer_max_us=7366
+board: t=662737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=8 accel_mg=-232/57/10560 gyro_mrad=-2/-9/-3
+board: t=663737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=15 accel_mg=-219/70/10539 gyro_mrad=2/-16/-3
+infer: seq=331 us=7340 status=0 class=1 t=664752 last=664740
+feedback: seq=331 tick=664758 state=1 valid=1
+board: t=664737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=5 accel_mg=-226/67/10557 gyro_mrad=-2/-9/-3
+board: t=665737 valid=0x1F temp=28.7C hum=87.5% light=0.0lux ps=1 accel_mg=-199/100/10535 gyro_mrad=-3/-7/-4
+infer: seq=332 us=7307 status=0 class=1 t=666752 last=666740
+feedback: seq=332 tick=666758 state=1 valid=1
+board: t=666737 valid=0x1F temp=28.7C hum=87.5% light=0.0lux ps=6 accel_mg=-198/94/10563 gyro_mrad=-3/-8/-5
+diag: heap_min=12280 stacks=266/127/584/632/245 results=333 reads=666 faults=0 infer_n=333 infer_max_us=7366
+board: t=667737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-225/96/10534 gyro_mrad=-2/-8/-3
+infer: seq=333 us=7300 status=0 class=1 t=668752 last=668740
+feedback: seq=333 tick=668758 state=1 valid=1
+board: t=668737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=17 accel_mg=-198/87/10552 gyro_mrad=-2/-7/-1
+board: t=669737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=2 accel_mg=-221/73/10534 gyro_mrad=-2/-10/-2
+infer: seq=334 us=7320 status=0 class=1 t=670752 last=670740
+feedback: seq=334 tick=670758 state=1 valid=1
+board: t=670737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=8 accel_mg=-219/124/10553 gyro_mrad=-3/-8/-2
+board: t=671737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=2 accel_mg=-167/144/10571 gyro_mrad=-6/-10/-6
+infer: seq=335 us=7317 status=0 class=1 t=672752 last=672740
+feedback: seq=335 tick=672758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=336 reads=671 faults=0 infer_n=336 infer_max_us=7366
+board: t=672737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=0 accel_mg=-215/96/10547 gyro_mrad=-2/-8/-1
+board: t=673737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=0 accel_mg=-207/92/10570 gyro_mrad=-2/-7/-4
+infer: seq=336 us=7330 status=0 class=1 t=674752 last=674740
+feedback: seq=336 tick=674758 state=1 valid=1
+board: t=674737 valid=0x1F temp=28.6C hum=87.5% light=0.0lux ps=11 accel_mg=-222/83/10538 gyro_mrad=-3/-7/-4
+board: t=675737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=6 accel_mg=-225/75/10564 gyro_mrad=-3/-7/-4
+infer: seq=337 us=7324 status=0 class=3 t=676752 last=676740
+feedback: seq=337 tick=676758 state=3 valid=1
+board: t=676737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=13 accel_mg=-201/62/10579 gyro_mrad=-3/-7/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=338 reads=676 faults=0 infer_n=338 infer_max_us=7366
+board: t=677737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=4 accel_mg=-207/58/10517 gyro_mrad=-3/-7/-4
+infer: seq=338 us=7332 status=0 class=1 t=678752 last=678740
+feedback: seq=338 tick=678758 state=1 valid=1
+board: t=678737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=7 accel_mg=-205/96/10522 gyro_mrad=-3/-8/-3
+board: t=679737 valid=0x1F temp=28.6C hum=87.4% light=0.0lux ps=13 accel_mg=-184/79/10524 gyro_mrad=-3/-7/-3
+infer: seq=339 us=7353 status=0 class=1 t=680752 last=680740
+feedback: seq=339 tick=680758 state=1 valid=1
+board: t=680737 valid=0x1F temp=28.7C hum=87.5% light=0.0lux ps=5 accel_mg=-186/75/10585 gyro_mrad=-2/-7/-3
+board: t=681737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=4 accel_mg=-192/67/10553 gyro_mrad=-2/-7/-3
+infer: seq=340 us=7309 status=0 class=1 t=682752 last=682740
+feedback: seq=340 tick=682758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=341 reads=681 faults=0 infer_n=341 infer_max_us=7366
+board: t=682737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=2 accel_mg=-190/65/10560 gyro_mrad=-3/-9/-3
+board: t=683737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=0 accel_mg=-219/57/10552 gyro_mrad=-3/-7/-3
+infer: seq=341 us=7365 status=0 class=1 t=684752 last=684740
+feedback: seq=341 tick=684758 state=1 valid=1
+board: t=684737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=4 accel_mg=-197/67/10551 gyro_mrad=-2/-8/-3
+board: t=685737 valid=0x1F temp=28.7C hum=87.5% light=0.0lux ps=8 accel_mg=-198/67/10548 gyro_mrad=-2/-7/-3
+infer: seq=342 us=7317 status=0 class=1 t=686752 last=686740
+feedback: seq=342 tick=686758 state=1 valid=1
+board: t=686737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=4 accel_mg=-195/79/10535 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=343 reads=686 faults=0 infer_n=343 infer_max_us=7366
+board: t=687737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=0 accel_mg=-201/96/10548 gyro_mrad=-3/-9/-3
+infer: seq=343 us=7339 status=0 class=1 t=688752 last=688740
+feedback: seq=343 tick=688758 state=1 valid=1
+board: t=688737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=7 accel_mg=-223/80/10552 gyro_mrad=-2/-9/-4
+board: t=689737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=1 accel_mg=-204/68/10546 gyro_mrad=-3/-9/-3
+infer: seq=344 us=7314 status=0 class=1 t=690752 last=690740
+feedback: seq=344 tick=690758 state=1 valid=1
+board: t=690737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=0 accel_mg=-223/70/10559 gyro_mrad=-2/-9/-4
+board: t=691737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=5 accel_mg=-214/88/10528 gyro_mrad=-2/-8/-3
+infer: seq=345 us=7362 status=0 class=1 t=692752 last=692740
+feedback: seq=345 tick=692758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=346 reads=691 faults=0 infer_n=346 infer_max_us=7366
+board: t=692737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=10 accel_mg=-187/87/10557 gyro_mrad=-2/-8/-3
+board: t=693737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=2 accel_mg=-217/90/10546 gyro_mrad=-2/-8/-3
+infer: seq=346 us=7324 status=0 class=1 t=694752 last=694740
+feedback: seq=346 tick=694758 state=1 valid=1
+board: t=694737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=6 accel_mg=-221/99/10542 gyro_mrad=-2/-9/-4
+board: t=695737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=0 accel_mg=-193/111/10556 gyro_mrad=-3/-8/-3
+infer: seq=347 us=7331 status=0 class=1 t=696752 last=696740
+feedback: seq=347 tick=696758 state=1 valid=1
+board: t=696737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=0 accel_mg=-223/87/10596 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=348 reads=696 faults=0 infer_n=348 infer_max_us=7366
+board: t=697737 valid=0x1F temp=28.6C hum=87.3% light=0.0lux ps=5 accel_mg=-209/84/10571 gyro_mrad=-2/-7/-3
+infer: seq=348 us=7326 status=0 class=1 t=698752 last=698740
+feedback: seq=348 tick=698758 state=1 valid=1
+board: t=698737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=4 accel_mg=-208/82/10565 gyro_mrad=-2/-8/-4
+board: t=699737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=0 accel_mg=-210/90/10533 gyro_mrad=-3/-8/-3
+infer: seq=349 us=7321 status=0 class=1 t=700752 last=700740
+feedback: seq=349 tick=700758 state=1 valid=1
+board: t=700737 valid=0x1F temp=28.7C hum=87.4% light=0.0lux ps=13 accel_mg=-199/90/10572 gyro_mrad=-3/-8/-3
+board: t=701737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-192/88/10557 gyro_mrad=-2/-8/-3
+infer: seq=350 us=7314 status=0 class=1 t=702752 last=702740
+feedback: seq=350 tick=702758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=351 reads=701 faults=0 infer_n=351 infer_max_us=7366
+board: t=702737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-183/89/10545 gyro_mrad=-3/-8/-3
+board: t=703737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-189/95/10581 gyro_mrad=-2/-9/-3
+infer: seq=351 us=7336 status=0 class=1 t=704752 last=704740
+feedback: seq=351 tick=704758 state=1 valid=1
+board: t=704737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=8 accel_mg=-189/83/10571 gyro_mrad=-2/-8/-3
+board: t=705737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-202/89/10572 gyro_mrad=-2/-7/-3
+infer: seq=352 us=7324 status=0 class=1 t=706752 last=706740
+feedback: seq=352 tick=706758 state=1 valid=1
+board: t=706737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-186/86/10578 gyro_mrad=-2/-8/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=353 reads=706 faults=0 infer_n=353 infer_max_us=7366
+board: t=707737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=2 accel_mg=-189/75/10552 gyro_mrad=-3/-9/-3
+infer: seq=353 us=7333 status=0 class=1 t=708752 last=708740
+feedback: seq=353 tick=708758 state=1 valid=1
+board: t=708737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-165/65/10568 gyro_mrad=-2/-8/-3
+board: t=709737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-128/84/10551 gyro_mrad=-7/-4/-7
+infer: seq=354 us=7331 status=0 class=1 t=710752 last=710740
+feedback: seq=354 tick=710758 state=1 valid=1
+board: t=710737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=7 accel_mg=-209/65/10568 gyro_mrad=-3/-7/-5
+board: t=711737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-174/77/10546 gyro_mrad=-4/-10/-5
+infer: seq=355 us=7292 status=0 class=1 t=712752 last=712740
+feedback: seq=355 tick=712758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=356 reads=711 faults=0 infer_n=356 infer_max_us=7366
+board: t=712737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-283/-71/10502 gyro_mrad=0/-4/-4
+board: t=713737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=11 accel_mg=-196/92/10486 gyro_mrad=-4/-10/-13
+infer: seq=356 us=7296 status=0 class=1 t=714752 last=714740
+feedback: seq=356 tick=714758 state=1 valid=1
+board: t=714737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=5 accel_mg=-183/90/10556 gyro_mrad=-3/-8/-3
+board: t=715737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-185/64/10568 gyro_mrad=-1/-8/0
+infer: seq=357 us=7331 status=0 class=1 t=716752 last=716740
+feedback: seq=357 tick=716758 state=1 valid=1
+board: t=716737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-235/21/10527 gyro_mrad=-4/-8/-5
+diag: heap_min=12280 stacks=266/127/584/632/245 results=358 reads=716 faults=0 infer_n=358 infer_max_us=7366
+board: t=717737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=8 accel_mg=-248/57/10554 gyro_mrad=0/-8/-3
+infer: seq=358 us=7306 status=0 class=1 t=718752 last=718740
+feedback: seq=358 tick=718758 state=1 valid=1
+board: t=718737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=2 accel_mg=-229/178/10508 gyro_mrad=-3/-5/-2
+board: t=719737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=13 accel_mg=-248/67/10536 gyro_mrad=-4/-9/-5
+infer: seq=359 us=7304 status=0 class=1 t=720752 last=720740
+feedback: seq=359 tick=720758 state=1 valid=1
+board: t=720737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=1 accel_mg=-207/93/10564 gyro_mrad=2/-12/-2
+board: t=721737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=8 accel_mg=-219/144/10552 gyro_mrad=-4/-12/-3
+infer: seq=360 us=7314 status=0 class=1 t=722752 last=722740
+feedback: seq=360 tick=722758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=361 reads=721 faults=0 infer_n=361 infer_max_us=7366
+board: t=722737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=0 accel_mg=-207/43/10572 gyro_mrad=2/-9/0
+board: t=723737 valid=0x1F temp=28.7C hum=87.3% light=0.0lux ps=6 accel_mg=-153/79/10556 gyro_mrad=1/-10/-3
+infer: seq=361 us=7298 status=0 class=1 t=724752 last=724740
+feedback: seq=361 tick=724758 state=1 valid=1
+board: t=724737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=5 accel_mg=-202/59/10546 gyro_mrad=-4/-6/-9
+board: t=725737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=2 accel_mg=-167/-11/10499 gyro_mrad=1/-8/-2
+infer: seq=362 us=7303 status=0 class=1 t=726752 last=726740
+feedback: seq=362 tick=726758 state=1 valid=1
+board: t=726737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=8 accel_mg=-192/74/10557 gyro_mrad=-4/-7/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=363 reads=726 faults=0 infer_n=363 infer_max_us=7366
+board: t=727737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=0 accel_mg=-168/140/10538 gyro_mrad=-3/-7/-6
+infer: seq=363 us=7327 status=0 class=1 t=728752 last=728740
+feedback: seq=363 tick=728758 state=1 valid=1
+board: t=728737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=0 accel_mg=-132/73/10603 gyro_mrad=-4/-8/-6
+board: t=729737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=11 accel_mg=-168/61/10566 gyro_mrad=-3/-7/-3
+infer: seq=364 us=7307 status=0 class=1 t=730752 last=730740
+feedback: seq=364 tick=730758 state=1 valid=1
+board: t=730737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=0 accel_mg=-164/108/10571 gyro_mrad=-7/-9/-11
+board: t=731737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=7 accel_mg=-175/88/10536 gyro_mrad=-6/-9/-8
+infer: seq=365 us=7293 status=0 class=1 t=732752 last=732740
+feedback: seq=365 tick=732758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=366 reads=731 faults=0 infer_n=366 infer_max_us=7366
+board: t=732737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=14 accel_mg=-177/65/10553 gyro_mrad=-2/-8/-1
+board: t=733737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=10 accel_mg=-154/105/10557 gyro_mrad=-2/-7/5
+infer: seq=366 us=7305 status=0 class=1 t=734752 last=734740
+feedback: seq=366 tick=734758 state=1 valid=1
+board: t=734737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=8 accel_mg=-220/71/10541 gyro_mrad=-4/-6/-5
+board: t=735737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=8 accel_mg=-199/69/10577 gyro_mrad=-2/-9/-5
+infer: seq=367 us=7326 status=0 class=1 t=736752 last=736740
+feedback: seq=367 tick=736758 state=1 valid=1
+board: t=736737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=11 accel_mg=-198/63/10571 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=368 reads=736 faults=0 infer_n=368 infer_max_us=7366
+board: t=737737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=7 accel_mg=-210/83/10546 gyro_mrad=-3/-8/-4
+infer: seq=368 us=7346 status=0 class=1 t=738752 last=738740
+feedback: seq=368 tick=738758 state=1 valid=1
+board: t=738737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=2 accel_mg=-222/82/10551 gyro_mrad=-4/-7/-3
+board: t=739737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-220/58/10551 gyro_mrad=-2/-7/-4
+infer: seq=369 us=7326 status=0 class=1 t=740752 last=740740
+feedback: seq=369 tick=740758 state=1 valid=1
+board: t=740737 valid=0x1F temp=28.7C hum=87.2% light=0.0lux ps=5 accel_mg=-225/81/10550 gyro_mrad=-2/-9/-4
+board: t=741737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=5 accel_mg=-222/77/10563 gyro_mrad=-2/-9/-4
+infer: seq=370 us=7325 status=0 class=1 t=742752 last=742740
+feedback: seq=370 tick=742758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=371 reads=741 faults=0 infer_n=371 infer_max_us=7366
+board: t=742737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-225/84/10560 gyro_mrad=-3/-7/-3
+board: t=743737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=5 accel_mg=-215/81/10581 gyro_mrad=-3/-7/-3
+infer: seq=371 us=7340 status=0 class=1 t=744752 last=744740
+feedback: seq=371 tick=744758 state=1 valid=1
+board: t=744737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=8 accel_mg=-228/84/10573 gyro_mrad=-2/-8/-4
+board: t=745737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-209/100/10594 gyro_mrad=-2/-8/-3
+infer: seq=372 us=7328 status=0 class=1 t=746752 last=746740
+feedback: seq=372 tick=746758 state=1 valid=1
+board: t=746737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-211/96/10548 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=373 reads=746 faults=0 infer_n=373 infer_max_us=7366
+board: t=747737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-211/79/10558 gyro_mrad=-3/-9/-3
+infer: seq=373 us=7347 status=0 class=1 t=748752 last=748740
+feedback: seq=373 tick=748758 state=1 valid=1
+board: t=748737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=7 accel_mg=-186/104/10546 gyro_mrad=-2/-9/-3
+board: t=749737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=8 accel_mg=-197/79/10565 gyro_mrad=-3/-7/-3
+infer: seq=374 us=7323 status=0 class=1 t=750752 last=750740
+feedback: seq=374 tick=750758 state=1 valid=1
+board: t=750737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-195/81/10559 gyro_mrad=-2/-9/-4
+board: t=751737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=10 accel_mg=-198/98/10542 gyro_mrad=-2/-8/-3
+infer: seq=375 us=7327 status=0 class=1 t=752752 last=752740
+feedback: seq=375 tick=752758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=376 reads=751 faults=0 infer_n=376 infer_max_us=7366
+board: t=752737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-217/88/10527 gyro_mrad=-3/-9/-4
+board: t=753737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-203/93/10569 gyro_mrad=-3/-9/-3
+infer: seq=376 us=7341 status=0 class=1 t=754752 last=754740
+feedback: seq=376 tick=754758 state=1 valid=1
+board: t=754737 valid=0x1F temp=28.8C hum=87.1% light=0.0lux ps=0 accel_mg=-187/71/10521 gyro_mrad=-3/-9/-3
+board: t=755737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=5 accel_mg=-184/92/10552 gyro_mrad=-2/-8/-3
+infer: seq=377 us=7357 status=0 class=1 t=756752 last=756740
+feedback: seq=377 tick=756758 state=1 valid=1
+board: t=756737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=1 accel_mg=-165/56/10566 gyro_mrad=-2/-8/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=378 reads=756 faults=0 infer_n=378 infer_max_us=7366
+board: t=757737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=0 accel_mg=-189/70/10562 gyro_mrad=-3/-7/-3
+infer: seq=378 us=7337 status=0 class=1 t=758752 last=758740
+feedback: seq=378 tick=758758 state=1 valid=1
+board: t=758737 valid=0x1F temp=28.7C hum=87.1% light=0.0lux ps=4 accel_mg=-191/62/10542 gyro_mrad=-3/-7/-3
+board: t=759737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=7 accel_mg=-201/68/10565 gyro_mrad=-3/-8/-3
+infer: seq=379 us=7295 status=0 class=1 t=760752 last=760740
+feedback: seq=379 tick=760758 state=1 valid=1
+board: t=760737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-202/79/10589 gyro_mrad=-3/-9/-3
+board: t=761737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=0 accel_mg=-190/64/10559 gyro_mrad=-3/-9/-3
+infer: seq=380 us=7361 status=0 class=1 t=762752 last=762740
+feedback: seq=380 tick=762758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=381 reads=761 faults=0 infer_n=381 infer_max_us=7366
+board: t=762737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=0 accel_mg=-204/67/10554 gyro_mrad=-2/-8/-4
+board: t=763737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=8 accel_mg=-191/75/10557 gyro_mrad=-3/-9/-3
+infer: seq=381 us=7330 status=0 class=1 t=764752 last=764740
+feedback: seq=381 tick=764758 state=1 valid=1
+board: t=764737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-185/92/10569 gyro_mrad=-2/-8/-3
+board: t=765737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=6 accel_mg=-199/79/10568 gyro_mrad=-3/-8/-3
+infer: seq=382 us=7326 status=0 class=1 t=766752 last=766740
+feedback: seq=382 tick=766758 state=1 valid=1
+board: t=766737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=7 accel_mg=-216/80/10546 gyro_mrad=-2/-8/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=383 reads=766 faults=0 infer_n=383 infer_max_us=7366
+board: t=767737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=7 accel_mg=-211/69/10594 gyro_mrad=-3/-9/-4
+infer: seq=383 us=7314 status=0 class=1 t=768752 last=768740
+feedback: seq=383 tick=768758 state=1 valid=1
+board: t=768737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-207/70/10553 gyro_mrad=-3/-8/-4
+board: t=769737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=7 accel_mg=-241/95/10572 gyro_mrad=-3/-7/-3
+infer: seq=384 us=7314 status=0 class=1 t=770752 last=770740
+feedback: seq=384 tick=770758 state=1 valid=1
+board: t=770737 valid=0x1F temp=28.8C hum=87.1% light=0.0lux ps=0 accel_mg=-191/71/10566 gyro_mrad=-3/-7/-3
+board: t=771737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=1 accel_mg=-208/104/10544 gyro_mrad=-2/-9/-4
+infer: seq=385 us=7316 status=0 class=1 t=772752 last=772740
+feedback: seq=385 tick=772758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=386 reads=771 faults=0 infer_n=386 infer_max_us=7366
+board: t=772737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-223/101/10550 gyro_mrad=-2/-7/-3
+board: t=773737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-202/94/10539 gyro_mrad=-2/-9/-3
+infer: seq=386 us=7324 status=0 class=1 t=774752 last=774740
+feedback: seq=386 tick=774758 state=1 valid=1
+board: t=774737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=12 accel_mg=-210/89/10536 gyro_mrad=-3/-9/-3
+board: t=775737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=5 accel_mg=-205/102/10582 gyro_mrad=-3/-9/-3
+infer: seq=387 us=7316 status=0 class=1 t=776752 last=776740
+feedback: seq=387 tick=776758 state=1 valid=1
+board: t=776737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-205/79/10589 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=388 reads=776 faults=0 infer_n=388 infer_max_us=7366
+board: t=777737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=10 accel_mg=-187/70/10552 gyro_mrad=-3/-7/-3
+infer: seq=388 us=7356 status=0 class=1 t=778752 last=778740
+feedback: seq=388 tick=778758 state=1 valid=1
+board: t=778737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-190/53/10569 gyro_mrad=-3/-8/-3
+board: t=779737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=4 accel_mg=-201/74/10542 gyro_mrad=-3/-9/-4
+infer: seq=389 us=7327 status=0 class=1 t=780752 last=780740
+feedback: seq=389 tick=780758 state=1 valid=1
+board: t=780737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=4 accel_mg=-173/74/10552 gyro_mrad=-2/-8/-3
+board: t=781737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=1 accel_mg=-205/68/10563 gyro_mrad=-3/-8/-3
+infer: seq=390 us=7342 status=0 class=1 t=782752 last=782740
+feedback: seq=390 tick=782758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=391 reads=781 faults=0 infer_n=391 infer_max_us=7366
+board: t=782737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=2 accel_mg=-186/51/10542 gyro_mrad=-3/-9/-3
+board: t=783737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=7 accel_mg=-160/137/10556 gyro_mrad=0/-9/-10
+infer: seq=391 us=7322 status=0 class=1 t=784752 last=784740
+feedback: seq=391 tick=784758 state=1 valid=1
+board: t=784737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=0 accel_mg=-165/71/10538 gyro_mrad=1/-10/-4
+board: t=785737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=10 accel_mg=-204/93/10532 gyro_mrad=-1/-7/-4
+infer: seq=392 us=7326 status=0 class=1 t=786752 last=786740
+feedback: seq=392 tick=786758 state=1 valid=1
+board: t=786737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-198/58/10544 gyro_mrad=-3/-7/-5
+diag: heap_min=12280 stacks=266/127/584/632/245 results=393 reads=786 faults=0 infer_n=393 infer_max_us=7366
+board: t=787737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=5 accel_mg=-189/27/10569 gyro_mrad=0/-10/6
+infer: seq=393 us=7317 status=0 class=1 t=788752 last=788740
+feedback: seq=393 tick=788758 state=1 valid=1
+board: t=788737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=18 accel_mg=-217/75/10563 gyro_mrad=-2/-8/-3
+board: t=789737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-216/88/10522 gyro_mrad=-3/-8/-4
+infer: seq=394 us=7340 status=0 class=1 t=790752 last=790740
+feedback: seq=394 tick=790758 state=1 valid=1
+board: t=790737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-208/89/10528 gyro_mrad=-3/-8/-3
+board: t=791737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=12 accel_mg=-211/108/10556 gyro_mrad=-3/-8/-3
+infer: seq=395 us=7339 status=0 class=1 t=792752 last=792740
+feedback: seq=395 tick=792758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=396 reads=791 faults=0 infer_n=396 infer_max_us=7366
+board: t=792737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=10 accel_mg=-211/57/10576 gyro_mrad=-3/-9/-2
+board: t=793737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=2 accel_mg=-232/74/10547 gyro_mrad=-3/-7/-4
+infer: seq=396 us=7321 status=0 class=1 t=794752 last=794740
+feedback: seq=396 tick=794758 state=1 valid=1
+board: t=794737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=1 accel_mg=-220/76/10540 gyro_mrad=-3/-7/-3
+board: t=795737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=7 accel_mg=-207/108/10559 gyro_mrad=-2/-8/-3
+infer: seq=397 us=7319 status=0 class=1 t=796752 last=796740
+feedback: seq=397 tick=796758 state=1 valid=1
+board: t=796737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=4 accel_mg=-210/76/10551 gyro_mrad=-3/-8/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=398 reads=796 faults=0 infer_n=398 infer_max_us=7366
+board: t=797737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=10 accel_mg=-202/92/10576 gyro_mrad=-2/-7/-4
+infer: seq=398 us=7350 status=0 class=1 t=798752 last=798740
+feedback: seq=398 tick=798758 state=1 valid=1
+board: t=798737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-192/71/10575 gyro_mrad=-3/-9/-3
+board: t=799737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-208/99/10544 gyro_mrad=-2/-8/-3
+infer: seq=399 us=7326 status=0 class=1 t=800752 last=800740
+feedback: seq=399 tick=800758 state=1 valid=1
+board: t=800737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=4 accel_mg=-196/100/10562 gyro_mrad=-3/-8/-3
+board: t=801737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=14 accel_mg=-181/100/10569 gyro_mrad=-2/-8/-3
+infer: seq=400 us=7338 status=0 class=1 t=802752 last=802740
+feedback: seq=400 tick=802758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=401 reads=801 faults=0 infer_n=401 infer_max_us=7366
+board: t=802737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-181/77/10577 gyro_mrad=-2/-8/-3
+board: t=803737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-196/79/10536 gyro_mrad=-3/-9/-3
+infer: seq=401 us=7305 status=0 class=1 t=804752 last=804740
+feedback: seq=401 tick=804758 state=1 valid=1
+board: t=804737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-89/143/10631 gyro_mrad=-1/-9/0
+board: t=805737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=15 accel_mg=-203/80/10584 gyro_mrad=-2/-10/-1
+infer: seq=402 us=7314 status=0 class=1 t=806752 last=806740
+feedback: seq=402 tick=806758 state=1 valid=1
+board: t=806737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=4 accel_mg=-120/59/10548 gyro_mrad=-2/-6/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=403 reads=806 faults=0 infer_n=403 infer_max_us=7366
+board: t=807737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=0 accel_mg=-132/52/10508 gyro_mrad=-5/-4/-3
+infer: seq=403 us=7308 status=0 class=1 t=808752 last=808740
+feedback: seq=403 tick=808758 state=1 valid=1
+board: t=808737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=4 accel_mg=-256/102/10534 gyro_mrad=-4/-9/-10
+board: t=809737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-193/47/10535 gyro_mrad=-3/-7/-2
+infer: seq=404 us=7332 status=0 class=1 t=810752 last=810740
+feedback: seq=404 tick=810758 state=1 valid=1
+board: t=810737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=1 accel_mg=-209/86/10535 gyro_mrad=-1/-9/-3
+board: t=811737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=8 accel_mg=-192/76/10582 gyro_mrad=-1/-9/-4
+infer: seq=405 us=7326 status=0 class=1 t=812752 last=812740
+feedback: seq=405 tick=812758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=406 reads=811 faults=0 infer_n=406 infer_max_us=7366
+board: t=812737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=7 accel_mg=-198/84/10538 gyro_mrad=-1/-7/-3
+board: t=813737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=0 accel_mg=-198/56/10578 gyro_mrad=-2/-9/-3
+infer: seq=406 us=7329 status=0 class=1 t=814752 last=814740
+feedback: seq=406 tick=814758 state=1 valid=1
+board: t=814737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=8 accel_mg=-174/70/10562 gyro_mrad=-3/-8/-6
+board: t=815737 valid=0x1F temp=28.7C hum=87.0% light=0.0lux ps=0 accel_mg=-177/102/10560 gyro_mrad=-6/-6/-6
+infer: seq=407 us=7313 status=0 class=1 t=816752 last=816740
+feedback: seq=407 tick=816758 state=1 valid=1
+board: t=816737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=15 accel_mg=-225/70/10557 gyro_mrad=-3/-7/-5
+diag: heap_min=12280 stacks=266/127/584/632/245 results=408 reads=816 faults=0 infer_n=408 infer_max_us=7366
+board: t=817737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=4 accel_mg=-238/114/10556 gyro_mrad=0/-9/-11
+infer: seq=408 us=7303 status=0 class=1 t=818752 last=818740
+feedback: seq=408 tick=818758 state=1 valid=1
+board: t=818737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=7 accel_mg=-211/107/10559 gyro_mrad=-4/-6/-4
+board: t=819737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=0 accel_mg=-222/76/10548 gyro_mrad=-2/-7/-4
+infer: seq=409 us=7293 status=0 class=1 t=820752 last=820740
+feedback: seq=409 tick=820758 state=1 valid=1
+board: t=820737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=14 accel_mg=-220/89/10571 gyro_mrad=-2/-10/-3
+board: t=821737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-223/95/10553 gyro_mrad=-3/-8/-4
+infer: seq=410 us=7342 status=0 class=1 t=822752 last=822740
+feedback: seq=410 tick=822758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=411 reads=821 faults=0 infer_n=411 infer_max_us=7366
+board: t=822737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-219/106/10566 gyro_mrad=-3/-8/-3
+board: t=823737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=2 accel_mg=-229/116/10562 gyro_mrad=-3/-7/-3
+infer: seq=411 us=7286 status=0 class=1 t=824752 last=824740
+feedback: seq=411 tick=824758 state=1 valid=1
+board: t=824737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=2 accel_mg=-226/98/10572 gyro_mrad=-2/-7/-4
+board: t=825737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=0 accel_mg=-214/95/10542 gyro_mrad=-3/-8/-3
+infer: seq=412 us=7304 status=0 class=1 t=826752 last=826740
+feedback: seq=412 tick=826758 state=1 valid=1
+board: t=826737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=8 accel_mg=-214/88/10582 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=413 reads=826 faults=0 infer_n=413 infer_max_us=7366
+board: t=827737 valid=0x1F temp=28.8C hum=87.0% light=0.0lux ps=1 accel_mg=-215/94/10552 gyro_mrad=-3/-8/-3
+infer: seq=413 us=7322 status=0 class=1 t=828752 last=828740
+feedback: seq=413 tick=828758 state=1 valid=1
+board: t=828737 valid=0x1F temp=28.7C hum=86.9% light=0.0lux ps=7 accel_mg=-199/98/10558 gyro_mrad=-3/-7/-3
+board: t=829737 valid=0x1F temp=28.7C hum=86.9% light=0.0lux ps=0 accel_mg=-189/119/10556 gyro_mrad=-3/-6/-3
+infer: seq=414 us=7309 status=0 class=1 t=830752 last=830740
+feedback: seq=414 tick=830758 state=1 valid=1
+board: t=830737 valid=0x1F temp=28.7C hum=86.9% light=0.0lux ps=4 accel_mg=-169/99/10584 gyro_mrad=-2/-9/-2
+board: t=831737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=10 accel_mg=-192/93/10560 gyro_mrad=0/-9/-2
+infer: seq=415 us=7333 status=0 class=1 t=832752 last=832740
+feedback: seq=415 tick=832758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=416 reads=831 faults=0 infer_n=416 infer_max_us=7366
+board: t=832737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=5 accel_mg=-207/83/10544 gyro_mrad=-2/-8/-2
+board: t=833737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=0 accel_mg=-259/62/10536 gyro_mrad=-1/-9/1
+infer: seq=416 us=7312 status=0 class=1 t=834752 last=834740
+feedback: seq=416 tick=834758 state=1 valid=1
+board: t=834737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=0 accel_mg=-190/55/10526 gyro_mrad=-3/-8/-4
+board: t=835737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=11 accel_mg=-207/68/10533 gyro_mrad=-2/-8/-2
+infer: seq=417 us=7325 status=0 class=1 t=836752 last=836740
+feedback: seq=417 tick=836758 state=1 valid=1
+board: t=836737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=5 accel_mg=-204/70/10556 gyro_mrad=-3/-7/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=418 reads=836 faults=0 infer_n=418 infer_max_us=7366
+board: t=837737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=17 accel_mg=-213/83/10571 gyro_mrad=-3/-8/-3
+infer: seq=418 us=7348 status=0 class=1 t=838752 last=838740
+feedback: seq=418 tick=838758 state=1 valid=1
+board: t=838737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=5 accel_mg=-181/43/10552 gyro_mrad=-1/-8/-7
+board: t=839737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=10 accel_mg=-189/152/10559 gyro_mrad=-2/-11/-2
+infer: seq=419 us=7312 status=0 class=1 t=840752 last=840740
+feedback: seq=419 tick=840758 state=1 valid=1
+board: t=840737 valid=0x1F temp=28.8C hum=86.9% light=0.0lux ps=2 accel_mg=-217/69/10558 gyro_mrad=-5/-6/-7
+board: t=841737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=0 accel_mg=-161/126/10560 gyro_mrad=-4/-6/1
+infer: seq=420 us=7333 status=0 class=1 t=842752 last=842740
+feedback: seq=420 tick=842758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=421 reads=841 faults=0 infer_n=421 infer_max_us=7366
+board: t=842737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=5 accel_mg=-178/129/10572 gyro_mrad=-3/-7/-3
+board: t=843737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=1 accel_mg=-193/122/10590 gyro_mrad=-3/-8/-3
+infer: seq=421 us=7321 status=0 class=1 t=844752 last=844740
+feedback: seq=421 tick=844758 state=1 valid=1
+board: t=844737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=1 accel_mg=-233/89/10569 gyro_mrad=-2/-9/-4
+board: t=845737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=12 accel_mg=-241/113/10516 gyro_mrad=-3/-7/-4
+infer: seq=422 us=7339 status=0 class=1 t=846752 last=846740
+feedback: seq=422 tick=846758 state=1 valid=1
+board: t=846737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=5 accel_mg=-195/134/10602 gyro_mrad=-3/-8/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=423 reads=846 faults=0 infer_n=423 infer_max_us=7366
+board: t=847737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=6 accel_mg=-187/125/10550 gyro_mrad=-4/-7/-7
+infer: seq=423 us=7325 status=0 class=1 t=848752 last=848740
+feedback: seq=423 tick=848758 state=1 valid=1
+board: t=848737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=2 accel_mg=-203/130/10528 gyro_mrad=-2/-8/-3
+board: t=849737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=2 accel_mg=-172/88/10581 gyro_mrad=-6/-9/-12
+infer: seq=424 us=7343 status=0 class=1 t=850752 last=850740
+feedback: seq=424 tick=850758 state=1 valid=1
+board: t=850737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=0 accel_mg=-117/146/10541 gyro_mrad=-7/-4/-14
+board: t=851737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=1 accel_mg=-313/51/10545 gyro_mrad=11/-19/-2
+infer: seq=425 us=7298 status=0 class=1 t=852752 last=852740
+feedback: seq=425 tick=852758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=426 reads=851 faults=0 infer_n=426 infer_max_us=7366
+board: t=852737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=0 accel_mg=-155/174/10536 gyro_mrad=-3/-8/-2
+board: t=853737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=1 accel_mg=-150/175/10560 gyro_mrad=-4/-9/-5
+infer: seq=426 us=7331 status=0 class=1 t=854752 last=854740
+feedback: seq=426 tick=854758 state=1 valid=1
+board: t=854737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=5 accel_mg=46/102/10539 gyro_mrad=-3/-3/-4
+board: t=855737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=0 accel_mg=-167/129/10565 gyro_mrad=-3/-8/-6
+infer: seq=427 us=7303 status=0 class=1 t=856752 last=856740
+feedback: seq=427 tick=856758 state=1 valid=1
+board: t=856737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=1 accel_mg=-158/140/10530 gyro_mrad=-3/-6/-2
+diag: heap_min=12280 stacks=266/127/584/632/245 results=428 reads=856 faults=0 infer_n=428 infer_max_us=7366
+board: t=857737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=5 accel_mg=-196/155/10587 gyro_mrad=-14/-13/-3
+infer: seq=428 us=7299 status=0 class=1 t=858752 last=858740
+feedback: seq=428 tick=858758 state=1 valid=1
+board: t=858737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=4 accel_mg=-164/73/10527 gyro_mrad=-2/-7/-2
+board: t=859737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=0 accel_mg=-183/63/10554 gyro_mrad=-3/-7/-4
+infer: seq=429 us=7320 status=0 class=1 t=860752 last=860740
+feedback: seq=429 tick=860758 state=1 valid=1
+board: t=860737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=0 accel_mg=-195/67/10538 gyro_mrad=-3/-7/-4
+board: t=861737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=4 accel_mg=-207/105/10530 gyro_mrad=-1/-10/0
+infer: seq=430 us=7311 status=0 class=1 t=862752 last=862740
+feedback: seq=430 tick=862758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=431 reads=861 faults=0 infer_n=431 infer_max_us=7366
+board: t=862737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=6 accel_mg=-187/98/10544 gyro_mrad=-3/-7/-2
+board: t=863737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=7 accel_mg=-154/148/10571 gyro_mrad=-2/-7/1
+infer: seq=431 us=7331 status=0 class=1 t=864752 last=864740
+feedback: seq=431 tick=864758 state=1 valid=1
+board: t=864737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=4 accel_mg=-168/129/10530 gyro_mrad=-8/-6/-7
+board: t=865737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=12 accel_mg=-196/80/10547 gyro_mrad=-2/-7/-3
+infer: seq=432 us=7313 status=0 class=1 t=866752 last=866740
+feedback: seq=432 tick=866758 state=1 valid=1
+board: t=866737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=1 accel_mg=-197/90/10550 gyro_mrad=-3/-7/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=433 reads=866 faults=0 infer_n=433 infer_max_us=7366
+board: t=867737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=7 accel_mg=-217/57/10545 gyro_mrad=-3/-7/-4
+infer: seq=433 us=7324 status=0 class=1 t=868752 last=868740
+feedback: seq=433 tick=868758 state=1 valid=1
+board: t=868737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=7 accel_mg=-202/93/10550 gyro_mrad=-2/-7/-3
+board: t=869737 valid=0x1F temp=28.8C hum=86.8% light=0.0lux ps=1 accel_mg=-213/98/10553 gyro_mrad=-3/-8/-4
+infer: seq=434 us=7307 status=0 class=1 t=870752 last=870740
+feedback: seq=434 tick=870758 state=1 valid=1
+board: t=870737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-213/203/10544 gyro_mrad=4/-6/-4
+board: t=871737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=7 accel_mg=-191/113/10587 gyro_mrad=-5/-9/-7
+infer: seq=435 us=7327 status=0 class=1 t=872752 last=872740
+feedback: seq=435 tick=872758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=436 reads=871 faults=0 infer_n=436 infer_max_us=7366
+board: t=872737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=18 accel_mg=-222/74/10545 gyro_mrad=-2/-9/0
+board: t=873737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=1 accel_mg=-210/90/10590 gyro_mrad=-4/-6/-2
+infer: seq=436 us=7318 status=0 class=1 t=874752 last=874740
+feedback: seq=436 tick=874758 state=1 valid=1
+board: t=874737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=8 accel_mg=-202/95/10564 gyro_mrad=-5/-6/-7
+board: t=875737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=10 accel_mg=-185/106/10536 gyro_mrad=-3/-9/-5
+infer: seq=437 us=7323 status=0 class=1 t=876752 last=876740
+feedback: seq=437 tick=876758 state=1 valid=1
+board: t=876737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-215/76/10562 gyro_mrad=-2/-7/-2
+diag: heap_min=12280 stacks=266/127/584/632/245 results=438 reads=876 faults=0 infer_n=438 infer_max_us=7366
+board: t=877737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=7 accel_mg=-215/105/10553 gyro_mrad=-3/-8/-3
+infer: seq=438 us=7324 status=0 class=1 t=878752 last=878740
+feedback: seq=438 tick=878758 state=1 valid=1
+board: t=878737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-213/84/10535 gyro_mrad=-3/-9/-3
+board: t=879737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-186/90/10554 gyro_mrad=-2/-9/-3
+infer: seq=439 us=7307 status=0 class=1 t=880752 last=880740
+feedback: seq=439 tick=880758 state=1 valid=1
+board: t=880737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-177/98/10534 gyro_mrad=-2/-7/-3
+board: t=881737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-203/79/10552 gyro_mrad=-3/-8/-3
+infer: seq=440 us=7327 status=0 class=1 t=882752 last=882740
+feedback: seq=440 tick=882758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=441 reads=881 faults=0 infer_n=441 infer_max_us=7366
+board: t=882737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=8 accel_mg=-191/80/10544 gyro_mrad=-3/-7/-3
+board: t=883737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-177/75/10565 gyro_mrad=-2/-9/-3
+infer: seq=441 us=7316 status=0 class=1 t=884752 last=884740
+feedback: seq=441 tick=884758 state=1 valid=1
+board: t=884737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=6 accel_mg=-167/53/10551 gyro_mrad=-3/-8/-3
+board: t=885737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-196/50/10611 gyro_mrad=-2/-8/-3
+infer: seq=442 us=7320 status=0 class=1 t=886752 last=886740
+feedback: seq=442 tick=886758 state=1 valid=1
+board: t=886737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=12 accel_mg=-226/69/10547 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=443 reads=886 faults=0 infer_n=443 infer_max_us=7366
+board: t=887737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-196/92/10572 gyro_mrad=-3/-8/-3
+infer: seq=443 us=7322 status=0 class=1 t=888752 last=888740
+feedback: seq=443 tick=888758 state=1 valid=1
+board: t=888737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-208/90/10565 gyro_mrad=-2/-8/-3
+board: t=889737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=11 accel_mg=-204/75/10576 gyro_mrad=-2/-9/-3
+infer: seq=444 us=7327 status=0 class=1 t=890752 last=890740
+feedback: seq=444 tick=890758 state=1 valid=1
+board: t=890737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=4 accel_mg=-229/87/10559 gyro_mrad=-2/-9/-3
+board: t=891737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=6 accel_mg=-219/89/10593 gyro_mrad=-2/-7/-3
+infer: seq=445 us=7355 status=0 class=1 t=892752 last=892740
+feedback: seq=445 tick=892758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=446 reads=891 faults=0 infer_n=446 infer_max_us=7366
+board: t=892737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-234/86/10557 gyro_mrad=-2/-7/-3
+board: t=893737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=5 accel_mg=-233/98/10551 gyro_mrad=-3/-9/-4
+infer: seq=446 us=7340 status=0 class=1 t=894752 last=894740
+feedback: seq=446 tick=894758 state=1 valid=1
+board: t=894737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=4 accel_mg=-219/118/10573 gyro_mrad=-3/-9/-3
+board: t=895737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-240/108/10552 gyro_mrad=-3/-8/-3
+infer: seq=447 us=7330 status=0 class=1 t=896752 last=896740
+feedback: seq=447 tick=896758 state=1 valid=1
+board: t=896737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=11 accel_mg=-179/95/10539 gyro_mrad=-2/-8/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=448 reads=896 faults=0 infer_n=448 infer_max_us=7366
+board: t=897737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=2 accel_mg=-225/88/10548 gyro_mrad=-3/-8/-3
+infer: seq=448 us=7341 status=0 class=1 t=898752 last=898740
+feedback: seq=448 tick=898758 state=1 valid=1
+board: t=898737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=8 accel_mg=-199/93/10511 gyro_mrad=-3/-9/-3
+board: t=899737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=5 accel_mg=-209/101/10559 gyro_mrad=-2/-7/-4
+infer: seq=449 us=7316 status=0 class=1 t=900752 last=900740
+feedback: seq=449 tick=900758 state=1 valid=1
+board: t=900737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-197/98/10535 gyro_mrad=-3/-9/-3
+board: t=901737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-208/106/10573 gyro_mrad=-2/-7/-4
+infer: seq=450 us=7331 status=0 class=1 t=902752 last=902740
+feedback: seq=450 tick=902758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=451 reads=901 faults=0 infer_n=451 infer_max_us=7366
+board: t=902737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=1 accel_mg=-210/86/10562 gyro_mrad=-3/-7/-3
+board: t=903737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=12 accel_mg=-196/73/10546 gyro_mrad=-2/-9/-3
+infer: seq=451 us=7343 status=0 class=1 t=904752 last=904740
+feedback: seq=451 tick=904758 state=1 valid=1
+board: t=904737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-186/83/10542 gyro_mrad=-3/-8/-3
+board: t=905737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-202/68/10547 gyro_mrad=-3/-8/-3
+infer: seq=452 us=7316 status=0 class=1 t=906752 last=906740
+feedback: seq=452 tick=906758 state=1 valid=1
+board: t=906737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-183/69/10542 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=453 reads=906 faults=0 infer_n=453 infer_max_us=7366
+board: t=907737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=13 accel_mg=-183/80/10529 gyro_mrad=-2/-8/-3
+infer: seq=453 us=7342 status=0 class=1 t=908752 last=908740
+feedback: seq=453 tick=908758 state=1 valid=1
+board: t=908737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=6 accel_mg=-192/45/10547 gyro_mrad=-3/-7/-3
+board: t=909737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-210/74/10566 gyro_mrad=-2/-7/-4
+infer: seq=454 us=7325 status=0 class=1 t=910752 last=910740
+feedback: seq=454 tick=910758 state=1 valid=1
+board: t=910737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=10 accel_mg=-192/47/10528 gyro_mrad=-2/-8/-3
+board: t=911737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-197/65/10538 gyro_mrad=-3/-8/-3
+infer: seq=455 us=7334 status=0 class=1 t=912752 last=912740
+feedback: seq=455 tick=912758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=456 reads=911 faults=0 infer_n=456 infer_max_us=7366
+board: t=912737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-195/64/10526 gyro_mrad=-3/-7/-4
+board: t=913737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=5 accel_mg=-186/84/10533 gyro_mrad=-2/-8/-3
+infer: seq=456 us=7321 status=0 class=1 t=914752 last=914740
+feedback: seq=456 tick=914758 state=1 valid=1
+board: t=914737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=18 accel_mg=-223/79/10533 gyro_mrad=-3/-8/-4
+board: t=915737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-210/71/10546 gyro_mrad=-3/-7/-3
+infer: seq=457 us=7348 status=0 class=1 t=916752 last=916740
+feedback: seq=457 tick=916758 state=1 valid=1
+board: t=916737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-202/82/10572 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=458 reads=916 faults=0 infer_n=458 infer_max_us=7366
+board: t=917737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=2 accel_mg=-235/65/10559 gyro_mrad=-2/-9/-3
+infer: seq=458 us=7340 status=0 class=1 t=918752 last=918740
+feedback: seq=458 tick=918758 state=1 valid=1
+board: t=918737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=13 accel_mg=-187/76/10550 gyro_mrad=-3/-9/-3
+board: t=919737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-210/84/10563 gyro_mrad=-2/-8/-3
+infer: seq=459 us=7330 status=0 class=1 t=920752 last=920740
+feedback: seq=459 tick=920758 state=1 valid=1
+board: t=920737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=1 accel_mg=-232/83/10541 gyro_mrad=-2/-8/-4
+board: t=921737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=7 accel_mg=-250/104/10562 gyro_mrad=-3/-9/-3
+infer: seq=460 us=7309 status=0 class=1 t=922752 last=922740
+feedback: seq=460 tick=922758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=461 reads=921 faults=0 infer_n=461 infer_max_us=7366
+board: t=922737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=4 accel_mg=-213/101/10564 gyro_mrad=-3/-8/-3
+board: t=923737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=6 accel_mg=-233/75/10526 gyro_mrad=-2/-7/-3
+infer: seq=461 us=7314 status=0 class=1 t=924752 last=924740
+feedback: seq=461 tick=924758 state=1 valid=1
+board: t=924737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=2 accel_mg=-226/100/10532 gyro_mrad=-3/-9/-3
+board: t=925737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-223/100/10566 gyro_mrad=-3/-8/-3
+infer: seq=462 us=7332 status=0 class=1 t=926752 last=926740
+feedback: seq=462 tick=926758 state=1 valid=1
+board: t=926737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=12 accel_mg=-221/90/10550 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=463 reads=926 faults=0 infer_n=463 infer_max_us=7366
+board: t=927737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=6 accel_mg=-210/87/10576 gyro_mrad=-2/-8/-4
+infer: seq=463 us=7335 status=0 class=1 t=928752 last=928740
+feedback: seq=463 tick=928758 state=1 valid=1
+board: t=928737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-201/101/10554 gyro_mrad=-3/-9/-4
+board: t=929737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=13 accel_mg=-196/88/10573 gyro_mrad=-3/-7/-3
+infer: seq=464 us=7349 status=0 class=1 t=930752 last=930740
+feedback: seq=464 tick=930758 state=1 valid=1
+board: t=930737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=1 accel_mg=-186/84/10532 gyro_mrad=-2/-8/-4
+board: t=931737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=1 accel_mg=-198/80/10533 gyro_mrad=-3/-9/-4
+infer: seq=465 us=7314 status=0 class=1 t=932752 last=932740
+feedback: seq=465 tick=932758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=466 reads=931 faults=0 infer_n=466 infer_max_us=7366
+board: t=932737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-205/73/10565 gyro_mrad=-3/-9/-3
+board: t=933737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-173/96/10582 gyro_mrad=-2/-7/-3
+infer: seq=466 us=7313 status=0 class=1 t=934752 last=934740
+feedback: seq=466 tick=934758 state=1 valid=1
+board: t=934737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=12 accel_mg=-183/75/10562 gyro_mrad=-2/-9/-3
+board: t=935737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=17 accel_mg=-179/81/10564 gyro_mrad=-2/-8/-3
+infer: seq=467 us=7318 status=0 class=1 t=936752 last=936740
+feedback: seq=467 tick=936758 state=1 valid=1
+board: t=936737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=10 accel_mg=-199/92/10542 gyro_mrad=-3/-7/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=468 reads=936 faults=0 infer_n=468 infer_max_us=7366
+board: t=937737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-186/69/10570 gyro_mrad=-2/-9/-2
+infer: seq=468 us=7335 status=0 class=1 t=938752 last=938740
+feedback: seq=468 tick=938758 state=1 valid=1
+board: t=938737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-184/77/10540 gyro_mrad=-3/-9/-3
+board: t=939737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=10 accel_mg=-204/92/10563 gyro_mrad=-3/-9/-3
+infer: seq=469 us=7316 status=0 class=1 t=940752 last=940740
+feedback: seq=469 tick=940758 state=1 valid=1
+board: t=940737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=2 accel_mg=-216/79/10564 gyro_mrad=-3/-7/-3
+board: t=941737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-225/74/10546 gyro_mrad=-2/-9/-3
+infer: seq=470 us=7352 status=0 class=1 t=942752 last=942740
+feedback: seq=470 tick=942758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=471 reads=941 faults=0 infer_n=471 infer_max_us=7366
+board: t=942737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-232/84/10603 gyro_mrad=-3/-8/-3
+board: t=943737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-226/82/10579 gyro_mrad=-2/-9/-4
+infer: seq=471 us=7339 status=0 class=1 t=944752 last=944740
+feedback: seq=471 tick=944758 state=1 valid=1
+board: t=944737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=4 accel_mg=-213/107/10591 gyro_mrad=-2/-8/-3
+board: t=945737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=5 accel_mg=-222/89/10571 gyro_mrad=-2/-7/-3
+infer: seq=472 us=7340 status=0 class=1 t=946752 last=946740
+feedback: seq=472 tick=946758 state=1 valid=1
+board: t=946737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=4 accel_mg=-227/73/10570 gyro_mrad=-2/-8/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=473 reads=946 faults=0 infer_n=473 infer_max_us=7366
+board: t=947737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=0 accel_mg=-226/93/10591 gyro_mrad=-3/-8/-3
+infer: seq=473 us=7357 status=0 class=1 t=948752 last=948740
+feedback: seq=473 tick=948758 state=1 valid=1
+board: t=948737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=6 accel_mg=-209/122/10573 gyro_mrad=-2/-8/-4
+board: t=949737 valid=0x1F temp=28.8C hum=86.5% light=0.0lux ps=12 accel_mg=-199/86/10534 gyro_mrad=-2/-7/-3
+infer: seq=474 us=7339 status=0 class=1 t=950752 last=950740
+feedback: seq=474 tick=950758 state=1 valid=1
+board: t=950737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=6 accel_mg=-213/108/10541 gyro_mrad=-2/-8/-3
+board: t=951737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-214/82/10576 gyro_mrad=-3/-8/-3
+infer: seq=475 us=7334 status=0 class=1 t=952752 last=952740
+feedback: seq=475 tick=952758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=476 reads=951 faults=0 infer_n=476 infer_max_us=7366
+board: t=952737 valid=0x1F temp=28.7C hum=86.5% light=0.0lux ps=8 accel_mg=-202/70/10547 gyro_mrad=-3/-8/-3
+board: t=953737 valid=0x1F temp=28.7C hum=86.5% light=0.0lux ps=0 accel_mg=-204/86/10553 gyro_mrad=-3/-9/-3
+infer: seq=476 us=7343 status=0 class=1 t=954752 last=954740
+feedback: seq=476 tick=954758 state=1 valid=1
+board: t=954737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-189/75/10520 gyro_mrad=-2/-7/-4
+board: t=955737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-173/64/10538 gyro_mrad=-3/-9/-4
+infer: seq=477 us=7331 status=0 class=1 t=956752 last=956740
+feedback: seq=477 tick=956758 state=1 valid=1
+board: t=956737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=4 accel_mg=-198/81/10556 gyro_mrad=-3/-9/-4
+diag: heap_min=12280 stacks=266/127/584/632/245 results=478 reads=956 faults=0 infer_n=478 infer_max_us=7366
+board: t=957737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-186/73/10575 gyro_mrad=-2/-7/-3
+infer: seq=478 us=7338 status=0 class=1 t=958752 last=958740
+feedback: seq=478 tick=958758 state=1 valid=1
+board: t=958737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=4 accel_mg=-193/41/10560 gyro_mrad=-2/-8/-3
+board: t=959737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=1 accel_mg=-168/80/10540 gyro_mrad=-3/-8/-3
+infer: seq=479 us=7327 status=0 class=1 t=960752 last=960740
+feedback: seq=479 tick=960758 state=1 valid=1
+board: t=960737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-192/46/10559 gyro_mrad=-3/-9/-3
+board: t=961737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-187/68/10541 gyro_mrad=-2/-8/-4
+infer: seq=480 us=7304 status=0 class=1 t=962752 last=962740
+feedback: seq=480 tick=962758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=481 reads=961 faults=0 infer_n=481 infer_max_us=7366
+board: t=962737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=19 accel_mg=-190/68/10556 gyro_mrad=-2/-9/-3
+board: t=963737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=10 accel_mg=-186/63/10544 gyro_mrad=-3/-9/-3
+infer: seq=481 us=7325 status=0 class=1 t=964752 last=964740
+feedback: seq=481 tick=964758 state=1 valid=1
+board: t=964737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=13 accel_mg=-189/79/10548 gyro_mrad=-2/-8/-3
+board: t=965737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=1 accel_mg=-220/69/10535 gyro_mrad=-3/-8/-3
+infer: seq=482 us=7321 status=0 class=1 t=966752 last=966740
+feedback: seq=482 tick=966758 state=1 valid=1
+board: t=966737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-190/95/10593 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=483 reads=966 faults=0 infer_n=483 infer_max_us=7366
+board: t=967737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=8 accel_mg=-209/77/10520 gyro_mrad=-2/-8/-3
+infer: seq=483 us=7337 status=0 class=1 t=968752 last=968740
+feedback: seq=483 tick=968758 state=1 valid=1
+board: t=968737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-205/68/10568 gyro_mrad=-2/-7/-3
+board: t=969737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=0 accel_mg=-213/71/10552 gyro_mrad=-3/-9/-3
+infer: seq=484 us=7347 status=0 class=1 t=970752 last=970740
+feedback: seq=484 tick=970758 state=1 valid=1
+board: t=970737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=11 accel_mg=-222/77/10576 gyro_mrad=-3/-7/-3
+board: t=971737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=15 accel_mg=-213/88/10566 gyro_mrad=-2/-7/-3
+infer: seq=485 us=7340 status=0 class=1 t=972752 last=972740
+feedback: seq=485 tick=972758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=486 reads=971 faults=0 infer_n=486 infer_max_us=7366
+board: t=972737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=8 accel_mg=-232/86/10589 gyro_mrad=-3/-9/-4
+board: t=973737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-223/93/10579 gyro_mrad=-3/-9/-2
+infer: seq=486 us=7339 status=0 class=1 t=974752 last=974740
+feedback: seq=486 tick=974758 state=1 valid=1
+board: t=974737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=8 accel_mg=-238/116/10583 gyro_mrad=-2/-7/-3
+board: t=975737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-222/96/10575 gyro_mrad=-2/-9/-3
+infer: seq=487 us=7338 status=0 class=1 t=976752 last=976740
+feedback: seq=487 tick=976758 state=1 valid=1
+board: t=976737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=0 accel_mg=-225/84/10550 gyro_mrad=-3/-9/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=488 reads=976 faults=0 infer_n=488 infer_max_us=7366
+board: t=977737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=14 accel_mg=-205/106/10541 gyro_mrad=-2/-9/-3
+infer: seq=488 us=7291 status=0 class=1 t=978752 last=978740
+feedback: seq=488 tick=978758 state=1 valid=1
+board: t=978737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=5 accel_mg=-211/94/10552 gyro_mrad=-2/-8/-4
+board: t=979737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=7 accel_mg=-201/76/10575 gyro_mrad=-2/-8/-3
+infer: seq=489 us=7327 status=0 class=1 t=980752 last=980740
+feedback: seq=489 tick=980758 state=1 valid=1
+board: t=980737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-202/98/10556 gyro_mrad=-3/-9/-3
+board: t=981737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=0 accel_mg=-185/77/10529 gyro_mrad=-3/-9/-3
+infer: seq=490 us=7307 status=0 class=1 t=982752 last=982740
+feedback: seq=490 tick=982758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=491 reads=981 faults=0 infer_n=491 infer_max_us=7366
+board: t=982737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-208/79/10550 gyro_mrad=-2/-9/-2
+board: t=983737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=11 accel_mg=-205/90/10545 gyro_mrad=-2/-8/-3
+infer: seq=491 us=7325 status=0 class=1 t=984752 last=984740
+feedback: seq=491 tick=984758 state=1 valid=1
+board: t=984737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-184/84/10568 gyro_mrad=-3/-8/-3
+board: t=985737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-199/81/10552 gyro_mrad=-3/-8/-3
+infer: seq=492 us=7300 status=0 class=1 t=986752 last=986740
+feedback: seq=492 tick=986758 state=1 valid=1
+board: t=986737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=0 accel_mg=-201/75/10540 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=493 reads=986 faults=0 infer_n=493 infer_max_us=7366
+board: t=987737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=4 accel_mg=-193/77/10585 gyro_mrad=-2/-9/-3
+infer: seq=493 us=7293 status=0 class=1 t=988752 last=988740
+feedback: seq=493 tick=988758 state=1 valid=1
+board: t=988737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=7 accel_mg=-197/71/10546 gyro_mrad=-3/-8/-4
+board: t=989737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=2 accel_mg=-184/69/10538 gyro_mrad=-3/-8/-3
+infer: seq=494 us=7325 status=0 class=1 t=990752 last=990740
+feedback: seq=494 tick=990758 state=1 valid=1
+board: t=990737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=4 accel_mg=-195/81/10563 gyro_mrad=-3/-9/-3
+board: t=991737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=12 accel_mg=-245/87/10523 gyro_mrad=-6/-7/-3
+infer: seq=495 us=7315 status=0 class=1 t=992752 last=992740
+feedback: seq=495 tick=992758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=496 reads=991 faults=0 infer_n=496 infer_max_us=7366
+board: t=992737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=6 accel_mg=-150/59/10554 gyro_mrad=5/-11/-18
+board: t=993737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=1 accel_mg=-124/100/10559 gyro_mrad=-4/0/0
+infer: seq=496 us=7315 status=0 class=1 t=994752 last=994740
+feedback: seq=496 tick=994758 state=1 valid=1
+board: t=994737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-162/88/10545 gyro_mrad=-3/-7/-4
+board: t=995737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=17 accel_mg=-189/76/10542 gyro_mrad=-1/-10/-1
+infer: seq=497 us=7307 status=0 class=1 t=996752 last=996740
+feedback: seq=497 tick=996758 state=1 valid=1
+board: t=996737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=10 accel_mg=-195/102/10560 gyro_mrad=-2/-7/-2
+diag: heap_min=12280 stacks=266/127/584/632/245 results=498 reads=996 faults=0 infer_n=498 infer_max_us=7366
+board: t=997737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=5 accel_mg=-172/90/10540 gyro_mrad=-3/-9/-5
+infer: seq=498 us=7340 status=0 class=1 t=998752 last=998740
+feedback: seq=498 tick=998758 state=1 valid=1
+board: t=998737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=12 accel_mg=-193/118/10544 gyro_mrad=-3/-8/-2
+board: t=999737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=18 accel_mg=-197/114/10538 gyro_mrad=-2/-8/-1
+infer: seq=499 us=7348 status=0 class=1 t=1000752 last=1000740
+feedback: seq=499 tick=1000758 state=1 valid=1
+board: t=1000737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=1 accel_mg=-197/125/10568 gyro_mrad=-3/-7/-5
+board: t=1001737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=0 accel_mg=-246/190/10556 gyro_mrad=-6/-5/-11
+infer: seq=500 us=7330 status=0 class=1 t=1002752 last=1002740
+feedback: seq=500 tick=1002758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=501 reads=1001 faults=0 infer_n=501 infer_max_us=7366
+board: t=1002737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=0 accel_mg=-169/152/10552 gyro_mrad=-4/-8/-9
+board: t=1003737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=0 accel_mg=-202/53/10550 gyro_mrad=-1/-7/-5
+infer: seq=501 us=7333 status=0 class=1 t=1004752 last=1004740
+feedback: seq=501 tick=1004758 state=1 valid=1
+board: t=1004737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=1 accel_mg=-223/92/10587 gyro_mrad=-3/-7/0
+board: t=1005737 valid=0x1F temp=28.7C hum=86.6% light=0.0lux ps=19 accel_mg=-192/77/10534 gyro_mrad=-3/-7/-3
+infer: seq=502 us=7312 status=0 class=1 t=1006752 last=1006740
+feedback: seq=502 tick=1006758 state=1 valid=1
+board: t=1006737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=4 accel_mg=-215/88/10512 gyro_mrad=-2/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=503 reads=1006 faults=0 infer_n=503 infer_max_us=7366
+board: t=1007737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=6 accel_mg=-187/108/10565 gyro_mrad=-3/-9/-2
+infer: seq=503 us=7334 status=0 class=1 t=1008752 last=1008740
+feedback: seq=503 tick=1008758 state=1 valid=1
+board: t=1008737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-192/199/10595 gyro_mrad=1/-11/0
+board: t=1009737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=2 accel_mg=-158/83/10546 gyro_mrad=-4/-5/-6
+infer: seq=504 us=7331 status=0 class=1 t=1010752 last=1010740
+feedback: seq=504 tick=1010758 state=1 valid=1
+board: t=1010737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=1 accel_mg=-197/-67/10570 gyro_mrad=2/-6/-5
+board: t=1011737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=2 accel_mg=-223/52/10544 gyro_mrad=0/-7/0
+infer: seq=505 us=7323 status=0 class=1 t=1012752 last=1012740
+feedback: seq=505 tick=1012758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=506 reads=1011 faults=0 infer_n=506 infer_max_us=7366
+board: t=1012737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=1 accel_mg=-197/65/10548 gyro_mrad=-2/-8/-4
+board: t=1013737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=5 accel_mg=-199/61/10505 gyro_mrad=-2/-7/-3
+infer: seq=506 us=7343 status=0 class=1 t=1014752 last=1014740
+feedback: seq=506 tick=1014758 state=1 valid=1
+board: t=1014737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=0 accel_mg=-180/67/10529 gyro_mrad=-2/-7/-4
+board: t=1015737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=11 accel_mg=-173/46/10511 gyro_mrad=-3/-9/-4
+infer: seq=507 us=7330 status=0 class=1 t=1016752 last=1016740
+feedback: seq=507 tick=1016758 state=1 valid=1
+board: t=1016737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=8 accel_mg=-201/83/10520 gyro_mrad=-3/-8/-3
+diag: heap_min=12280 stacks=266/127/584/632/245 results=508 reads=1016 faults=0 infer_n=508 infer_max_us=7366
+board: t=1017737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=1 accel_mg=-215/79/10542 gyro_mrad=-3/-9/-3
+infer: seq=508 us=7336 status=0 class=1 t=1018752 last=1018740
+feedback: seq=508 tick=1018758 state=1 valid=1
+board: t=1018737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-215/67/10558 gyro_mrad=-2/-7/-3
+board: t=1019737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=2 accel_mg=-207/100/10565 gyro_mrad=-2/-9/-3
+infer: seq=509 us=7326 status=0 class=1 t=1020752 last=1020740
+feedback: seq=509 tick=1020758 state=1 valid=1
+board: t=1020737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=4 accel_mg=-227/82/10565 gyro_mrad=-2/-9/-4
+board: t=1021737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=6 accel_mg=-231/89/10547 gyro_mrad=-3/-7/-3
+infer: seq=510 us=7331 status=0 class=1 t=1022752 last=1022740

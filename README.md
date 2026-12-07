@@ -1,6 +1,6 @@
 # ParcelSense AI
 
-ParcelSense AI is an offline, on-device package-handling classifier project for BCA182 Embedded Systems Programming, Laboratory Activity No. 4. The software report is [docs/BCA182_Lab4_Report.pdf](docs/BCA182_Lab4_Report.pdf). Its intended target is the RT-Thread RT-Spark with STM32F407ZGT6. The firmware foundation, host-side 24-feature/inference boundary, and Phase 4 processing/export pipeline are available, but none has been run on an RT-Spark board. Physical sensor drivers, a real-data model, task-connected inference, and serial output are not implemented.
+ParcelSense AI is an offline, on-device package-handling classifier project for BCA182 Embedded Systems Programming, Laboratory Activity No. 4. The software report is [docs/BCA182_Lab4_Report.pdf](docs/BCA182_Lab4_Report.pdf). Its target is the RT-Thread RT-Spark with STM32F407ZGT6. The board is now connected and has been brought up at 168 MHz with the onboard ICM20608, AP3216C, AHT21, ST7789 LCD, LEDs, buzzer, and buttons initialized; a 50 Hz serial capture path is working. The real 150-window dataset, a compact on-device model (held-out macro-F1 0.933; baseline 0.967; independent 20-per-state validation 58/60, macro-F1 0.967), 50 inference timing samples, a 15-minute offline soak, and a restart/recovery test are recorded. Service-mode diagnostics for the remaining fitted modules, final board/UI photos, and the live demonstration/video are still pending. See [hardware inventory](docs/HARDWARE_INVENTORY.md), the [bring-up log](evidence/logs/bringup-2026-12-07.txt), the [data manifest](docs/DATA_MANIFEST.md), and the [model card](ml/models/real/README.md).
 
 ## Objective
 
@@ -24,7 +24,7 @@ The project selection and tradeoffs are summarized in [project rationale](docs/P
 ## Repository map
 
 - `firmware/`: future embedded application and board notes.
-- `ml/`: processing scripts, a clearly labeled synthetic-only demonstration dataset/model, and reserved locations for future board-generated data and real model exports.
+- `ml/`: processing scripts, the retained real-data model/feature table, and a clearly labeled synthetic-only demonstration dataset/model.
 - `tests/`: future host unit and system integration tests.
 - `frontend/`: local-first PWA with synthetic-demo and STM32-capture CSV review modes; no device transport is implemented.
 - `backend/`: optional loopback development API for synthetic demo CSV and explicit reviewed-session storage; no STM32 link is implemented.
@@ -38,9 +38,9 @@ See [firmware build instructions](docs/BUILD.md). Run `pio run` to build the MCU
 
 The offline CSV processing steps and synthetic-only pipeline tests are described in [the ML pipeline guide](docs/ML_PIPELINE.md). Real capture requires the board and an instructor-reviewed safe labeling protocol.
 
-The C feature extractor and sample-window inference boundary are host-testable and checked against the Python feature contract. They are not connected to firmware tasks until physical sensors and a real-data model are verified. Run `sh tools/test_host.sh`, `python3 -m unittest discover -s tests/ml -v`, `python3 -m unittest discover -s backend/tests -v`, and `python3 tools/check_docs.py` for software checks. Frontend checks are `cd frontend && npm ci && npm run typecheck && npm test && npm run build`. The [software test plan](docs/TEST_PLAN.md) lists browser, release, and hardware-gated checks.
+The C feature extractor and sample-window inference boundary are host-testable and checked against the Python feature contract. The on-device `InferenceTask` uses the installed real model and verified sensors. Run `sh tools/test_host.sh`, `python3 -m unittest discover -s tests/ml -v`, `python3 -m unittest discover -s backend/tests -v`, and `python3 tools/check_docs.py` for software checks. Frontend checks are `cd frontend && npm ci && npm run typecheck && npm test && npm run build`. The [software test plan](docs/TEST_PLAN.md) lists browser, release, and hardware-gated checks.
 
-A separate [ParcelSense Field Desk PWA](frontend/README.md) is available for local CSV/session and evaluation review. It includes a synthetic sample for trying the workflow now and an STM32 capture mode for importing a compatible file when board data becomes available. See the [Field Desk user guide](docs/ParcelSense%20User%20Guide.md) for step-by-step instructions. Run `cd frontend && npm ci && npm run dev:local` to start both the loopback PWA and optional local API. It is an optional review tool; embedded inference remains independent of it. The [frontend/PWA plan](docs/FRONTEND_PWA_PLAN.md) tracks its remaining validation work.
+A separate [ParcelSense Field Desk PWA](frontend/README.md) is available for local CSV/session and evaluation review. It includes a synthetic sample for trying the workflow now and an STM32 capture mode for importing a compatible board capture file. See the [Field Desk user guide](docs/ParcelSense%20User%20Guide.md) for step-by-step instructions. Run `cd frontend && npm ci && npm run dev:local` to start both the loopback PWA and optional local API. It is an optional review tool; embedded inference remains independent of it. The [frontend/PWA plan](docs/FRONTEND_PWA_PLAN.md) tracks its remaining validation work.
 
 The local API stores explicitly reviewed CSV copies in a local SQLite database. See [backend instructions](backend/README.md). The PWA's bundled synthetic values are software fixtures, not STM32 readings or classifier evidence. The local API is not part of the hosted static PWA.
 
@@ -50,4 +50,4 @@ The Field Desk is live at [parcelsense-ai.pages.dev](https://parcelsense-ai.page
 
 The six phases, measurable deliverables, and acceptance evidence are tracked in [the roadmap](docs/ROADMAP.md) and [requirements matrix](docs/REQUIREMENTS.md). The current phase status is in [progress](docs/PROGRESS.md).
 
-For the board-unavailable case, see the explicitly **synthetic-only software report** in [docs/SYNTHETIC_ONLY_REPORT.md](docs/SYNTHETIC_ONLY_REPORT.md). Its generated data and model artifacts demonstrate the host pipeline only; they do not replace the lab's real board, real-data, on-device inference, or live demonstration requirements.
+The **synthetic-only** report in [docs/SYNTHETIC_ONLY_REPORT.md](docs/SYNTHETIC_ONLY_REPORT.md) remains as a transparent fallback/demo. Its generated data and model artifacts demonstrate the host pipeline only; they do not replace the real board data, on-device model, or live demonstration now recorded separately.

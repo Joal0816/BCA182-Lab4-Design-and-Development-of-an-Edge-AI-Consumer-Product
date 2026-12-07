@@ -36,13 +36,13 @@ Perform these steps only after the exact board and installed modules are identif
 
 | Test | Required evidence | Current state |
 | --- | --- | --- |
-| Verify board revision, power, programmer, clock, linker map, sensors, buses, and pinout | Dated photos or authoritative board documents, inventory, and review record | Pending board access |
-| Diagnose each physically present sensor and UI module | Repeatable per-module pass/fail/fault logs | Pending board access |
-| Capture labeled data for all classes | Original board-generated CSV, metadata, checksums, and reviewed label protocol | Pending board access and instructor review |
-| Evaluate on held-out real trials | Session/trial-group split, class counts, exclusions, confusion matrix, per-class metrics, macro-F1, and error analysis | Pending real data |
-| Run inference and local feedback on the target | Firmware/model revision, observed output, invalid-input behavior, and logs | Pending board and real model |
-| Measure timing and memory | At least 50 target timing samples with median/p95 and sampling-to-response latency; compiled Flash/RAM sections; runtime FreeRTOS heap free/minimum and task stack high-water values | Pending target execution |
-| Check offline operation and reliability | At least 5 minutes offline inference, 15-minute continuous operation, controlled fault/recovery record, and at least 20 additional independent product trials for each classification state, separate from training/tuning | Pending target execution |
+| Verify board revision, power, programmer, clock, linker map, sensors, buses, and pinout | Dated photos or authoritative board documents, inventory, and review record | Partial: 168 MHz HSE/PLL, upload, pin map, and sensors verified; revision/serial and schematic citation pending |
+| Diagnose each physically present sensor and UI module | Repeatable per-module pass/fail/fault logs | Partial: ICM20608/AP3216C/AHT21/display/LED matrix verified; RW007/ES8388/RTC/storage and human buzzer/button checks pending |
+| Capture labeled data for all classes | Original board-generated CSV, metadata, checksums, and reviewed label protocol | **PASS:** 150 windows; `docs/DATA_MANIFEST.md`; six recaptures documented |
+| Evaluate on held-out real trials | Session/trial-group split, class counts, exclusions, confusion matrix, per-class metrics, macro-F1, and error analysis | **PASS:** baseline 0.967, deployed tree 0.933; S02 held out; model card |
+| Run inference and local feedback on the target | Firmware/model revision, observed output, invalid-input behavior, and logs | **PASS:** real tree installed; on-device `status=0`; LCD/LED/buzzer feedback |
+| Measure timing and memory | At least 50 target timing samples with median/p95 and sampling-to-response latency; compiled Flash/RAM sections; runtime FreeRTOS heap free/minimum and task stack high-water values | **PASS:** 50 samples, median 7.326 ms / p95 7.351 ms; 15 ms result; heap/stack logs |
+| Check offline operation and reliability | At least 5 minutes offline inference, 15-minute continuous operation, controlled fault/recovery record, and at least 20 additional independent product trials for each classification state, separate from training/tuning | **PASS:** 900 s, 450 valid inferences, zero faults, no resets; restart recovery and invalid-command rejection; independent validation 58/60 (Stable 19/20, Normal 19/20, Rough 20/20); live demo pending |
 
 See the [board-arrival checklist](BOARD_ARRIVAL_CHECKLIST.md) for the detailed procedure and evidence slots.
 

@@ -1,0 +1,105 @@
+# ParcelSense inference timing evidence
+# port=COM7 baud=115200 samples=50
+# infer columns: seq, inference_us, status, class, completion_tick, last_sample_tick
+# feedback columns: seq, result_tick, state, valid
+infer: seq=14 us=7316 status=0 class=1 t=38949 last=38940
+feedback: seq=14 tick=38955 state=1 valid=1
+infer: seq=15 us=7316 status=0 class=1 t=40949 last=40940
+feedback: seq=15 tick=40955 state=1 valid=1
+infer: seq=16 us=7323 status=0 class=1 t=42949 last=42940
+feedback: seq=16 tick=42955 state=1 valid=1
+infer: seq=17 us=7297 status=0 class=1 t=44949 last=44940
+feedback: seq=17 tick=44955 state=1 valid=1
+infer: seq=18 us=7344 status=0 class=1 t=46949 last=46940
+feedback: seq=18 tick=46955 state=1 valid=1
+infer: seq=19 us=7351 status=0 class=1 t=48949 last=48940
+feedback: seq=19 tick=48955 state=1 valid=1
+infer: seq=20 us=7335 status=0 class=1 t=50949 last=50940
+feedback: seq=20 tick=50955 state=1 valid=1
+infer: seq=21 us=7352 status=0 class=1 t=52949 last=52940
+feedback: seq=21 tick=52955 state=1 valid=1
+infer: seq=22 us=7318 status=0 class=1 t=54949 last=54940
+feedback: seq=22 tick=54955 state=1 valid=1
+infer: seq=23 us=7312 status=0 class=1 t=56949 last=56940
+feedback: seq=23 tick=56955 state=1 valid=1
+infer: seq=24 us=7303 status=0 class=1 t=58949 last=58940
+feedback: seq=24 tick=58955 state=1 valid=1
+infer: seq=25 us=7296 status=0 class=1 t=60949 last=60940
+feedback: seq=25 tick=60955 state=1 valid=1
+infer: seq=26 us=7313 status=0 class=1 t=62949 last=62940
+feedback: seq=26 tick=62955 state=1 valid=1
+infer: seq=27 us=7333 status=0 class=1 t=64949 last=64940
+feedback: seq=27 tick=64955 state=1 valid=1
+infer: seq=28 us=7325 status=0 class=1 t=66949 last=66940
+feedback: seq=28 tick=66955 state=1 valid=1
+infer: seq=29 us=7307 status=0 class=1 t=68949 last=68940
+feedback: seq=29 tick=68955 state=1 valid=1
+infer: seq=30 us=7308 status=0 class=1 t=70949 last=70940
+feedback: seq=30 tick=70955 state=1 valid=1
+infer: seq=31 us=7340 status=0 class=1 t=72949 last=72940
+feedback: seq=31 tick=72955 state=1 valid=1
+infer: seq=32 us=7336 status=0 class=1 t=74949 last=74940
+feedback: seq=32 tick=74955 state=1 valid=1
+infer: seq=33 us=7337 status=0 class=1 t=76949 last=76940
+feedback: seq=33 tick=76955 state=1 valid=1
+infer: seq=34 us=7324 status=0 class=1 t=78949 last=78940
+feedback: seq=34 tick=78955 state=1 valid=1
+infer: seq=35 us=7319 status=0 class=1 t=80949 last=80940
+feedback: seq=35 tick=80955 state=1 valid=1
+infer: seq=36 us=7333 status=0 class=1 t=82949 last=82940
+feedback: seq=36 tick=82955 state=1 valid=1
+infer: seq=37 us=7337 status=0 class=1 t=84949 last=84940
+feedback: seq=37 tick=84955 state=1 valid=1
+infer: seq=38 us=7313 status=0 class=1 t=86949 last=86940
+feedback: seq=38 tick=86955 state=1 valid=1
+infer: seq=39 us=7327 status=0 class=1 t=88949 last=88940
+feedback: seq=39 tick=88955 state=1 valid=1
+infer: seq=40 us=7329 status=0 class=1 t=90949 last=90940
+feedback: seq=40 tick=90955 state=1 valid=1
+infer: seq=41 us=7329 status=0 class=1 t=92949 last=92940
+feedback: seq=41 tick=92955 state=1 valid=1
+infer: seq=42 us=7352 status=0 class=1 t=94949 last=94940
+feedback: seq=42 tick=94955 state=1 valid=1
+infer: seq=43 us=7326 status=0 class=1 t=96949 last=96940
+feedback: seq=43 tick=96955 state=1 valid=1
+infer: seq=44 us=7318 status=0 class=1 t=98949 last=98940
+feedback: seq=44 tick=98955 state=1 valid=1
+infer: seq=45 us=7331 status=0 class=1 t=100949 last=100940
+feedback: seq=45 tick=100955 state=1 valid=1
+infer: seq=46 us=7324 status=0 class=1 t=102949 last=102940
+feedback: seq=46 tick=102955 state=1 valid=1
+infer: seq=47 us=7294 status=0 class=1 t=104949 last=104940
+feedback: seq=47 tick=104955 state=1 valid=1
+infer: seq=48 us=7328 status=0 class=1 t=106949 last=106940
+feedback: seq=48 tick=106955 state=1 valid=1
+infer: seq=49 us=7307 status=0 class=1 t=108949 last=108940
+feedback: seq=49 tick=108955 state=1 valid=1
+infer: seq=50 us=7274 status=0 class=1 t=110949 last=110940
+feedback: seq=50 tick=110955 state=1 valid=1
+infer: seq=51 us=7251 status=0 class=1 t=112949 last=112940
+feedback: seq=51 tick=112955 state=1 valid=1
+infer: seq=52 us=7296 status=0 class=1 t=114949 last=114940
+feedback: seq=52 tick=114955 state=1 valid=1
+infer: seq=53 us=7344 status=0 class=1 t=116949 last=116940
+feedback: seq=53 tick=116955 state=1 valid=1
+infer: seq=54 us=7344 status=0 class=1 t=118949 last=118940
+feedback: seq=54 tick=118955 state=1 valid=1
+infer: seq=55 us=7309 status=0 class=1 t=120949 last=120940
+feedback: seq=55 tick=120955 state=1 valid=1
+infer: seq=56 us=7338 status=0 class=1 t=122949 last=122940
+feedback: seq=56 tick=122955 state=1 valid=1
+infer: seq=57 us=7328 status=0 class=1 t=124949 last=124940
+feedback: seq=57 tick=124955 state=1 valid=1
+infer: seq=58 us=7337 status=0 class=1 t=126949 last=126940
+feedback: seq=58 tick=126955 state=1 valid=1
+infer: seq=59 us=7332 status=0 class=1 t=128949 last=128940
+feedback: seq=59 tick=128955 state=1 valid=1
+infer: seq=60 us=7321 status=0 class=1 t=130949 last=130940
+feedback: seq=60 tick=130955 state=1 valid=1
+infer: seq=61 us=7330 status=0 class=1 t=132949 last=132940
+feedback: seq=61 tick=132955 state=1 valid=1
+infer: seq=62 us=7337 status=0 class=1 t=134949 last=134940
+feedback: seq=62 tick=134955 state=1 valid=1
+infer: seq=63 us=7326 status=0 class=1 t=136949 last=136940
+# median_us=7326.0 p95_us=7351.0 max_us=7352
+# response_ms_median=15.0 response_ms_p95=15.0 response_ms_max=15

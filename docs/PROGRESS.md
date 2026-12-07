@@ -2,9 +2,33 @@
 
 ## Current status
 
-**Phase 1 — Initialization: complete. Phase 2 — Firmware foundation: software build complete. Phase 3 — Sensor interfaces: software interfaces complete. Phase 4 — Host ML pipeline: software portion complete. Phase 5 — portable feature extraction and inference composition: software portion complete.** The STM32F407ZGT6 MCU foundation compiles and links with PlatformIO, STM32CubeF4, and FreeRTOS. No upload or physical board test has been performed. See [build instructions and measured link-time sizes](BUILD.md).
+**Phase 1 — Initialization: complete. Phase 2 — Firmware foundation: software build complete. Phase 3 — Sensor interfaces: software interfaces complete. Phase 4 — Host ML pipeline: software portion complete. Phase 5 — portable feature extraction and inference composition: software portion complete. Independent 20-per-state validation complete: 58/60 (96.7%), macro-F1 0.967.** The STM32F407ZGT6 MCU foundation compiles and links with PlatformIO, STM32CubeF4, and FreeRTOS, and the bring-up firmware runs on the connected RT-Spark. See the 2026-12-07 record below and [build instructions](BUILD.md).
 
-**Phase 3 — Sensor interfaces: software portion complete; physical bring-up pending.** Typed sensor/UI APIs and safe diagnostics are present; no hardware driver or physical module test is claimed.
+**Phase 3 — Sensor interfaces: software portion complete; physical bring-up started.** Typed sensor/UI APIs and safe diagnostics are present; the board is now connected and the onboard I²C sensors, display, LED matrix, buzzer, and buttons have been initialized in firmware.
+
+## 2026-12-07 hardware bring-up
+
+The RT-Spark (STM32F407ZGT6) is connected over ST-Link (`VID:PID 0483:374B`) with its virtual COM port on **COM7**.
+
+- **Clock and debug:** the firmware boots from the 8 MHz HSE through the PLL at **168 MHz**; FreeRTOS runs a 1 kHz tick. `pio run -t upload` programs and verifies the image over ST-Link.
+- **Verified sensors:** ICM20608 at `0x68` (`WHO_AM_I=0xAF`), AP3216C at `0x1E`, and AHT10/AHT21 at `0x38` respond on the verified soft-I²C buses (PF1/PF0 and PE0/PE1). Live SI readings are recorded in `evidence/logs/bringup-2026-12-07.txt`; no sensor faults were observed.
+- **Verified UI initialization:** ST7789 240×240 through FSMC bank 3, red/blue LEDs, 19-LED matrix, PB0 buzzer, and PC0/PC1/PC4/PC5 buttons initialize. The LCD and 19-LED matrix are visually confirmed in `evidence/hardware/rtspark-bringup-2026-12-07.jpg`; audible buzzer and button-action checks are still pending.
+- **Capture path:** `R,<session>,<trial>,<label>[,<windows>]` on COM7 records 50 Hz, 2-second windows, prints schema-conforming CSV, and validates 100 rows per window with exact 20 ms spacing. `tools/capture_serial.py` drives the guided train/test protocol.
+- **Firmware architecture:** `InferenceTask` now samples the IMU at 50 Hz, forms 100-sample windows, and calls the existing feature/model boundary. The exported real model was subsequently linked; see the real dataset section below. `BoardTask` owns context sensors/UI, `CaptureTask` owns labeled capture, and `DiagnosticTask` reports heap/stack/module health.
+- **Build:** `pio run` passes at **37,536 B Flash / 57,568 B RAM** (link-time). The 24 KB capture buffer accounts for most of the RAM increase.
+
+At the bring-up gate, pending: board revision/marking photo, human display/button/buzzer confirmation, Wi-Fi/audio/RTC/storage diagnostics, the real labeled dataset, trained model, on-target timing, and reliability tests. These were completed later except the display/button/buzzer, service-module, and board-revision items.
+
+## 2026-12-07 real dataset and on-device model
+
+- **Dataset:** 150 windows — `S01` has 15 training trials (5 per class × 8 windows = 120); `S02` has 3 held-out trials (1 per class × 10 windows = 30). Six first-pass trials were excluded and recaptured because their action intensity did not match the label; the final pipeline reports zero invalid records. See [the real-data manifest](DATA_MANIFEST.md).
+- **Model:** a compact CART restricted to `accel_norm_std` (selected to avoid orientation/gyro overfitting) scored held-out **macro-F1 0.933**, with Stable 10/10, Rough 10/10, Normal 8/10. The median-threshold baseline scored **0.967** (Normal 9/10, Rough 10/10, Stable 10/10); it remains the documented comparison/fallback. The trained tree is installed as `firmware/src/parcel_model.c`.
+- **On-device:** the real model returns valid classes (`status=0`); at rest the UI reports `STABLE` when the package gate is active. Inference timing measured **7.326 ms median / 7.351 ms p95**, with the result available **15 ms** after the window; UI refresh is ≤100 ms. `pio run` reports **56,396 B Flash / 60,972 B RAM** (link-time).
+- **15-minute continuous offline soak PASS:** 900 s, 450 captured inferences, all `status=0`, zero sensor faults, no resets, heap fixed at 12,280 B, stacks stable; this also covers the 5-minute offline requirement. Log: `evidence/tests/soak-15min-real.log`; summary: `evidence/tests/soak-15min-real.summary.md`.
+- **Controlled restart/recovery PASS:** a reflash reset resumed inference within the first window, an invalid capture command was rejected, and PING/PONG plus inference continued. Log: `evidence/tests/restart-recovery.log`.
+- **Independent 20-per-state validation PASS:** 60 one-window trials; **58/60 (96.7%)**, macro-F1 0.967; Stable 19/20, Normal 19/20, Rough 20/20. Two Rough over-calls (Stable 01, Normal 20) retained; no retuning. Rows: `evidence/tests/validation-trials.csv`.
+- **Still pending:** live demonstration evidence, service-mode diagnostics for RW007/ES8388/RTC/storage or instructor-approved exceptions, and board revision/serial plus audible buzzer/button checks.
+ The official Laboratory Activity 4 sheet is now in `docs/BCA182 - Laboratory Activity 4.pdf`; the report must be updated to match its rubric.
 
 ## Verified in this phase
 
@@ -62,9 +86,9 @@
 **Hardware-gated — requires the RT-Spark, matching schematic/pinout, and instructor-approved capture:**
 
 - RT-Spark revision, crystal/clock expectations, installed components, UART/pins, debugger, and runtime startup behavior remain unverified. Exact board revision, module population, bus/pin mapping, and physical diagnostic results are required to finish the Phase 3 hardware gate.
-- FreeRTOS runtime heap/stack diagnostics, scheduler behavior, and actual timing have not been observed on target.
-- Board-generated dataset, real-data trained/selected model, sensor diagnostics, classifier performance, task-connected embedded inference, and hardware tests are pending.
-- Phase 6 independent trials, 15-minute continuous and 5-minute offline runs, controlled fault recovery, and submission evidence remain pending.
+- FreeRTOS runtime heap/stack, scheduler behavior, and inference timing are now observed on target (see below).
+- Board dataset, real model, on-device inference, timing, soak, restart, and independent validation are complete; service-mode diagnostics for RW007/ES8388/RTC/storage and human UI checks remain pending.
+- Phase 6 independent validation, 15-minute continuous/5-minute offline soak, and restart recovery are complete; live demo/video, final photos, service-mode diagnostics, and final PDF/evidence remain pending.
 
 **Software-only:**
 

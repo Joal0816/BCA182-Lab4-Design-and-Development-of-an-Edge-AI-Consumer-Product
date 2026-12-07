@@ -1,0 +1,35 @@
+# Controlled reflash/restart + invalid capture-command recovery
+# Date: 2026-12-08
+
+ tick=1022758 state=1 valid=1
+diag: heap_min=12280 stacks=266/127/584/632/245 results=511 reads=1021 faults=0 infer_n=511 infer_max_us=7366
+board: t=1022737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=1 accel_mg=-201/108/10571 gyro_mrad=-2/-8/-3
+board: t=1023737 valid=0x1F temp=28.8C hum=86.6% light=0.0lux ps=7 accel_mg=-238/43/10553 gyro_mrad=0/-5/-9
+infer: seq=511 us=7314 status=0 class=aht10: configured=0 measured=1
+icm20608: ready WHO_AM_I=0xAF PWR1=0x01 ACCEL=0x08 GYRO=0x10
+sensors: aht10=1/1 ap3216c=1/1 icm20608=1/1 (found/ready)
+display: ST7789 240x240 ready
+ui: display=ready; buttons, LEDs, and buzzer active
+diag: heap_min=12280 stacks=377/219/584/653/341 results=0 reads=0 faults=0 infer_n=0 infer_max_us=0
+board: t=1737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=6 accel_mg=-210/77/10552 gyro_mrad=-3/-7/-2
+ui: state=NO PACKAGE pkg=0 t=1737
+infer: seq=0 us=7304 status=0 class=1 t=2752 last=2740
+feedback: seq=0 tick=2757 state=1 valid=1
+board: t=2737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=4 accel_mg=-204/67/10538 gyro_mrad=-2/-8/-2
+board: t=3737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-227/64/10542 gyro_mrad=-2/-8/-3
+infer: seq=1 us=7298 status=0 class=1 t=4752 last=4740
+feedback: seq=1 tick=4757 state=1 valid=1
+board: t=4737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=7 accel_mg=-210/70/10529 gyro_mrad=-2/-8/-3
+board: t=5737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=6 accel_mg=-209/63/10535 gyro_mrad=-2/-7/-3
+capture: missing label
+infer: seq=2 us=7336 status=0 class=1 t=6752 last=6740
+feedback: seq=2 tick=6757 state=1 valid=1
+diag: heap_min=12280 stacks=272/127/584/632/254 results=3 reads=5 faults=0 infer_n=3 infer_max_us=7336
+board: t=6737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=0 accel_mg=-223/63/10570 gyro_mrad=-2/-9/-2
+board: t=7737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=0 accel_mg=-213/77/10540 gyro_mrad=-2/-9/-2
+infer: seq=3 us=7332 status=0 class=1 t=8752 last=8740
+feedback: seq=3 tick=8757 state=1 valid=1
+board: t=8737 valid=0x1F temp=28.7C hum=86.7% light=0.0lux ps=10 accel_mg=-240/75/10506 gyro_mrad=-2/-7/-2
+board: t=9737 valid=0x1F temp=28.8C hum=86.7% light=0.0lux ps=8 accel_mg=-226/88/10532 gyro_mrad=-2/-8/-2
+infer: seq=4 us=7333 status=0 class=1 t=10752 last=10740
+feedback: seq=4 tick=10757 state=1 valid=1

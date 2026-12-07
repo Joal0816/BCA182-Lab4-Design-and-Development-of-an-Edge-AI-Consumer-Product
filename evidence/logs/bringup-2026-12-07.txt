@@ -1,0 +1,24 @@
+# ParcelSense RT-Spark bring-up log
+# Date: 2026-12-07
+# Command: pio run -t upload; pyserial COM7 115200
+# Note: firmware source is the working tree after commit 07ed59f
+
+ParcelSense AI: RT-Spark STM32F407ZGT6
+core clock: 168000000 Hz (HSE/PLL), FreeRTOS tick: 1000 Hz
+i2c PF1/PF0 found: 0x10 0x1E 0x68
+i2c PE0/PE1 found: 0x38
+aht10: normal command not acknowledged
+aht10: configured=0 measured=1
+icm20608: ready WHO_AM_I=0xAF PWR1=0x01 ACCEL=0x08 GYRO=0x10
+sensors: aht10=1/1 ap3216c=1/1 icm20608=1/1 (found/ready)
+display: ST7789 240x240 ready
+ui: display=ready; buttons, LEDs, and buzzer active
+diag: heap_min=12280 stacks=385/221/588/653/345 results=0 reads=0 faults=0
+board: t=1046 valid=0x1F temp=29.2C hum=89.2% light=9.5lux ps=7 accel_mg=-822/94/10527 gyro_mrad=-2/-7/-3
+board: t=2046 valid=0x1F temp=29.2C hum=89.1% light=9.5lux ps=0 accel_mg=-828/117/10545 gyro_mrad=-2/-7/-3
+board: t=3046 valid=0x1F temp=29.2C hum=89.2% light=9.5lux ps=0 accel_mg=-825/116/10515 gyro_mrad=-3/-7/-4
+board: t=4046 valid=0x1F temp=29.2C hum=89.1% light=9.5lux ps=10 accel_mg=-821/111/10535 gyro_mrad=-2/-7/-4
+board: t=5046 valid=0x1F temp=29.2C hum=89.1% light=9.5lux ps=5 accel_mg=-847/131/10503 gyro_mrad=-2/-7/-3
+board: t=6046 valid=0x1F temp=29.2C hum=89.1% light=9.1lux ps=15 accel_mg=-829/126/10522 gyro_mrad=-1/-7/-3
+diag: heap_min=12280 stacks=255/221/569/653/258 results=3 reads=6 faults=0
+board: t=7046 valid=0x1F temp=29.2C hum=89.2% light=9.1lux ps=6 accel_mg=-797/110/10498 gyro_mrad=-2/-7/-3

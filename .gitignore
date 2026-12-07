@@ -61,3 +61,12 @@ ml/models/synthetic/*
 !ml/models/synthetic/*.c
 !ml/models/synthetic/windows_features.csv
 !ml/models/synthetic/exclusions.csv
+
+# Reviewed real-data model artifacts and anonymized feature table.
+!ml/models/real/
+ml/models/real/*
+!ml/models/real/README.md
+!ml/models/real/model.json
+!ml/models/real/model.c
+!ml/models/real/windows_features.csv
+!ml/models/real/exclusions.csv

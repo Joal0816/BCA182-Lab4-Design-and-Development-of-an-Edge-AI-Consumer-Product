@@ -345,10 +345,20 @@ def _majority(rows: list[Window]) -> int:
     return max(range(len(LABELS)), key=lambda index: counts[index])
 
 
-def fit_tree(rows: list[Window], max_depth: int = 3, min_leaf: int = 2) -> TreeNode:
-    """Small deterministic CART classifier using Gini gain and bounded depth."""
+def fit_tree(rows: list[Window], max_depth: int = 3, min_leaf: int = 2,
+             feature_indices: Iterable[int] | None = None) -> TreeNode:
+    """Small deterministic CART classifier using Gini gain and bounded depth.
+
+    `feature_indices` restricts candidate splits to a stable feature subset;
+    this avoids selecting orientation-specific features that do not generalize.
+    """
     if not rows:
         raise ValueError("cannot train a tree without rows")
+    candidates = (list(range(len(FEATURE_NAMES))) if feature_indices is None
+                  else list(feature_indices))
+    if not candidates or any(index < 0 or index >= len(FEATURE_NAMES)
+                             for index in candidates):
+        raise ValueError("invalid tree feature subset")
 
     def grow(items: list[Window], depth: int) -> TreeNode:
         majority = _majority(items)
@@ -358,7 +368,8 @@ def fit_tree(rows: list[Window], max_depth: int = 3, min_leaf: int = 2) -> TreeN
         parent_counts = [sum(row.label == label for row in items) for label in LABELS]
         parent_impurity = _gini(parent_counts)
         best: tuple[float, int, float] | None = None
-        for feature_index, feature in enumerate(FEATURE_NAMES):
+        for feature_index in candidates:
+            feature = FEATURE_NAMES[feature_index]
             ordered = sorted((row.features[feature], LABEL_TO_INDEX[row.label]) for row in items)
             left_counts = [0] * len(LABELS)
             for split_index in range(1, len(ordered)):
@@ -480,7 +491,8 @@ def write_csv(path: Path, columns: tuple[str, ...], rows: Iterable[dict[str, obj
 
 def train_dataset(input_path: Path, output_dir: Path, *, window_samples: int = 100,
                   min_train: int = 30, min_test: int = 10, seed: int = 182,
-                  data_origin: str = "unknown") -> dict[str, object]:
+                  data_origin: str = "unknown",
+                  tree_features: tuple[int, ...] | None = None) -> dict[str, object]:
     if data_origin not in ("synthetic", "real_board", "unknown"):
         raise ValueError("data_origin must be synthetic, real_board, or unknown")
     trials, exclusions = read_trials(input_path)
@@ -490,7 +502,7 @@ def train_dataset(input_path: Path, output_dir: Path, *, window_samples: int = 1
         raise ValueError("no complete valid windows found")
     train, test, split = split_by_trial(windows, min_train, min_test, seed)
     baseline = fit_threshold_baseline(train)
-    tree = fit_tree(train, max_depth=3)
+    tree = fit_tree(train, max_depth=3, feature_indices=tree_features)
     baseline_metrics = evaluate([row.label for row in test],
                                 [predict_threshold(baseline, row) for row in test])
     tree_metrics = evaluate([row.label for row in test],
@@ -505,6 +517,8 @@ def train_dataset(input_path: Path, output_dir: Path, *, window_samples: int = 1
         "window_overlap": 0,
         "labels": list(LABELS),
         "feature_order": list(FEATURE_NAMES),
+        "tree_feature_subset": ([FEATURE_NAMES[index] for index in tree_features]
+                                if tree_features is not None else list(FEATURE_NAMES)),
         "threshold_baseline": baseline,
         "tree_nodes": nodes,
         "split": split,
@@ -539,11 +553,32 @@ def main(argv: list[str] | None = None) -> int:
     train_parser.add_argument("--data-origin", choices=("synthetic", "real_board", "unknown"),
                               default="unknown",
                               help="user-declared report provenance; defaults to unknown")
+    train_parser.add_argument("--tree-features", default=None,
+                              help="comma-separated feature names/indices for tree splits")
     args = parser.parse_args(argv)
+    tree_features = None
+    if args.tree_features:
+        parsed: list[int] = []
+        for token in args.tree_features.split(","):
+            token = token.strip()
+            if not token:
+                continue
+            if token.isdigit():
+                index = int(token)
+                if index < 0 or index >= len(FEATURE_NAMES):
+                    raise SystemExit(f"tree feature index out of range: {token}")
+            elif token in FEATURE_NAMES:
+                index = FEATURE_NAMES.index(token)
+            else:
+                raise SystemExit(f"unknown tree feature: {token}")
+            parsed.append(index)
+        if not parsed:
+            raise SystemExit("--tree-features is empty")
+        tree_features = tuple(parsed)
     try:
         model = train_dataset(args.input, args.output_dir, window_samples=args.window_samples,
                               min_train=args.min_train, min_test=args.min_test, seed=args.seed,
-                              data_origin=args.data_origin)
+                              data_origin=args.data_origin, tree_features=tree_features)
     except (OSError, ValueError, csv.Error) as error:
         print(f"pipeline error: {error}", file=sys.stderr)
         return 2

@@ -42,3 +42,19 @@ At 50 Hz, 100 samples represent a nominal 2-second window; verify the actual sam
 ## Evidence boundary
 
 Automated fixtures are generated temporarily by `tests/ml/test_pipeline.py` and are named synthetic smoke tests. They only verify parser/windowing, group split, training mechanics, report generation, Python/C model-export parity, and Python/C feature parity. They do not establish real-world class separability, accuracy, safe thresholds, hardware sampling, latency, or embedded resource use. With no STM32 board or board-generated data, the Phase 4 real-data gate is open and all performance claims remain **PENDING**. The C feature/inference modules are software integration seams; no trained model is linked to the firmware task.
+
+## Real board dataset and deployed model
+
+The reviewed 150-window board dataset is documented in [`docs/DATA_MANIFEST.md`](DATA_MANIFEST.md). The retained model/feature artifacts are in [`ml/models/real/`](../ml/models/real/README.md).
+
+```sh
+python tools/merge_captures.py ml/data/raw/S01.csv ml/data/raw/S02.csv \
+  --output ml/data/raw/all.csv
+python ml/scripts/pipeline.py train --input ml/data/raw/all.csv \
+  --output-dir ml/models/real --window-samples 100 \
+  --min-train 30 --min-test 10 --data-origin real_board \
+  --tree-features accel_norm_std
+python tools/install_model.py ml/models/real/model.c
+```
+
+The `--tree-features` option restricts CART splits to a stable feature subset; it was added after the full 24-feature tree selected orientation/gyro-specific splits and scored only 0.638 macro-F1 on the held-out trials. The deployed one-feature tree scores 0.933; the threshold baseline scores 0.967 and remains the documented comparison/fallback. See the model card for the confusion matrices, tree thresholds, and limitations.

@@ -21,6 +21,12 @@ This index describes evidence currently in the repository and separates host/sof
 | `tests/phase5-frontend-e2e-local-api.log` | Chromium synthetic browser-to-local-API flow. | STM32 integration or physical capture. |
 | `tests/phase5-frontend-e2e-readiness.log` | Chromium/Firefox semantics, responsive widths, offline app-shell checks. | Mobile screen-reader, Safari/iOS, or board behavior. |
 | `tests/phase5-doc-links.log` | Local Markdown links resolved in the current checkout. | External URL availability or factual review. |
+| `tests/inference-timing-real.log` | 50 on-device inference timings with the installed real model; median/p95 and result-queue timing. | Sampling-to-visual-response beyond the 100 ms UI refresh bound, or other boards. |
+| `tests/soak-15min-real.log` + `tests/soak-15min-real.summary.md` | 900 s continuous offline run with the real model: 450 captured inferences, zero faults/resets, stable heap/stacks; covers 5-minute offline. | Physical long-term reliability beyond 15 minutes or other boards. |
+| `tests/restart-recovery.log` | Controlled reflash reset, inference resumption, invalid-command rejection, and PING/PONG. | Physical sensor-fault injection or power-loss behavior. |
+| `tests/validation-trials.csv` | 60 independent one-window validation trials (20/state): expected vs on-device predicted class, status, and accuracy. **58/60 (96.7%)**, macro-F1 0.967; two Rough over-calls retained. | Raw validation windows were not retained; cross-operator or parcel-mass generalization. |
+| `../ml/models/real/` and `../docs/DATA_MANIFEST.md` | Reviewed real-data model, anonymized feature table, split provenance, checksums, and held-out metrics. | Raw recordings themselves (Git-ignored) or cross-operator generalization. |
+| `logs/bringup-2026-12-07.txt` | RT-Spark boot at HSE/PLL 168 MHz, I²C scan (`0x10`, `0x1E`, `0x68`, `0x38`), ICM20608 `WHO_AM_I=0xAF`, AHT21/AP3216C readings, ST7789 init, task stacks, and zero sensor faults. | Board revision/marking, human display/button/buzzer checks, model performance, or target timing. |
 | `../docs/PWA_DEPLOYMENT.md` | Recorded web build, browser checks, and production release evidence. | Embedded offline inference or a live sensor link. |
 | `../ml/data/synthetic/activity4-synthetic-only.csv.manifest.json` and `../ml/models/synthetic/` | Reproducible generated-data parameters, synthetic provenance, extracted windows, split counts, model exports, and pipeline metrics. | Sensor readings, class validity, real-world model performance, or STM32 inference. |
 
@@ -28,14 +34,15 @@ The generated dataset and model export are accompanied by [`../docs/SYNTHETIC_ON
 
 New dated software checks should be added under `evidence/tests/` or `evidence/build/` and linked here. Record the exact command, revision, date, tool versions, exit status, and any warnings. Never replace a prior run in a way that removes its provenance.
 
-## Hardware evidence: pending
+## Hardware evidence: partial bring-up
 
-No RT-Spark board evidence is currently available. The following must remain pending until observed and recorded:
+The RT-Spark is connected over ST-Link/COM7 and the 2026-12-07 bring-up log is linked above. The board/LCD/LED-matrix photo is `hardware/rtspark-bringup-2026-12-07.jpg`. Still pending:
 
-- Exact board/revision, MCU marking, power/debug setup, authoritative schematic and pinout.
-- Installed sensor/UI modules and repeatable per-module diagnostics.
-- Board-generated labeled CSV, capture metadata, integrity checksums, and approved label protocol.
-- Held-out real-trial evaluation and error analysis.
-- On-target model output, at least 50 inference timing observations, sampling-to-response latency, runtime heap/stack, and continuous/fault/offline run logs.
+- Board revision/marking photos and the exact schematic revision (the photo shows the **RT-Spark 星火①号 / Spark-1** silkscreen).
+- Human audible buzzer and button-action checks; LCD rendering and the 19-LED matrix are visually confirmed.
+- RW007 Wi-Fi, ES8388 audio, RTC, external flash, and microSD/TF diagnostics or an instructor-approved exception.
+- Board-generated labeled CSV and capture metadata are recorded in `../docs/DATA_MANIFEST.md`; raw CSVs remain Git-ignored.
+- Held-out real-trial evaluation and error analysis are in `../ml/models/real/README.md`.
+- On-target model output, 50 inference timing observations, runtime heap/stack, the 900 s offline soak, restart/recovery, and the independent 20-per-state validation (58/60) are recorded. Live demonstration/video and final photos remain pending.
 
-Use the [board-arrival checklist](../docs/BOARD_ARRIVAL_CHECKLIST.md) to collect this evidence. Store participant-safe data only after privacy review; raw recordings remain ignored by Git by default.
+Use the [board-arrival checklist](../docs/BOARD_ARRIVAL_CHECKLIST.md) and [capture protocol](../ml/data/CAPTURE_PROTOCOL.md) to collect the missing evidence. Store participant-safe data only after privacy review; raw recordings remain ignored by Git by default.

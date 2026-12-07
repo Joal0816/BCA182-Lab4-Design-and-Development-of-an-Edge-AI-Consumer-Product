@@ -59,3 +59,13 @@ See [ML pipeline guide](ML_PIPELINE.md) for the CSV schema, capture protocol, pr
 The portable `firmware/src/features.c` implementation computes the same 24 population-statistics features as the Python pipeline. `firmware/src/inference.c` composes sample-window validation, feature extraction, and the model callback into a host-testable path. Host parity tests compare each C feature to the Python implementation on temporary synthetic fixtures. These modules are compiled into the MCU image but are not called by `InferenceTask`: no verified sensor backend, real-data model, or board execution is available. Their presence establishes software parity only, not target accuracy or runtime cost.
 
 Current clean compile after adding the portable feature/inference modules: `PLATFORMIO_CORE_DIR=/tmp/parcelsense-platformio pio run` — **PASS**, PlatformIO Core 6.2.0, `ststm32` 20.0.0, STM32CubeF4 1.28.3, ARM GCC 12.3.1; reports 9,976 bytes Flash and 25,640 bytes RAM. Full output: `../evidence/build/phase5-host-feature-pio-run.log`. The build retains the known CubeF4 unused-parameter and newlib syscall/RWX linker warnings recorded above. No upload or hardware test was performed.
+
+## Real-model build (2026-12-07)
+
+The final firmware includes the real-data tree (`firmware/src/parcel_model.c`), the proportional LCD fonts, the 24 KB capture buffer, and the five-task application.
+
+- `pio run`: **PASS**; PlatformIO reports **56,396 bytes Flash / 60,972 bytes RAM** (46.5 % of 128 KiB SRAM, link-time).
+- `pio run -t upload`: **PASS** over ST-Link; boot log reports HSE/PLL 168 MHz and all three I2C sensors ready.
+- Runtime minimum free heap: **12,280 bytes** of the 24 KiB FreeRTOS arena.
+- Task stack high-water values are printed by `DiagnosticTask` every 5 s; see `evidence/logs/bringup-2026-12-07.txt` and the timing/soak logs.
+- The real model adds a negligible code/data footprint; the capture buffer and LCD fonts dominate the static increase.
