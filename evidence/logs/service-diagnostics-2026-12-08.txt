@@ -1,0 +1,26 @@
+ParcelSense AI — service-mode diagnostics
+Date: 2026-12-08
+Board: RT-Spark Spark-1, STM32F407ZGT6, ST-Link VCP COM7
+Firmware build: 65,580 B Flash / 61,236 B RAM (PlatformIO link-time)
+Normal/Rough guard: 0.36639444 accel_norm_std
+Upload command: pio run -t upload
+Result: Verified OK
+
+Boot/service log (115200 8N1):
+sensors: aht10=1/1 ap3216c=1/1 icm20608=1/1 (found/ready)
+display: ST7789 240x240 ready
+ui: display=ready; buttons, LEDs, and buzzer active
+service: rw007=PRIOR es8388=READY rtc=READY flash=READY (id=EF/40/17) sd=NO CARD
+board: t=1751 valid=0x1F temp=30.4C hum=87.4% light=63.7lux ps=2 accel_mg=-172/-432/10518 gyro_mrad=-4/-7/-2
+infer: seq=0 us=7344 status=0 class=1 std_m=19 t=2749 last=2740
+ui: state=STABLE pkg=1 t=2751
+infer: seq=1 us=7364 status=0 class=1 std_m=19 t=4749 last=4740
+
+Interpretation:
+- ES8388 responds at soft-I2C2 address 0x10.
+- Internal STM32 RTC with LSE is initialized and readable.
+- W25Q64 external flash returns JEDEC ID EF/40/17; service page reports READY.
+- microSD slot reports NO CARD; SDIO init did not detect a card in this run.
+- RW007 is reported PRIOR: present per the prior verified project, with no lightweight health register in this firmware.
+- The handling classifier returns status=0 and STABLE at rest; `std_m=19` (0.019) is well below the deployed Normal/Rough guard of 0.36639444.
+- The Normal/Rough guard raises the deployed boundary from the raw tree's 0.26353 to 0.36639444 without retraining the tree.
