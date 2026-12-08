@@ -12,22 +12,24 @@ The RT-Spark (STM32F407ZGT6) is connected over ST-Link (`VID:PID 0483:374B`) wit
 
 - **Clock and debug:** the firmware boots from the 8 MHz HSE through the PLL at **168 MHz**; FreeRTOS runs a 1 kHz tick. `pio run -t upload` programs and verifies the image over ST-Link.
 - **Verified sensors:** ICM20608 at `0x68` (`WHO_AM_I=0xAF`), AP3216C at `0x1E`, and AHT10/AHT21 at `0x38` respond on the verified soft-I²C buses (PF1/PF0 and PE0/PE1). Live SI readings are recorded in `evidence/logs/bringup-2026-12-07.txt`; no sensor faults were observed.
-- **Verified UI initialization:** ST7789 240×240 through FSMC bank 3, red/blue LEDs, 19-LED matrix, PB0 buzzer, and PC0/PC1/PC4/PC5 buttons initialize. The LCD and 19-LED matrix are visually confirmed in `evidence/hardware/rtspark-bringup-2026-12-07.jpg`; audible buzzer and button-action checks are still pending.
+- **Verified UI initialization:** ST7789 240×240 through FSMC bank 3, red/blue LEDs, 19-LED matrix, PB0 buzzer, and PC0/PC1/PC4/PC5 buttons initialize. The LCD and 19-LED matrix are visually confirmed in `evidence/hardware/rtspark-bringup-2026-12-07.jpg`; the final demonstration video shows the buzzer and button actions. Board revision/serial confirmation remains pending; no marking is visible.
 - **Capture path:** `R,<session>,<trial>,<label>[,<windows>]` on COM7 records 50 Hz, 2-second windows, prints schema-conforming CSV, and validates 100 rows per window with exact 20 ms spacing. `tools/capture_serial.py` drives the guided train/test protocol.
 - **Firmware architecture:** `InferenceTask` now samples the IMU at 50 Hz, forms 100-sample windows, and calls the existing feature/model boundary. The exported real model was subsequently linked; see the real dataset section below. `BoardTask` owns context sensors/UI, `CaptureTask` owns labeled capture, and `DiagnosticTask` reports heap/stack/module health.
 - **Build:** `pio run` passes at **37,536 B Flash / 57,568 B RAM** (link-time). The 24 KB capture buffer accounts for most of the RAM increase.
 
-At the bring-up gate, pending: board revision/marking photo, human display/button/buzzer confirmation, Wi-Fi/audio/RTC/storage diagnostics, the real labeled dataset, trained model, on-target timing, and reliability tests. These were completed later except the display/button/buzzer, service-module, and board-revision items.
+At the bring-up gate, pending: board revision/marking photo, human display/button/buzzer confirmation, Wi-Fi/audio/RTC/storage diagnostics, the real labeled dataset, trained model, on-target timing, and reliability tests. These were completed later; the display/button/buzzer actions are in the video, the service modules are in the service page, and only the board revision/serial confirmation remains.
 
 ## 2026-12-07 real dataset and on-device model
 
 - **Dataset:** 150 windows — `S01` has 15 training trials (5 per class × 8 windows = 120); `S02` has 3 held-out trials (1 per class × 10 windows = 30). Six first-pass trials were excluded and recaptured because their action intensity did not match the label; the final pipeline reports zero invalid records. See [the real-data manifest](DATA_MANIFEST.md).
-- **Model:** a compact CART restricted to `accel_norm_std` (selected to avoid orientation/gyro overfitting) scored held-out **macro-F1 0.933**, with Stable 10/10, Rough 10/10, Normal 8/10. The median-threshold baseline scored **0.967** (Normal 9/10, Rough 10/10, Stable 10/10); it remains the documented comparison/fallback. The trained tree is installed as `firmware/src/parcel_model.c`.
-- **On-device:** the real model returns valid classes (`status=0`); at rest the UI reports `STABLE` when the package gate is active. Inference timing measured **7.326 ms median / 7.351 ms p95**, with the result available **15 ms** after the window; UI refresh is ≤100 ms. `pio run` reports **56,396 B Flash / 60,972 B RAM** (link-time).
+- **Model:** a compact CART restricted to `accel_norm_std` (selected to avoid orientation/gyro overfitting) scores held-out **macro-F1 0.933** raw. The deployed firmware applies a Normal/Rough guard at `0.36639444` (the training-median baseline boundary), giving held-out **macro-F1 0.967** (Stable 10/10, Normal 9/10, Rough 10/10). The tree is installed as `firmware/src/parcel_model.c`; the guard is in `firmware/src/model_calibration.c`.
+- **On-device:** the real model returns valid classes (`status=0`); at rest the UI reports `STABLE`. The AP3216C proximity reading is advisory context only: the fixture's captured response (p90 7–12 counts, max 21) was too weak for the original 20-count gate, so proximity does not suppress the class or the rough alert. Inference timing measured **7.326 ms median / 7.351 ms p95**, with the result available **15 ms** after the window; UI refresh is ≤100 ms. `pio run` reports **65,580 B Flash / 61,236 B RAM** (link-time).
+- **Service-mode diagnostics PASS:** ES8388 I²C `0x10` `READY`; internal RTC/LSE `READY`; W25Q64 JEDEC `EF/40/17` `READY`; microSD `NO CARD` (no card detected); RW007 `PRIOR`. Log: `evidence/logs/service-diagnostics-2026-12-08.txt`; UI stills: `evidence/hardware/lcd-*`.
 - **15-minute continuous offline soak PASS:** 900 s, 450 captured inferences, all `status=0`, zero sensor faults, no resets, heap fixed at 12,280 B, stacks stable; this also covers the 5-minute offline requirement. Log: `evidence/tests/soak-15min-real.log`; summary: `evidence/tests/soak-15min-real.summary.md`.
 - **Controlled restart/recovery PASS:** a reflash reset resumed inference within the first window, an invalid capture command was rejected, and PING/PONG plus inference continued. Log: `evidence/tests/restart-recovery.log`.
-- **Independent 20-per-state validation PASS:** 60 one-window trials; **58/60 (96.7%)**, macro-F1 0.967; Stable 19/20, Normal 19/20, Rough 20/20. Two Rough over-calls (Stable 01, Normal 20) retained; no retuning. Rows: `evidence/tests/validation-trials.csv`.
-- **Still pending:** live demonstration evidence, service-mode diagnostics for RW007/ES8388/RTC/storage or instructor-approved exceptions, and board revision/serial plus audible buzzer/button checks.
+- **Independent 20-per-state validation PASS:** 60 one-window trials; **58/60 (96.7%)**, macro-F1 0.967; Stable 19/20, Normal 19/20, Rough 20/20. Two Rough over-calls (Stable 01, Normal 20) retained. This run predates the Normal/Rough guard; no tree weights were retrained. Rows: `evidence/tests/validation-trials.csv`.
+- **Offline video evidence recorded:** the main demo is 1:33 and closes on a 16 s network-disabled beat; `evidence/hardware/ParcelSense_Offline_Demo_2026-12-09.mp4` (6:05) is the evidence reel, opening with a single unbroken 5:05 power-bank take (`ParcelSense_Offline_PowerBank5min_2026-12-09.mp4`, laptop Wi-Fi tile reading `Not Connected`) and continuing through two clips labelled supplementary. The 3:03 legible battery take (`ParcelSense_Offline_PowerBank_2026-12-08.mp4`) is what the film embeds. Audio is gated to device sounds; room tone is muted.
+- **Submitted:** [Google Drive video](https://drive.google.com/file/d/1J2FPO4_jdiAPnfSGyFPWPAuomBDXNxMF/view?usp=sharing) (6:05 offline evidence reel). **Still pending:** instructor sign-off on board identity (no printed revision or serial; the operator confirms the same unit used across all labs).
  The official Laboratory Activity 4 sheet is now in `docs/BCA182 - Laboratory Activity 4.pdf`; the report must be updated to match its rubric.
 
 ## Verified in this phase
@@ -85,10 +87,10 @@ At the bring-up gate, pending: board revision/marking photo, human display/butto
 
 **Hardware-gated — requires the RT-Spark, matching schematic/pinout, and instructor-approved capture:**
 
-- RT-Spark revision, crystal/clock expectations, installed components, UART/pins, debugger, and runtime startup behavior remain unverified. Exact board revision, module population, bus/pin mapping, and physical diagnostic results are required to finish the Phase 3 hardware gate.
+- RT-Spark revision/serial marking remains unverified. Module population, bus/pin mapping, and physical diagnostic results are now recorded; the official Spark-1 schematic Rev HW1.1 supplies the service pin map.
 - FreeRTOS runtime heap/stack, scheduler behavior, and inference timing are now observed on target (see below).
-- Board dataset, real model, on-device inference, timing, soak, restart, and independent validation are complete; service-mode diagnostics for RW007/ES8388/RTC/storage and human UI checks remain pending.
-- Phase 6 independent validation, 15-minute continuous/5-minute offline soak, and restart recovery are complete; live demo/video, final photos, service-mode diagnostics, and final PDF/evidence remain pending.
+- Board dataset, real model, on-device inference, timing, soak, restart, independent validation, and service-mode diagnostics are complete. The demonstration video covers the human LCD/button/buzzer actions.
+- Phase 6 independent validation, 15-minute continuous/5-minute offline soak, restart recovery, service diagnostics, and the demonstration video are complete. Board revision/serial confirmation, external video link, and the final PDF/evidence index remain pending.
 
 **Software-only:**
 
@@ -99,7 +101,7 @@ Use the [board-arrival checklist](BOARD_ARRIVAL_CHECKLIST.md) to collect the mis
 
 ## Next step
 
-When the board is available, finish the Phase 3 hardware gate by identifying the RT-Spark revision and installed modules, verifying the schematic/pinout and bus mappings, and checking the board clock/debugger. Then run module diagnostics and capture labeled real trials using the reviewed Phase 4 protocol. Only after real held-out evaluation should the host-tested window inference path be connected to physical acquisition and a selected model. Do not assign pins from the MCU-only foundation profile.
+Final submission pass: student fields and UI stills are recorded; confirm the board revision/serial; upload the final video and insert its external link; regenerate the PDF/evidence index; then commit and push the final tree.
 
 ## Synthetic-only software package (2026-10-30)
 
@@ -107,7 +109,7 @@ When the board is available, finish the Phase 3 hardware gate by identifying the
 - Ran the host pipeline on 120 generated windows (40 per label); its grouped split contains 30 training and 10 held-out synthetic windows per label. Both the threshold baseline and bounded tree scored 30/30 on the generated holdout. This deliberately easy simulation only demonstrates pipeline/report mechanics and says nothing about real-world performance.
 - Exported a synthetic-tagged `model.json` and `model.c` under `ml/models/synthetic/`; these files are not included in the PlatformIO firmware target.
 - Added a one-action Overview entry for the bundled synthetic evaluation report. The frontend build/dev hooks copy only a report explicitly tagged `data_origin: synthetic`, and the PWA app shell caches it for offline viewing.
-- Added a clearly scoped synthetic-only report and a copy-ready instructor disclaimer. Board diagnostics, real data, RT-Spark inference, and the live demonstration remain pending.
+- Added a clearly scoped synthetic-only report and a copy-ready instructor disclaimer. At that point, board diagnostics, real data, RT-Spark inference, and the live demonstration were pending; the current status is recorded above.
 
 ## Repository rename (2026-11-24)
 

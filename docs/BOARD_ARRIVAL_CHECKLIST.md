@@ -1,6 +1,6 @@
 # Board-arrival checklist
 
-Use this checklist only after the RT-Thread RT-Spark is physically available. The working copy currently has **no board evidence**. Do not mark a step complete from the STM32F407ZGT6 MCU profile or a successful cross-build alone. Keep dated evidence under `evidence/` and record the exact board revision and tool versions.
+**Superseded 2026-12-09.** This checklist was written before the board arrived. Every hardware gate below is now closed and cited in [PROGRESS.md](PROGRESS.md) and the [report](BCA182_Lab4_Report.md); the checkboxes are left unticked as the original plan, not as an open status. The one gate that stays open is instructor sign-off on the board`s identity (no printed revision).
 
 ## 1. Identify the hardware before powering or uploading
 
@@ -58,15 +58,15 @@ Use this checklist only after the RT-Thread RT-Spark is physically available. Th
 
 | Evidence | Current state | Record when available |
 |---|---|---|
-| Exact RT-Spark revision and installed modules | **PENDING — no board available** | Photos, markings, inventory entries, date |
-| Matching schematic/pinout and board support configuration | **PENDING — not locally verified** | Document revision/source and checked mappings |
-| Power, debugger, upload, and target boot | **PENDING — not tested** | Probe, procedure, image hash, logs |
-| Sensor/module diagnostics | **PENDING — no physical modules verified** | Per-module diagnostic report |
-| Board-generated labeled dataset | **PENDING — none captured** | Raw CSV checksums, session/trial metadata |
-| Real held-out baseline/model comparison | **PENDING — no real dataset/model** | Pipeline report and split provenance |
-| Target latency, heap, stack, and feedback | **PENDING — not measured** | At least 50 timings plus runtime diagnostics |
-| Independent trials, reliability, and submission evidence | **PENDING — not run** | Phase 6 evidence index |
+| Exact RT-Spark revision and installed modules | **DONE (with limitation)** — `RT-Spark 星火①号 / Spark-1`, operator confirms the same unit used across all labs; no printed revision | `evidence/hardware/rtspark-bringup-2026-12-07.jpg`, [inventory](HARDWARE_INVENTORY.md) |
+| Matching schematic/pinout and board support configuration | **DONE** — Spark-1 schematic Rev HW1.1; `ststm32@20.0.0`, `framework = stm32cube`, HSE 8 MHz | [BUILD.md](BUILD.md), `platformio.ini` |
+| Power, debugger, upload, and target boot | **DONE** — ST-Link VCP on COM7, 168 MHz, uploads and boots | [BUILD.md](BUILD.md), `evidence/logs/service-diagnostics-2026-12-08.txt` |
+| Sensor/module diagnostics | **DONE** — ES8388/RTC/W25Q64 `READY`, SD `NO CARD`, RW007 `PRIOR`; live sensor rows on the LCD | `evidence/logs/service-diagnostics-2026-12-08.txt`, `evidence/hardware/lcd-service-2026-12-08.jpg` |
+| Board-generated labeled dataset | **DONE** — 150 windows, 12 trials, 24 features, grouped split | [data manifest](DATA_MANIFEST.md) |
+| Real held-out baseline/model comparison | **DONE** — held-out macro-F1 0.933 raw tree, 0.967 deployed with guard | `ml/models/real/README.md` |
+| Target latency, heap, stack, and feedback | **DONE** — 7.326 ms median / 7.351 ms p95, 15 ms to result, heap 12,280 B fixed | `evidence/tests/inference-timing-real.log` |
+| Independent trials, reliability, and submission evidence | **DONE** — 58/60 validation, 900 s soak, restart recovery, 6:05 evidence reel | `evidence/tests/`, `evidence/README.md` |
 
 ## Current software-only preparation
 
-The local `ststm32`/STM32CubeF4 profile targets the STM32F407ZG MCU, not a verified RT-Spark board revision. The four FreeRTOS task skeletons remain sensor-independent; all module inventory entries remain unverified. `firmware/src/classifier.c` provides a host-testable, validated adapter for the pipeline's 24-feature C ABI, but it has no trained model and is not connected to `InferenceTask`. Do not upload or claim board operation until the relevant checklist evidence exists.
+The shipped firmware targets this board directly: five FreeRTOS tasks with measured high-water marks, board adapters for every fitted sensor, and the trained tree linked into `InferenceTask`. `firmware/src/classifier.c` now receives real windows and returns `status=0` predictions on target.

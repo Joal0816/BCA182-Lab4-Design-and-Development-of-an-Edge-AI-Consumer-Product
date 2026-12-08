@@ -64,7 +64,7 @@ Current clean compile after adding the portable feature/inference modules: `PLAT
 
 The final firmware includes the real-data tree (`firmware/src/parcel_model.c`), the proportional LCD fonts, the 24 KB capture buffer, and the five-task application.
 
-- `pio run`: **PASS**; PlatformIO reports **56,396 bytes Flash / 60,972 bytes RAM** (46.5 % of 128 KiB SRAM, link-time).
+- `pio run`: **PASS**; PlatformIO reports **65,580 bytes Flash / 61,236 bytes RAM** (46.7 % of 128 KiB SRAM, link-time).
 - `pio run -t upload`: **PASS** over ST-Link; boot log reports HSE/PLL 168 MHz and all three I2C sensors ready.
 - Runtime minimum free heap: **12,280 bytes** of the 24 KiB FreeRTOS arena.
 - Task stack high-water values are printed by `DiagnosticTask` every 5 s; see `evidence/logs/bringup-2026-12-07.txt` and the timing/soak logs.

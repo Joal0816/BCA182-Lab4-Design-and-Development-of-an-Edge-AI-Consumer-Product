@@ -1,6 +1,6 @@
 # ParcelSense AI — synthetic-only software report
 
-> **Scope:** This is a transparent, software-only simulation package prepared because the RT-Spark/STM32 board is unavailable. It is not evidence that the complete Laboratory Activity No. 4 has been performed or passed. The lab PDF requires a real board, board-collected data, inference on the STM32, and a live prototype demonstration. Obtain the instructor's approval before treating this as an alternative submission.
+> **Superseded 2026-12-09.** This was the pre-board fallback report. The submitted report is [BCA182_Lab4_Report.md](BCA182_Lab4_Report.md); it is kept only as a record of what the software-only pass covered. **Original scope:** a transparent, software-only simulation package prepared while the RT-Spark/STM32 board was unavailable. It is not evidence that the complete Laboratory Activity No. 4 has been performed or passed. The lab PDF requires a real board, board-collected data, inference on the STM32, and a live prototype demonstration. Obtain the instructor's approval before treating this as an alternative submission.
 
 **Student:** [Enter name]  
 **Subject/section:** [Enter section]  

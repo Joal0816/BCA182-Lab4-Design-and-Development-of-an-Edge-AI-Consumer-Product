@@ -44,7 +44,7 @@ The replacements use the same opaque trial IDs. The first-pass files are retaine
 
 ## Independent validation
 
-`evidence/tests/validation-trials.csv` contains 60 one-window trials (20 per class) from session `V01`, captured after the model was installed and not used for training or tuning. It stores expected/predicted UI classes and model status, not raw sample rows. Accuracy **58/60 (96.7%)**, macro-F1 **0.967**; Stable 19/20, Normal 19/20, Rough 20/20. The two errors (Stable 01 and Normal 20) were over-called Rough and were retained.
+`evidence/tests/validation-trials.csv` contains 60 one-window trials (20 per class) from session `V01`, captured after the model was installed and not used for training or tuning. It stores expected/predicted UI classes and model status, not raw sample rows. Accuracy **58/60 (96.7%)**, macro-F1 **0.967**; Stable 19/20, Normal 19/20, Rough 20/20. The two errors (Stable 01 and Normal 20) were over-called Rough and were retained. This validation was recorded before the deployed Normal/Rough guard; the 0.564 Normal trial remains above the guard. The guard changes no tree weights; it sets the deployed Normal/Rough boundary to the training-median baseline `0.36639444`.
 
 ## Integrity
 
@@ -53,7 +53,7 @@ The replacements use the same opaque trial IDs. The first-pass files are retaine
 fe610d0ab70bd1dc53ca2af1415443713e350c0921dcf090cb2693a445ec1dfd  S02.csv
 c19917eb5bf239bdd47660427061a1c403487c87e8513d2b64cfec7e1a34a12d  all.csv
 9cfe4bc568a8bc628d56fccfe96d8de4b27856530881c650313bf08cb4796add  ml/models/real/model.c
-9d05825ff52d8b93f3397c949e78876c08902123f731ff1b7f83b6311eb31a13  ml/models/real/model.json
+6c0963eb7ff12008c22dda983a2ed3d657b7e49c688ef6b5503e45fcdcf67194  ml/models/real/model.json
 a10aaa8536d338028d8c83b7660b034489c90435de2e0c351ce0cc02555cee2e  evidence/tests/validation-trials.csv
 ```
 

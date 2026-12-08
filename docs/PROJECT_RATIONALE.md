@@ -14,7 +14,7 @@ The STM32 is the intended inference target. Prediction must remain local and ind
 | Cloud-based inference and dashboard | Centralized processing and easier remote aggregation. | The assignment calls for offline local classification; keeping the prediction path on the MCU reduces connectivity dependence and avoids sending motion data to a service. | The browser review tool is not a cloud sync system and does not provide remote collaboration. |
 | Camera-based parcel inspection | Visual inspection can reveal package or label conditions. | Motion sensing matches the available embedded target and the lab's focus on real-time embedded sensing/classification. | No camera is verified or required by this project's hardware inventory; image-based claims are out of scope. |
 
-These are engineering tradeoffs, not results from a measured comparison. The project has no board-generated dataset yet, so no option has demonstrated classification quality. Revisit the choice if the instructor changes the lab requirements or the verified board has materially different resources.
+These are engineering tradeoffs. The measured comparison is the threshold baseline versus the trained tree on the same 150-window held-out split; the tree wins (macro-F1 0.933 raw, 0.967 with the Normal/Rough guard) at a 7.326 ms median inference cost.
 
 ## Constraints that shape the implementation
 

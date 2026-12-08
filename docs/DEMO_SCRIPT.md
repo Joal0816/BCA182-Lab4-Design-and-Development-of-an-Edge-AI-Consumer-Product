@@ -1,107 +1,94 @@
-# Live product demonstration script
+# Live demonstration — board + local dashboard
 
-**Product:** ParcelSense AI — offline, on-device package-handling monitor  
-**Hardware:** RT-Thread RT-Spark (Spark-1), STM32F407ZGT6, ST-Link VCP on `COM7`  
-**Firmware:** current working tree with the installed real tree; see `firmware/src/parcel_model.c`  
-**Demo length:** about 3 minutes (4 minutes maximum)  
-**Evidence already recorded:** 150-window real dataset; held-out macro-F1 0.933; independent 20-per-state validation **58/60 (96.7%)**, macro-F1 **0.967**; 50 timing samples; 15-minute offline soak; restart/recovery. See the [report](BCA182_Lab4_Report.pdf) and [validation rows](../evidence/tests/validation-trials.csv).
+**Product:** ParcelSense AI, offline on-device package-handling monitor  
+**Hardware:** RT-Thread RT-Spark (STM32F407ZGT6), ST-Link VCP on `COM7`  
+**Dashboard:** local Field Desk at `http://127.0.0.1:5173` (or the port printed by Vite)  
+**Length:** about 4 minutes  
+**Recorded evidence:** validation **58/60 (96.7%)**, macro-F1 **0.967**; held-out macro-F1 0.933; 50 timing samples; 15-minute offline soak; restart/recovery.
+
+The dashboard is a **review companion**. It imports a board CSV and shows traces, labels, and the held-out model report. It does **not** connect live to the board or run the classifier; the LCD and on-device model are the product.
+
+> **Recorded instead (2026-12-09).** The submitted video is board-only and the dashboard segment was dropped. Artifacts: `evidence/hardware/ParcelSense_Lab4_Final.mp4` (1:33, closing on a 16 s network-disabled beat), the 6:05 evidence reel `ParcelSense_Offline_Demo_2026-12-09.mp4` (single unbroken 5:05 power-bank take, then two clips labelled supplementary), the 5:05 take itself `ParcelSense_Offline_PowerBank5min_2026-12-09.mp4`, and the 3:03 legible take embedded in the film. Audio is gated to device sounds; room tone is muted. The rest of this file is the re-shoot plan, and its shot list matches what was recorded apart from the dashboard segment.
 
 ## Before recording
 
-1. **Power and link.** Connect the RT-Spark over ST-Link. Open a serial monitor at 115200 baud on `COM7`:
+1. **Board.** Connect the RT-Spark over ST-Link. At rest, confirm the LCD shows `STABLE`. The `PKG` row is advisory context and may read `NEAR` or `NONE`; it does not gate the classifier. If the state is `UNAVAILABLE`, wait one 2-second window.
+2. **Buzzer.** If the footer says `K1 UNMUTE`, press **KEY1**. Press **WKUP** once to confirm the beep.
+3. **Dashboard.** Start the local app:
 
    ```sh
-   pio device monitor --port COM7 -b 115200
+   cd frontend
+   npm run dev:local
    ```
 
-   Reflash only if the installed firmware is not current:
+   Open the loopback URL it prints (normally `http://127.0.0.1:5173`). Keep the terminal running. If Python or the local API is unavailable, run `npm run dev` from `frontend/` instead; CSV/report review still works, but **Send reviewed copy** is disabled.
+4. **Real CSV.** Have a board-generated capture available, normally:
 
-   ```sh
-   pio run -t upload
+   ```text
+   ml/data/raw/all.csv
    ```
 
-2. **Confirm live inference.** At rest, the serial log should contain `infer: ... status=0 class=1` and `ui: state=STABLE pkg=1`. If it says `NO PACKAGE`, move the package fixture closer to the AP3216C; the package gate is provisional.
-3. **Unmute.** If the status footer says `K1 UNMUTE`, press **KEY1** once. Press **WKUP** to confirm the test beep.
-4. **Set the fixture.** Place the package or parcel-like fixture where it triggers `PKG NEAR` but remains stable on the desk. Keep the USB cable slack.
-5. **Camera.** Record landscape with the LCD readable. Use an external microphone near the buzzer if possible. Do not show faces, personal messages, or unrelated files.
-6. **Safety.** Use only instructor-approved handling intensity. Never drop, throw, or strike the board.
+   `S01.csv` or `S02.csv` also work. These are raw, Git-ignored captures from the verified board. Do not use the synthetic fixture for this segment.
+5. **Model report.** Have `ml/models/real/model.json` ready for the dashboard’s evaluation review.
+6. **Camera.** Record landscape. Use an external microphone near the buzzer if possible. Avoid faces, personal files, and unrelated notifications.
+7. **Safety.** No drops, throws, or strikes. Use the same intensities as the validation sessions.
 
 ## Shot list
 
-| Time | Shot | Action | Expected |
+| Time | Segment | Action | Expected |
 |---|---|---|---|
-| 0:00–0:20 | Wide | Show the board, package fixture, and USB link. Say: “ParcelSense AI classifies package handling locally; no network is used by the prediction path.” | Board running; LCD readable |
-| 0:20–0:45 | Boot/status | Reset the board (or show the running splash/status). Switch to the status page with **KEY2** if needed. | `PARCELSENSE` splash; `STABLE` or `NO PACKAGE`; `PKG NEAR`; temperature/humidity/light |
-| 0:45–1:10 | Diagnostics/controls | Press **KEY2** to open **DIAGNOSTICS**, then again for **CONTROLS**. Press **WKUP** for the test beep; press **KEY1** to mute and again to unmute. | ICM20608, AP3216C, AHT21, DISPLAY, LEDS, BUZZER, BUTTONS all `READY`; controls page says `LOCAL INFERENCE - NO NETWORK` |
-| 1:10–1:30 | Stable | Return to the status page. Leave the fixture completely still for at least one 2-second window. | LCD `STABLE`; green LED matrix; serial `class=1`; no rough alert |
-| 1:30–1:55 | Normal | Perform a **slow, small lift/tilt** for about 2 seconds. Keep the cable slack. | LCD `NORMAL`; yellow matrix; serial `class=2`; no rough alert |
-| 1:55–2:20 | Rough | Perform a **firm, safe shake/tilt** for about 2 seconds. Do not drop the board. | LCD `ROUGH`; red matrix; serial `class=3`; rough-alert beep; press **KEY1** to mute afterward if desired |
-| 2:20–2:40 | Evidence | Show the validation CSV or report page. State: “Independent validation: 58/60, macro-F1 0.967 — Stable 19/20, Normal 19/20, Rough 20/20. Both errors were over-called Rough; nothing was retuned.” | Numbers visible and matching the committed evidence |
-| 2:40–3:00 | Close | State the limitations: one board/operator, provisional package gate, two validation errors, and fitted service modules still pending. The product is an educational prototype, not a damage or safety guarantee. | Honest close; no unsupported claims |
+| 0:00–0:20 | Intro | Show the board, package fixture, and LCD. Say: “The prediction path is local; no network is used.” | Running board |
+| 0:20–0:45 | Status | Show the status page. Point out `PKG` context (`NEAR` or `NONE`), temperature/humidity/light, and the `STABLE` state. | Green LEDs; `STABLE` |
+| 0:45–1:10 | Diagnostics/controls/service | Press **KEY2** to `DIAGNOSTICS`, again to `CONTROLS`, again to `SERVICE`. Press **WKUP** for the beep; press **KEY1** to mute/unmute. Press **KEY2** back to status. | Product modules `READY`; controls page says `LOCAL INFERENCE - NO NETWORK`; service inventory shows ES8388/RTC/flash `READY`, SD `NO CARD`, RW007 `PRIOR` |
+| 1:10–1:30 | Stable | Leave the fixture completely still for one 2-second window. | `STABLE`, green matrix |
+| 1:30–1:55 | Normal | Slow, small lift/tilt for about 2 seconds. No shake. | `NORMAL`, yellow matrix |
+| 1:55–2:20 | Rough | Firm safe shake/tilt for about 2 seconds. No drops. | `ROUGH`, red matrix, buzzer; press **KEY1** to mute afterward |
+| 2:20–3:20 | Local dashboard | Open `Data sessions` → **STM32 capture** → import `ml/data/raw/all.csv`; confirm the board-capture declaration; save; open the session. Then load `ml/models/real/model.json` in **Evaluation review**. | Trace, label counts, validation notes, held-out metrics |
+| 3:20–3:40 | Evidence/close | Show the validation result: **58/60**, Stable 19/20, Normal 19/20, Rough 20/20. State the two Rough over-calls were retained and no retuning was done. | Numbers match the report/CSV |
 
-## Exact class actions
+## Dashboard steps
 
-### Stable
+1. Open the local URL.
+2. Go to **Data sessions**.
+3. Select **STM32 capture**.
+4. Import or drop `ml/data/raw/all.csv` (or `S01.csv` / `S02.csv`).
+5. Read the review summary. Confirm the declaration that the file was recorded on the STM32; the app will mark it **STM32 declared · unverified**.
+6. Select **Save reviewed import**, then open the saved session.
+7. Show the acceleration trace, label counts, validation notes, and row preview. Say explicitly: **the labels come from the CSV; the dashboard does not make the predictions.**
+8. Open **Evaluation review**, load `ml/models/real/model.json`, and show the held-out confusion/macro-F1 and real-board provenance.
+9. Optional: if the local API is running, select **Send reviewed copy** and show the local SQLite copy under **Settings & privacy**. This is a local copy, not a live board feed.
+10. Do not claim the dashboard is connected to the board. Its **Device status** intentionally says the live link is unverified.
 
-- Do not touch the board or fixture during the window.
-- Wait for a full 2-second window; the LCD updates about every 500 ms.
-- If the LCD briefly shows `NORMAL` while the fixture settles, wait for the next window rather than tapping the board.
+## If `all.csv` is unavailable
 
-### Normal Handling
+Capture three short demo trials first, then import the resulting file:
 
-- Use the same intensity as the successful practice: a slow, small lift and tilt, no shaking.
-- Hold the motion for the full 2-second recording window.
-- The LCD should show `NORMAL` with the yellow matrix. It may fall back to `STABLE` after the next still window; capture the transition while it is visible.
-
-### Rough Handling
-
-- Use the firm safe motion that produced `ROUGH` in practice; no drops, throws, or strikes.
-- The LCD should show `ROUGH` with the red matrix, and the buzzer should alert.
-- Press **KEY1** to mute the alert if needed. **KEY0** acknowledges on the serial console; it does not change the model output.
-
-## Serial cues
-
-The model class values are:
-
-| Value | Class |
-|---:|---|
-| 1 | Stable |
-| 2 | Normal Handling |
-| 3 | Rough Handling |
-| 0 | Unavailable / invalid window |
-
-Useful lines:
-
-```text
-infer: seq=... us=... status=0 class=1 ...
-ui: state=STABLE pkg=1 ...
+```sh
+python tools/capture_serial.py --protocol single --session DEMO --trial DEMO_STABLE_01 --label Stable --windows 1 --output ml/data/raw/DEMO.csv --no-prompt
+python tools/capture_serial.py --protocol single --session DEMO --trial DEMO_NORMAL_01 --label Normal\ Handling --windows 1 --output ml/data/raw/DEMO.csv --no-prompt
+python tools/capture_serial.py --protocol single --session DEMO --trial DEMO_ROUGH_01 --label Rough\ Handling --windows 1 --output ml/data/raw/DEMO.csv --no-prompt
 ```
 
-`status=0` means a valid model result. `pkg=1` means the package gate is active. If `status` is non-zero or the class is `0`, wait for the next window or reset the board; do not present the result as a class.
+Follow the LCD for each action. Import `DEMO.csv` into the dashboard. This is a demo capture, not new training or validation evidence.
 
 ## If a class misses
 
-- **Stable reads Normal/Rough:** wait one more window; confirm the fixture and cable are not moving. Do not tap the board.
-- **Normal reads Stable:** increase the lift/tilt slightly and slow it down; the motion must be visible for the full window.
-- **Normal reads Rough:** reduce the intensity; use a smaller, slower tilt without shaking.
-- **Rough reads Normal:** increase to the firm practice intensity; keep the motion safe.
+- **Stable reads Normal/Rough:** wait one more window; confirm the fixture and cable are still.
+- **Normal reads Stable:** use a slightly larger, slower lift/tilt.
+- **Normal reads Rough:** reduce the intensity; no shake.
+- **Rough reads Normal:** use the firm practice intensity.
 - **No package:** reposition the fixture; the AP3216C gate is provisional.
-- **Unavailable:** reset and confirm boot/self-test; do not continue with a stale label.
+- **Unavailable:** reset and confirm boot/self-test; do not present a stale label.
 
-Repeat a missed trial honestly. The recorded validation already includes two Rough over-calls; the demo does not need to hide them.
+Repeat honestly; the recorded validation already includes two errors.
 
-## Optional desktop review (not the embedded demo)
+## Close
 
-The Field Desk PWA is optional and is not part of the hardware demonstration. If it is shown, use the bundled synthetic sample or an approved capture file, identify its provenance, and do not present synthetic data as board evidence. The embedded prediction path is independent of the PWA.
+State the limitations: one board/operator, advisory package proximity, two validation errors, and service-mode results for ES8388/RTC/flash `READY`, microSD `NO CARD`, and RW007 `PRIOR`. The product is an educational prototype, not a damage or safety guarantee.
 
 ## After recording
 
-1. Save the video with a date and the firmware commit. Keep it outside the repository unless the submission explicitly requires a committed copy.
-2. Take final photos: board revision/silkscreen, LCD in each state, diagnostics page, and the complete setup.
+1. Save the video outside the repository unless a committed copy is explicitly required.
+2. Take final photos: board revision, LCD in each state, diagnostics page, and the full setup.
 3. Fill the student/section/date fields in the report and regenerate the PDF.
-4. Add the video/photo locations to the submission notes; do not commit personal data or raw captures.
-5. Commit and push only after the final evidence is reviewed.
-
-## Stop
-
-Stop the serial monitor with **Ctrl+C**. Leave the board powered only as needed. Do not erase the firmware or delete the captured evidence after the demo.
+4. Stop both local services with **Ctrl+C**; leave the firmware and raw captures intact.

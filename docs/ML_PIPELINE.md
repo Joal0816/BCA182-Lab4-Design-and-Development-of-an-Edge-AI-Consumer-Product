@@ -41,7 +41,7 @@ At 50 Hz, 100 samples represent a nominal 2-second window; verify the actual sam
 
 ## Evidence boundary
 
-Automated fixtures are generated temporarily by `tests/ml/test_pipeline.py` and are named synthetic smoke tests. They only verify parser/windowing, group split, training mechanics, report generation, Python/C model-export parity, and Python/C feature parity. They do not establish real-world class separability, accuracy, safe thresholds, hardware sampling, latency, or embedded resource use. With no STM32 board or board-generated data, the Phase 4 real-data gate is open and all performance claims remain **PENDING**. The C feature/inference modules are software integration seams; no trained model is linked to the firmware task.
+Automated fixtures are generated temporarily by `tests/ml/test_pipeline.py` and are named synthetic smoke tests. They only verify parser/windowing, group split, training mechanics, report generation, Python/C model-export parity, and Python/C feature parity. They do not establish real-world class separability, accuracy, safe thresholds, hardware sampling, latency, or embedded resource use. The real-data gate is closed: 150 board-generated windows were collected and the exported tree is linked into `InferenceTask` (see [data manifest](DATA_MANIFEST.md) and `ml/models/real/README.md`). The synthetic fixtures still establish nothing about real-world separability.
 
 ## Real board dataset and deployed model
 

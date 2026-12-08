@@ -1,6 +1,6 @@
 # Planned architecture
 
-The system is organized as **Sense → Process → Infer → Act → Record**. The board now runs the verified ICM20608/AP3216C/AHT21 drivers, ST7789/LED/buzzer/button UI, 50 Hz acquisition, the real-data tree, and local feedback. Service-mode diagnostics for the remaining fitted modules (RW007, ES8388, RTC, storage) and independent 20-per-state/soak evidence remain pending.
+The system is organized as **Sense → Process → Infer → Act → Record**. The board now runs the verified ICM20608/AP3216C/AHT21 drivers, ST7789/LED/buzzer/button UI, 50 Hz acquisition, the real-data tree, local feedback, and a service-mode inventory for ES8388, internal RTC, W25Q64 flash, microSD, and RW007 (prior-project status).
 
 1. **Sense:** Acquire timestamped motion readings from the verified onboard IMU and optional verified context sensors. Attach units and validity/error status. Never assume a sensor, bus, or pin before inspection.
 2. **Process:** Validate samples, handle missing/invalid values, form fixed-duration windows, and apply the same documented features and scaling used during model training.
@@ -22,13 +22,13 @@ The GCC `ARM_CM4F` port owns SVC, PendSV, and SysTick. SysTick is the 1 kHz Free
 
 Board capture produces trial/session-identified labeled records. Preprocessing splits data by trial/session to reduce leakage, compares a simple threshold baseline with compact candidates, and exports fixed preprocessing parameters with the chosen model. Host parity checks support model integration; final performance claims require held-out real board trials. Generated synthetic data is limited to clearly labeled software test/demo workflows and must never support real performance claims.
 
-The optional Field Desk development API can generate a clearly synthetic CSV fixture and store user-selected reviewed copies locally for software integration work. It is not a board transport or part of the embedded prediction path; real sensor data, hardware connectivity, and classifier performance remain unverified.
+The optional Field Desk development API can generate a clearly synthetic CSV fixture and store user-selected reviewed copies locally for software integration work. It is not a board transport or part of the embedded prediction path; sensor capture, connectivity, and classifier performance are covered by the recorded bring-up and validation evidence, not by this optional API.
 
 ## Phase 3 interface boundary
 
 `firmware/include/hardware/sensors.h` defines typed ICM20608, AP3216C, and AHT10 interfaces and samples. Timestamps are caller-supplied monotonic milliseconds; motion units are m/s² and rad/s, ambient light is lux, proximity is reported as device counts, and humidity is percent. Read wrappers clear outputs before calling an adapter, propagate transport errors, and reject invalid or non-finite readings. `board_sensors.c` now supplies the Spark-1 adapters over soft I²C2/soft I²C3 with separate bus mutexes; `soft_i2c.c` performs the physical transactions.
 
-`hardware/ui.h` defines display, indicator, buzzer, and button callbacks. A future adapter maps `UiClassification` to the model's handling state; this phase does not perform that mapping or drive an output. `module_diagnostics.h` keeps an explicit presence state separate from diagnostic health. Its initial inventory remains UNVERIFIED. The scheduler's diagnostic task records that state without probing hardware; later board setup must establish presence from evidence before a probe callback can run. Candidate probe failures are surfaced as faults and counters. The registry is single-writer state owned by `DiagnosticTask` after scheduler start; other task consumers need a serialized snapshot. A present module without a registered probe explicitly reports NOT_PROBED / NOT_INITIALIZED. Host fixtures live under `tests/support/` and are excluded from PlatformIO firmware compilation.
+`hardware/ui.h` defines display, indicator, buzzer, and button callbacks. A future adapter maps `UiClassification` to the model's handling state; this phase does not perform that mapping or drive an output. `module_diagnostics.h` keeps an explicit presence state separate from diagnostic health. The registry now reflects the 2026-12-08 service probes (ES8388/RTC/W25Q64 `READY`, microSD `NO CARD`, RW007 `PRIOR`). The scheduler's diagnostic task records that state without probing hardware. Candidate probe failures are surfaced as faults and counters. The registry is single-writer state owned by `DiagnosticTask` after scheduler start; other task consumers need a serialized snapshot. A present module without a registered probe explicitly reports NOT_PROBED / NOT_INITIALIZED. Host fixtures live under `tests/support/` and are excluded from PlatformIO firmware compilation.
 
 AP3216C ambient-light readings are a secondary context modality only. Their usefulness to handling classification must be demonstrated with labeled trials and a baseline comparison before inclusion in a model.
 
@@ -36,7 +36,7 @@ AP3216C ambient-light readings are a secondary context modality only. Their usef
 
 `ml/scripts/pipeline.py` is an offline host tool that consumes the documented CSV schema. Invalid required samples become segment breaks; complete windows are featurized with 24 motion features. Training and held-out sets are grouped by `(session_id, trial_id)` so windows from one trial cannot leak across the split. A simple acceleration-norm-variability threshold is compared with a bounded depth-3 CART tree. The held-out report includes confusion matrix, per-class precision/recall/F1, and macro-F1. The compact tree is emitted as C with a fixed feature order recorded in JSON. No generated model is integrated into firmware in Phase 4.
 
-Host smoke tests use temporary synthetic fixtures solely to check mechanics and C/Python parity. They are not evidence of sensor behavior or classification quality. Real board capture, performance results, label thresholds, and context-modality usefulness remain pending.
+Host smoke tests use temporary synthetic fixtures solely to check mechanics and C/Python parity. They are not evidence of sensor behavior or classification quality. Real board capture, held-out results, and label thresholds are recorded separately; AP3216C context remains advisory because its proximity response was too weak to gate the classifier.
 
 ## Host-testable feature and inference boundary
 
@@ -46,10 +46,10 @@ Host smoke tests use temporary synthetic fixtures solely to check mechanics and 
 
 ## Constraints and limitations
 
-- The board is physically verified as an **RT-Spark 星火①号 (Spark-1)** with STM32F407ZGT6; the exact revision/serial marking and authoritative schematic revision are still unconfirmed.
+- The board is physically verified as an **RT-Spark 星火①号 (Spark-1)** with STM32F407ZGT6; the official Spark-1 schematic `SCH_Spark-1_V1_0.pdf` Rev HW1.1 supplies the service-module pin map. No revision/serial marking is visible on the board.
 - STM32F407ZG local linker evidence describes 1 MiB Flash, 128 KiB main SRAM, and 64 KiB CCM RAM. The PlatformIO SRAM limit is 128 KiB; this project leaves CCM unused. These capacities do not establish free application memory.
 - The board runs at 168 MHz from the 8 MHz HSE; the MCU profile and linker script are locally validated by build/upload/boot evidence. No authoritative RT-Spark BSP manifest is used.
-- Live motion/context readings, 50 Hz capture, inference timing, heap, and stack high-water marks are measured on target; real-data classification accuracy, class thresholds, and the 15-minute/offline/fault tests remain pending.
-- RW007 Wi-Fi, ES8388 audio, RTC, external flash, and microSD/TF are present per the board/prior project but are not yet integrated into this firmware's service mode.
+- Live motion/context readings, 50 Hz capture, inference timing, heap, and stack high-water marks are measured on target; real-data classification accuracy, class thresholds, 15-minute/offline/fault tests, and service module probes are recorded.
+- Service mode reports RW007 `PRIOR` (present per prior project), ES8388 `READY` (I²C 0x10), internal RTC `READY` (LSE), W25Q64 `READY` (JEDEC EF/40/17), and microSD `NO CARD` (no card detected).
 - Classification quality depends on safe, repeatable labeling and independent trials across realistic parcel masses, orientations, operators, and sessions.
 - Offline prediction does not itself establish safety, tamper detection, or suitability for every parcel type.
