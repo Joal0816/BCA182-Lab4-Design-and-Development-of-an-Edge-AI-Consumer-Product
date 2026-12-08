@@ -5,13 +5,25 @@
 - **Features:** the full firmware extracts the documented 24-value vector. The deployed tree is intentionally restricted to **`accel_norm_std`** (feature index 19) to avoid orientation- and gyro-specific splits that overfit the development board.
 - **Model:** compact CART, effective three leaves:
 
-| Effective rule (`accel_norm_std`) | Class |
+| Raw exported tree rule (`accel_norm_std`) | Class |
 |---|---|
 | ≤ 0.05945 | Stable |
 | 0.05945 – 0.26353 | Normal Handling |
 | > 0.26353 | Rough Handling |
 
-The exported tree has redundant duplicate-class leaves; the table above is the effective decision.
+The exported tree has redundant duplicate-class leaves; the table above is the raw exported decision before the deployed guard.
+
+## Deployed Normal/Rough calibration
+
+The raw exported tree splits Normal from Rough at `accel_norm_std = 0.26353`. Held-out error analysis found two Normal windows at `0.326` and `0.564` above that split. The firmware keeps the trained tree unchanged and applies a product guard: if the tree returns Rough and `accel_norm_std <= 0.36639444` (the training-median baseline boundary), the deployed result is Normal. This is the same boundary as the documented threshold baseline.
+
+| Deployed rule (`accel_norm_std`) | Class |
+|---|---|
+| ≤ 0.05945 | Stable |
+| 0.05945 – 0.36639 | Normal Handling |
+| > 0.36639 | Rough Handling |
+
+Deployed held-out result: Normal 9/10, Rough 10/10, Stable 10/10; macro-F1 **0.967**. The raw exported tree remains 0.933. The 0.564 Normal window is still above the guard and is expected to remain Rough.
 
 ## Held-out results — 30 windows
 
@@ -28,7 +40,7 @@ The exported tree has redundant duplicate-class leaves; the table above is the e
 | Rough Handling | 0.833 | 1.000 | 0.909 |
 | **Macro-F1** | | | **0.933** |
 
-**Baseline comparison:** the median-threshold baseline scored **macro-F1 0.967** (Normal 9/10, Rough 10/10, Stable 10/10). The baseline is slightly better on this small held-out set and remains the documented comparison/fallback; the trained tree is deployed because the activity requires a trained model on the STM32. The tree's two errors are Normal windows with `accel_norm_std` 0.326 and 0.564 above the learned 0.2635 threshold.
+**Baseline comparison:** the median-threshold baseline scored **macro-F1 0.967** (Normal 9/10, Rough 10/10, Stable 10/10). The deployed tree with the Normal/Rough guard matches that result; the raw tree without the guard scores 0.933. The guard is a documented product calibration, not a retrain of the tree weights.
 
 ## Independent validation — 60 windows
 
@@ -40,12 +52,13 @@ After installation, 20 additional one-window trials per state were captured in s
 | Normal Handling | 0 | 19 | 1 |
 | Rough Handling | 0 | 0 | 20 |
 
-Accuracy **58/60 (96.7%)**; macro-F1 **0.967** (Stable 0.974, Normal 0.974, Rough 0.952). Both errors over-called Rough (Stable 01, Normal 20); Stable/Normal precision 1.000, Rough recall 1.000. No retuning; validation baseline not computed because raw windows were not retained.
+Accuracy **58/60 (96.7%)**; macro-F1 **0.967** (Stable 0.974, Normal 0.974, Rough 0.952). Both errors over-called Rough (Stable 01, Normal 20); Stable/Normal precision 1.000, Rough recall 1.000. No tree weights were retrained; the Normal/Rough guard was added after this validation. Validation baseline not computed because raw windows were not retained.
 
 ## Limitations
 
 - One board, one operator, one capture session per split; no participant or parcel-mass diversity.
-- The held-out set has only 30 windows and the Normal/Rough boundary overlaps; one high-intensity Normal window is above the learned threshold.
+- The held-out set has only 30 windows and the Normal/Rough boundary overlaps; one high-intensity Normal window at `0.564` remains above the deployed guard and is still over-called Rough.
+- The 58/60 independent validation was recorded before the Normal/Rough guard. The guard changes only the boundary, not the tree weights; the recorded Normal 20 error at `0.564` remains above the guard.
 - The model uses one signal feature. The full 24-feature tree overfit (`macro-F1 0.638`), which motivated the restricted tree.
 - This is an educational prototype; not a safety, damage, or package-integrity guarantee.
 

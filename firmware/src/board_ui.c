@@ -71,7 +71,7 @@ static void read_button(Button *button, uint32_t now, uint8_t index)
             printf("ui: key1 mute=%u\r\n", muted ? 1U : 0U);
             break;
         case 2:
-            page = (uint8_t)((page + 1U) % 3U);
+            page = (uint8_t)((page + 1U) % 4U);
             page_dirty = true;
             printf("ui: key2 page=%u\r\n", (unsigned)page);
             break;
@@ -135,7 +135,7 @@ void board_ui_step(const BoardSensorSnapshot *snapshot,
 
     const bool rough = state_is(state_text, state_valid, "ROUGH") ||
                        state_is(state_text, state_valid, "ROUGH HANDLING");
-    if (rough && package_present && !muted && beep_until == 0U &&
+    if (rough && !muted && beep_until == 0U &&
         (now - last_alert_tick) >= 2000U) {
         last_alert_tick = now;
         beep_until = now + 200U;

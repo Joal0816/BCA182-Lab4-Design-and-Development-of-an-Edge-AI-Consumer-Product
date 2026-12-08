@@ -1,4 +1,4 @@
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { createServer } from "node:net";
 import { setTimeout as delay } from "node:timers/promises";
 import { existsSync } from "node:fs";
@@ -65,6 +65,16 @@ function start(command, args, options) {
   return child;
 }
 
+function resolvePython() {
+  if (process.env.PYTHON) return process.env.PYTHON;
+  const candidates = process.platform === "win32" ? ["python", "python3"] : ["python3", "python"];
+  for (const candidate of candidates) {
+    const probe = spawnSync(candidate, ["--version"], { stdio: "ignore" });
+    if (probe.status === 0) return candidate;
+  }
+  throw new Error("Python 3 is required for the local API; set PYTHON or install python3/python.");
+}
+
 let stopping = false;
 let shutdownPromise;
 function shutdown(code = 0) {
@@ -91,7 +101,7 @@ try {
   const apiTarget = `http://127.0.0.1:${backendPort}`;
   const appOrigin = `http://127.0.0.1:${frontendPort}`;
 
-  const python = process.env.PYTHON ?? "python3";
+  const python = resolvePython();
   start(python, ["backend/server.py", "--port", String(backendPort)], {
     cwd: repoDir,
     env: { ...process.env, PARCELSENSE_DEV_ORIGIN: appOrigin },

@@ -10,5 +10,10 @@ ParcelStatus parcelsense_infer_window(const MotionSample *samples,
                                       size_t sample_count,
                                       ParcelModelPredictFn predict,
                                       UiClassification *classification);
+ParcelStatus parcelsense_infer_window_features(const MotionSample *samples,
+                                               size_t sample_count,
+                                               ParcelModelPredictFn predict,
+                                               UiClassification *classification,
+                                               float *features_out);
 
 #endif

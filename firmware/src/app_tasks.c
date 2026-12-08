@@ -9,6 +9,7 @@
 #include "inference.h"
 #include "model.h"
 #include "queue.h"
+#include "service_diagnostics.h"
 #include "stm32f4xx_hal.h"
 
 #include <stdbool.h>
@@ -18,6 +19,8 @@
 #include <string.h>
 
 #define CAPTURE_WINDOW_SAMPLES 100U
+#define PACKAGE_PRESENT_COUNTS 8U
+#define PACKAGE_ABSENT_COUNTS 4U
 #define CAPTURE_MAX_WINDOWS 10U
 #define CAPTURE_MAX_SAMPLES (CAPTURE_WINDOW_SAMPLES * CAPTURE_MAX_WINDOWS)
 #define CAPTURE_PERIOD_MS 20U
@@ -209,7 +212,7 @@ static void capture_trial(const char *session, const char *trial, const char *la
         }
         UiClassification classification = UI_STATE_UNAVAILABLE;
         const ParcelStatus status = parcelsense_infer_window(
-            prediction_window, CAPTURE_WINDOW_SAMPLES, parcelsense_predict,
+            prediction_window, CAPTURE_WINDOW_SAMPLES, parcelsense_predict_calibrated,
             &classification);
         printf("predict: trial=%s window=%lu status=%d class=%d\r\n",
                trial, (unsigned long)(window + 1U), (int)status,
@@ -333,6 +336,7 @@ static void BoardTask(void *argument)
     (void)argument;
     board_sensors_init();
     board_ui_init();
+    service_diagnostics_init();
 
     TickType_t wake = xTaskGetTickCount();
     uint32_t next_sensor = 0U;
@@ -377,17 +381,19 @@ static void BoardTask(void *argument)
                    (long)(snapshot.angular_velocity_rad_s[2] * 1000.0f));
             next_sensor = now + 1000U;
         }
-        /* Provisional AP3216C proximity gate with hysteresis; calibrate from
-         * captured proximity data before treating it as a product threshold. */
+        /* Advisory package-presence context only. The AP3216C's response to the
+         * cardboard fixture is weak (captured p90 7-12 counts, max 21), so
+         * proximity must not gate the class or the rough alert. These
+         * thresholds are calibrated from the 150-window capture. */
         if (snapshot.proximity_valid) {
-            if (snapshot.proximity_counts >= 20U) {
+            if (snapshot.proximity_counts >= PACKAGE_PRESENT_COUNTS) {
                 package_present = true;
-            } else if (snapshot.proximity_counts <= 8U) {
+            } else if (snapshot.proximity_counts <= PACKAGE_ABSENT_COUNTS) {
                 package_present = false;
             }
         }
-        const char *state_text = package_present ? ui_state_text() : "NO PACKAGE";
-        const bool state_valid = package_present && latest_classification_valid;
+        const char *state_text = ui_state_text();
+        const bool state_valid = latest_classification_valid;
         if (strcmp(state_text, last_state_text) != 0) {
             last_state_text = state_text;
             if (!capture_active) {
@@ -436,10 +442,11 @@ static void InferenceTask(void *argument)
 
         if (index == INFERENCE_SAMPLES) {
             UiClassification classification = UI_STATE_UNAVAILABLE;
+            float features[PARCELSENSE_FEATURE_COUNT] = {0};
             const uint32_t start_cycles = DWT->CYCCNT;
-            const ParcelStatus status = parcelsense_infer_window(
-                inference_window, INFERENCE_SAMPLES, parcelsense_predict,
-                &classification);
+            const ParcelStatus status = parcelsense_infer_window_features(
+                inference_window, INFERENCE_SAMPLES, parcelsense_predict_calibrated,
+                &classification, features);
             const uint32_t elapsed_cycles = DWT->CYCCNT - start_cycles;
             const uint32_t elapsed_us = elapsed_cycles / (SystemCoreClock / 1000000U);
             g_diagnostics.inference_count++;
@@ -451,9 +458,10 @@ static void InferenceTask(void *argument)
             latest_classification = classification;
             latest_classification_valid = status == PARCEL_STATUS_OK;
             if (!capture_active) {
-                printf("infer: seq=%lu us=%lu status=%d class=%d t=%lu last=%lu\r\n",
+                printf("infer: seq=%lu us=%lu status=%d class=%d std_m=%ld t=%lu last=%lu\r\n",
                        (unsigned long)sequence, (unsigned long)elapsed_us,
                        (int)status, (int)classification,
+                       (long)(features[19] * 1000.0f),
                        (unsigned long)xTaskGetTickCount(),
                        (unsigned long)inference_window[INFERENCE_SAMPLES - 1U].timestamp_ms);
             }
@@ -508,6 +516,10 @@ static ParcelStatus board_probe(void *context, ModuleId id)
         return g_board_status.buzzer_ready ? PARCEL_STATUS_OK : PARCEL_STATUS_IO_ERROR;
     case MODULE_BUTTONS:
         return g_board_status.buttons_ready ? PARCEL_STATUS_OK : PARCEL_STATUS_IO_ERROR;
+    case MODULE_STORAGE:
+        return (g_service_diagnostics.flash == SERVICE_STATE_READY ||
+                g_service_diagnostics.sd == SERVICE_STATE_READY)
+            ? PARCEL_STATUS_OK : PARCEL_STATUS_IO_ERROR;
     default:
         return PARCEL_STATUS_UNVERIFIED;
     }
@@ -538,6 +550,11 @@ static void refresh_presence(void)
             &g_module_diagnostics, MODULE_BUZZER, MODULE_PRESENCE_PRESENT);
         (void)module_diagnostics_set_presence(
             &g_module_diagnostics, MODULE_BUTTONS, MODULE_PRESENCE_PRESENT);
+    }
+    if (g_service_diagnostics.flash == SERVICE_STATE_READY ||
+        g_service_diagnostics.sd == SERVICE_STATE_READY) {
+        (void)module_diagnostics_set_presence(
+            &g_module_diagnostics, MODULE_STORAGE, MODULE_PRESENCE_PRESENT);
     }
 }
 

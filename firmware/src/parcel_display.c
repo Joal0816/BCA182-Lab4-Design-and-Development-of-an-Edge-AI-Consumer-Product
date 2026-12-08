@@ -1,6 +1,7 @@
 #include "parcel_display.h"
 
 #include "board_status.h"
+#include "service_diagnostics.h"
 #include "stm32f4xx_hal.h"
 #include "ui_font.h"
 #include "ui_theme.h"
@@ -48,8 +49,7 @@ static DisplayCache cache = {.page = -1};
 
 
 typedef enum {
-    STATE_ICON_PACKAGE = 0,
-    STATE_ICON_WARNING,
+    STATE_ICON_WARNING = 0,
     STATE_ICON_CHECK,
     STATE_ICON_WAVE
 } StateIcon;
@@ -232,18 +232,6 @@ static void font_text_right(uint16_t right, uint16_t y, uint16_t foreground,
 
 /* ---- icons ------------------------------------------------------------ */
 
-static void icon_package_large(uint16_t x, uint16_t y, uint16_t color)
-{
-    lcd_rect((uint16_t)(x + 2U), (uint16_t)(y + 7U),
-             (uint16_t)(x + 21U), (uint16_t)(y + 21U), color);
-    lcd_line((uint16_t)(x + 2U), (uint16_t)(y + 7U),
-             (uint16_t)(x + 12U), (uint16_t)(y + 2U), color);
-    lcd_line((uint16_t)(x + 12U), (uint16_t)(y + 2U),
-             (uint16_t)(x + 21U), (uint16_t)(y + 7U), color);
-    lcd_vline((uint16_t)(x + 12U), (uint16_t)(y + 2U),
-              (uint16_t)(y + 21U), color);
-}
-
 static void icon_warning_large(uint16_t x, uint16_t y, uint16_t color)
 {
     lcd_line((uint16_t)(x + 12U), (uint16_t)(y + 2U),
@@ -287,9 +275,6 @@ static void draw_state_icon(StateIcon icon, uint16_t x, uint16_t y,
                             uint16_t color)
 {
     switch (icon) {
-    case STATE_ICON_PACKAGE:
-        icon_package_large(x, y, color);
-        break;
     case STATE_ICON_CHECK:
         icon_check_large(x, y, color);
         break;
@@ -365,8 +350,8 @@ static void draw_footer(const char *hints, uint8_t page)
                   PARCEL_DISPLAY_HEIGHT - 1U, UI_HEADER);
     lcd_fill_rect(0, 217, PARCEL_DISPLAY_WIDTH - 1U, 218, UI_SLATE);
     font_text(12, 222, UI_MUTED, UI_HEADER, hints, &ui_font_tiny);
-    for (uint8_t index = 0U; index < 3U; ++index) {
-        lcd_fill_circle((uint16_t)(215U + index * 7U), 226, 2U,
+    for (uint8_t index = 0U; index < 4U; ++index) {
+        lcd_fill_circle((uint16_t)(208U + index * 7U), 226, 2U,
                         index == page ? UI_ACCENT : UI_SLATE);
     }
 }
@@ -404,12 +389,6 @@ static void format_tenths(char *buffer, size_t size, int32_t value,
 static void state_style(const char *state_text, bool state_valid,
                         uint16_t *color, const char **subtext, StateIcon *icon)
 {
-    if (state_text != NULL && strcmp(state_text, "NO PACKAGE") == 0) {
-        *color = UI_AMBER;
-        *subtext = "Move package closer";
-        *icon = STATE_ICON_PACKAGE;
-        return;
-    }
     if (!state_valid || state_text == NULL) {
         *color = UI_ACCENT;
         *subtext = "Waiting for model";
@@ -467,11 +446,16 @@ static void render_status(const BoardSensorSnapshot *snapshot,
     format_tenths(value, sizeof(value), snapshot->light_lux_x10,
                   snapshot->light_valid, "LUX");
     draw_row(168, "LIGHT", value, UI_TEXT, icon_sun_small, UI_AMBER);
-    snprintf(value, sizeof(value), "%s (%u)",
-             package_present ? "NEAR" : "NONE",
-             (unsigned)snapshot->proximity_counts);
-    draw_row(188, "PKG", value, package_present ? UI_GREEN : UI_AMBER,
-             icon_package_small, package_present ? UI_GREEN : UI_AMBER);
+    if (snapshot->proximity_valid) {
+        snprintf(value, sizeof(value), "%s (%u)",
+                 package_present ? "NEAR" : "NONE",
+                 (unsigned)snapshot->proximity_counts);
+        draw_row(188, "PKG", value, package_present ? UI_GREEN : UI_AMBER,
+                 icon_package_small, package_present ? UI_GREEN : UI_AMBER);
+    } else {
+        draw_row(188, "PKG", "--", UI_MUTED,
+                 icon_package_small, UI_MUTED);
+    }
 
     draw_footer(muted ? "K2 PAGE   K1 UNMUTE   WKUP BEEP"
                       : "K2 PAGE   K1 MUTE   WKUP BEEP", 0);
@@ -564,6 +548,36 @@ static void render_controls(void)
     font_text_centered(184, UI_MUTED, UI_BG,
                        "LOCAL INFERENCE - NO NETWORK", &ui_font_small);
     draw_footer("K2 NEXT   WKUP BEEP", 2);
+}
+
+static uint16_t service_color(ServiceState state)
+{
+    switch (state) {
+    case SERVICE_STATE_READY: return UI_GREEN;
+    case SERVICE_STATE_FAULT: return UI_RED;
+    case SERVICE_STATE_ABSENT:
+    case SERVICE_STATE_UNSET:
+    case SERVICE_STATE_NO_CARD: return UI_AMBER;
+    default: return UI_MUTED;
+    }
+}
+
+static void render_service(void)
+{
+    draw_header("SERVICE");
+    draw_module_row(56, "RW007", service_state_text(g_service_diagnostics.rw007),
+                    service_color(g_service_diagnostics.rw007));
+    draw_module_row(76, "ES8388", service_state_text(g_service_diagnostics.es8388),
+                    service_color(g_service_diagnostics.es8388));
+    draw_module_row(96, "RTC", service_state_text(g_service_diagnostics.rtc),
+                    service_color(g_service_diagnostics.rtc));
+    draw_module_row(116, "FLASH", service_state_text(g_service_diagnostics.flash),
+                    service_color(g_service_diagnostics.flash));
+    draw_module_row(136, "SD CARD", service_state_text(g_service_diagnostics.sd),
+                    service_color(g_service_diagnostics.sd));
+    font_text_centered(168, UI_MUTED, UI_BG, "SERVICE INVENTORY",
+                       &ui_font_small);
+    draw_footer("K2 NEXT   WKUP BEEP", 3);
 }
 
 static void render_splash(void)
@@ -837,9 +851,13 @@ void parcel_display_render(const BoardSensorSnapshot *snapshot,
         if (!page_changed) return;
         cache.page = 1;
         render_diagnostics();
-    } else {
+    } else if (page == 2U) {
         if (!page_changed) return;
         cache.page = 2;
         render_controls();
+    } else {
+        if (!page_changed) return;
+        cache.page = 3;
+        render_service();
     }
 }

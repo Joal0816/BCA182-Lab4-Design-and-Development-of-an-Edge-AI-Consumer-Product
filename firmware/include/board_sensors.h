@@ -40,6 +40,7 @@ void board_sensors_read(BoardSensorSnapshot *snapshot);
 bool board_sensors_read_motion(BoardMotionSample *sample);
 bool board_sensors_read_light(BoardSensorSnapshot *snapshot);
 bool board_sensors_read_context(BoardSensorSnapshot *snapshot);
+bool board_sensors_probe_es8388(void);
 float board_motion_accel_m_s2(int16_t raw);
 float board_motion_gyro_rad_s(int16_t raw);
 

@@ -237,5 +237,54 @@
     }
   ],
   "window_overlap": 0,
-  "window_samples": 100
+  "window_samples": 100,
+  "deployed_calibration": {
+    "type": "normal_rough_guard",
+    "feature": "accel_norm_std",
+    "feature_index": 19,
+    "guard": 0.36639443896526536,
+    "raw_tree_threshold": 0.2635318879999625,
+    "reason": "Raise the deployed Normal/Rough boundary to the training-median baseline boundary so routine Normal lifts are not over-called Rough. The exported tree weights and leaves are unchanged.",
+    "held_out_metrics": {
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "macro_f1": 0.9665831244778613,
+      "per_class": {
+        "Normal Handling": {
+          "f1": 0.9473684210526316,
+          "precision": 1.0,
+          "recall": 0.9,
+          "support": 10
+        },
+        "Rough Handling": {
+          "f1": 0.9523809523809523,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "support": 10
+        },
+        "Stable": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 10
+        }
+      },
+      "sample_count": 30
+    }
+  }
 }

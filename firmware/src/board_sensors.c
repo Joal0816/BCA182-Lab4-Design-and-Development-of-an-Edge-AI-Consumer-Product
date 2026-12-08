@@ -415,3 +415,14 @@ bool board_sensors_read_context(BoardSensorSnapshot *snapshot)
     return snapshot->temperature_valid && snapshot->humidity_valid &&
            snapshot->light_valid && snapshot->proximity_valid;
 }
+
+bool board_sensors_probe_es8388(void)
+{
+    if (!s_initialized || s_sensor_mutex == NULL) return false;
+    if (xSemaphoreTake(s_sensor_mutex, pdMS_TO_TICKS(200U)) != pdTRUE) {
+        return false;
+    }
+    const bool present = soft_i2c_probe(&s_sensor_bus, 0x10U);
+    (void)xSemaphoreGive(s_sensor_mutex);
+    return present;
+}
