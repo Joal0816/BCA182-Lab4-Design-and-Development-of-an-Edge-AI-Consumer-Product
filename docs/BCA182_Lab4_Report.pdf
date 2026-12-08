@@ -43,7 +43,7 @@ endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../evidence/hardware/ParcelSense_Service_Demo_2026-12-08.mp4)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/evidence/hardware/ParcelSense_Service_Demo_2026-12-08.mp4)
 >> /Border [ 0 0 0 ] /Rect [ 269.4205 397.3861 392.9699 408.6661 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -88,21 +88,21 @@ endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../ml/data/SCHEMA.md)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/ml/data/SCHEMA.md)
 >> /Border [ 0 0 0 ] /Rect [ 245.7094 445.2362 327.5883 454.8362 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../ml/data/CAPTURE_PROTOCOL.md)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/ml/data/CAPTURE_PROTOCOL.md)
 >> /Border [ 0 0 0 ] /Rect [ 351.2489 445.2362 481.2919 454.8362 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (DATA_MANIFEST.md)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/docs/DATA_MANIFEST.md)
 >> /Border [ 0 0 0 ] /Rect [ 256.8168 301.4362 357.9613 311.0362 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -131,7 +131,7 @@ endobj
 16 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../ml/models/real/README.md)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/ml/models/real/README.md)
 >> /Border [ 0 0 0 ] /Rect [ 112.3148 758.8661 227.9085 768.4661 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -148,42 +148,42 @@ endobj
 18 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../evidence/hardware/ParcelSense_Lab4_Final.mp4)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/evidence/hardware/ParcelSense_Lab4_Final.mp4)
 >> /Border [ 0 0 0 ] /Rect [ 334.4921 758.6461 396.9323 767.7661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 19 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../evidence/hardware/ParcelSense_Offline_Demo_2026-12-09.mp4)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/evidence/hardware/ParcelSense_Offline_Demo_2026-12-09.mp4)
 >> /Border [ 0 0 0 ] /Rect [ 328.7513 749.0461 425.8257 758.1661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 20 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../evidence/hardware/ParcelSense_Offline_PowerBank5min_2026-12-09.mp4)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/evidence/hardware/ParcelSense_Offline_PowerBank5min_2026-12-09.mp4)
 >> /Border [ 0 0 0 ] /Rect [ 376.0806 739.4461 401.4856 748.5661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 21 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../evidence/hardware/ParcelSense_Offline_PowerBank_2026-12-08.mp4)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/evidence/hardware/ParcelSense_Offline_PowerBank_2026-12-08.mp4)
 >> /Border [ 0 0 0 ] /Rect [ 368.9815 729.8461 463.0835 738.9661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 22 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../evidence/hardware/ParcelSense_Service_Demo_2026-12-08.mp4)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/evidence/hardware/ParcelSense_Service_Demo_2026-12-08.mp4)
 >> /Border [ 0 0 0 ] /Rect [ 529.7022 729.8461 545.7483 738.9661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 23 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (../evidence/hardware/ParcelSense_Service_Demo_2026-12-08.mp4)
+/S /URI /Type /Action /URI (https://github.com/Joal0816/BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/evidence/hardware/ParcelSense_Service_Demo_2026-12-08.mp4)
 >> /Border [ 0 0 0 ] /Rect [ 306.6378 720.2461 365.3151 729.3661 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -657,7 +657,7 @@ endobj
 endobj
 43 0 obj
 <<
-/Author (ParcelSense AI) /CreationDate (D:20261209004650+08'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261209004650+08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (ParcelSense AI) /CreationDate (D:20261209005458+08'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261209005458+08'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (ParcelSense AI \204 BCA182 Laboratory Activity 4) /Trapped /False
 >>
 endobj
@@ -731,56 +731,56 @@ xref
 0000000456 00000 n 
 0000031359 00000 n 
 0000031627 00000 n 
-0000031839 00000 n 
-0000032062 00000 n 
-0000332798 00000 n 
-0000333066 00000 n 
-0000767290 00000 n 
-0000767463 00000 n 
-0000767646 00000 n 
-0000767815 00000 n 
-0000768118 00000 n 
-0000768324 00000 n 
-0000768504 00000 n 
-0000768729 00000 n 
-0000768929 00000 n 
-0000769142 00000 n 
-0000769364 00000 n 
-0000769582 00000 n 
-0000769795 00000 n 
-0000770008 00000 n 
-0000770243 00000 n 
-0000770510 00000 n 
-0000771284 00000 n 
-0000790571 00000 n 
-0000790830 00000 n 
-0000792160 00000 n 
-0000792924 00000 n 
-0000811374 00000 n 
-0000811644 00000 n 
-0000812994 00000 n 
-0000813745 00000 n 
-0000829854 00000 n 
-0000830117 00000 n 
-0000831486 00000 n 
-0000832242 00000 n 
-0000852466 00000 n 
-0000852735 00000 n 
-0000854082 00000 n 
-0000854152 00000 n 
-0000854469 00000 n 
-0000854575 00000 n 
-0000857573 00000 n 
-0000860742 00000 n 
-0000863070 00000 n 
-0000863597 00000 n 
-0000865928 00000 n 
-0000868664 00000 n 
-0000872186 00000 n 
+0000031942 00000 n 
+0000032165 00000 n 
+0000332901 00000 n 
+0000333169 00000 n 
+0000767393 00000 n 
+0000767669 00000 n 
+0000767955 00000 n 
+0000768235 00000 n 
+0000768538 00000 n 
+0000768744 00000 n 
+0000769027 00000 n 
+0000769252 00000 n 
+0000769555 00000 n 
+0000769871 00000 n 
+0000770196 00000 n 
+0000770517 00000 n 
+0000770833 00000 n 
+0000771149 00000 n 
+0000771384 00000 n 
+0000771651 00000 n 
+0000772425 00000 n 
+0000791712 00000 n 
+0000791971 00000 n 
+0000793301 00000 n 
+0000794065 00000 n 
+0000812515 00000 n 
+0000812785 00000 n 
+0000814135 00000 n 
+0000814886 00000 n 
+0000830995 00000 n 
+0000831258 00000 n 
+0000832627 00000 n 
+0000833383 00000 n 
+0000853607 00000 n 
+0000853876 00000 n 
+0000855223 00000 n 
+0000855293 00000 n 
+0000855610 00000 n 
+0000855716 00000 n 
+0000858714 00000 n 
+0000861883 00000 n 
+0000864211 00000 n 
+0000864738 00000 n 
+0000867069 00000 n 
+0000869805 00000 n 
+0000873327 00000 n 
 trailer
 <<
 /ID 
-[<d5244965a48a56c76763395562ad9537><d5244965a48a56c76763395562ad9537>]
+[<10f6fc42a5ffe2ca76f21e6e80fbc813><10f6fc42a5ffe2ca76f21e6e80fbc813>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 43 0 R
@@ -788,5 +788,5 @@ trailer
 /Size 53
 >>
 startxref
-874545
+875686
 %%EOF

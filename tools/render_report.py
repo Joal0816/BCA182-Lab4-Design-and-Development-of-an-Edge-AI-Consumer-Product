@@ -2,8 +2,10 @@
 """Render the Laboratory Activity 4 Markdown report to a polished PDF."""
 from __future__ import annotations
 
+import posixpath
 import re
 import sys
+import urllib.parse
 from pathlib import Path
 
 from reportlab.lib import colors
@@ -57,12 +59,26 @@ STYLES = {
 }
 
 
+REPO_BLOB = ("https://github.com/Joal0816/"
+             "BCA182-Lab4-Design-and-Development-of-an-Edge-AI-Consumer-Product/blob/master/")
+
+
+def absolute_link(target: str) -> str:
+    """Relative markdown links only resolve inside the repo; point them at GitHub."""
+    if re.match(r"^(?:[a-z]+:|#)", target):
+        return target
+    resolved = posixpath.normpath(posixpath.join("docs", target))
+    return REPO_BLOB + urllib.parse.quote(resolved)
+
+
 def inline(text: str) -> str:
     text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", text)
     text = re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", r"<i>\1</i>", text)
     text = re.sub(r"`(.+?)`", r'<font face="DejaVuMono" size="8">\1</font>', text)
-    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<link href="\2">\1</link>', text)
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)",
+                  lambda m: f'<link href="{absolute_link(m.group(2)).replace(chr(34), "%22")}">{m.group(1)}</link>',
+                  text)
     return text
 
 
