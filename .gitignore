@@ -70,3 +70,6 @@ ml/models/real/*
 !ml/models/real/model.c
 !ml/models/real/windows_features.csv
 !ml/models/real/exclusions.csv
+
+# Raw camera master (over the GitHub 100 MB file limit; the edited clips are tracked)
+evidence/hardware/*.MOV
