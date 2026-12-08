@@ -69,3 +69,16 @@ The final firmware includes the real-data tree (`firmware/src/parcel_model.c`), 
 - Runtime minimum free heap: **12,280 bytes** of the 24 KiB FreeRTOS arena.
 - Task stack high-water values are printed by `DiagnosticTask` every 5 s; see `evidence/logs/bringup-2026-12-07.txt` and the timing/soak logs.
 - The real model adds a negligible code/data footprint; the capture buffer and LCD fonts dominate the static increase.
+
+## Troubleshooting
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| `pio run -t upload` reports the port is busy or times out | A serial monitor or `tools/capture_serial.py` still holds COM7 | Close the monitor and stop the capture script, then upload again; the port is exclusive on Windows |
+| Upload succeeds but the board stays blank | The probe reset the MCU before the image committed, or BOOT0 is not at logic 0 | Press reset once; confirm BOOT0 is strapped to flash and not to the system bootloader |
+| First build stalls for minutes | `.pio/` is gitignored, so the platform, toolchain, and CubeF4/FreeRTOS packages are fetched once | Allow network access for the first `pio run`; later builds reuse the cache |
+| `sh tools/test_host.sh` fails with missing `cc` | It needs a host C compiler for the sanitizer build | Run it on Linux/CI; on Windows use `python -m unittest discover -s tests/ml -v` and the firmware host tests instead |
+| `firmware/src/parcel_model.c` is stale | The model was retrained without re-running the installer | `python tools/install_model.py` then rebuild; the tree and the 24-feature order must come from the same `model.json` |
+| Only `UNAVAILABLE` on the LCD after boot | One of the three I2C sensors did not answer during the self-test | Check the service page for the failing module; the classifier needs a valid window before it reports a class |
+| `tools/render_report.py` cannot open a font | ReportLab expects the DejaVu fonts in `C:/Windows/Fonts` | Install DejaVu Sans/Mono or edit `FONT_DIR` at the top of the script |
+| `tools/build_evidence_video.sh` fails on `alphamerge`/`drawbox` | ffmpeg older than 5 | Use ffmpeg 6+; the beat compositing relies on `alphamerge` and expression-driven `drawbox` |
